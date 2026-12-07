@@ -6,14 +6,16 @@ Presentasi interaktif berbasis **Slidev** disertai halaman bacaan statis (`/mate
 
 | Rute | Isi |
 |---|---|
-| `/` (serta `/1`, `/2`, dst.) | Presentasi Slidev (25 slide, rumus KaTeX, animasi interaktif, speaker notes) |
+| `/` (serta `/1`, `/2`, dst.) | Presentasi Slidev (12 slide ringkas 7-10 menit, rumus KaTeX, animasi interaktif, speaker notes) |
 | `/materi` | Halaman bacaan responsif (mode terang/gelap, daftar isi menempel, pemilih alat tani, rumus & 4 contoh soal, kalkulator mini, glosarium, cetak PDF, 30 daftar pustaka) |
 
 ## Struktur Berkas Utama
 
 ```text
 /
-├─ slides.md               # 25 slide Slidev (jenis baterai, rumus, energi masa depan) + speaker notes
+├─ slides.md               # 12 slide Slidev ringkas (jenis baterai, rumus inti, energi masa depan) + speaker notes
+├─ slides.lengkap.md       # Cadangan versi lengkap 25 slide (tidak ikut ter-deploy)
+├─ RINGKAS-PETA.md         # Pemetaan slide lama (25) ke versi ringkas (12) + lokasi detail di /materi
 ├─ components/             # Komponen Vue animasi (CountUp, BatteryGauge, CRateGauge, EnergyFlow, dll.)
 ├─ styles/index.css        # Tema warna, tipografi Fontsource, gaya KaTeX & aturan gerak
 ├─ public/
@@ -21,7 +23,7 @@ Presentasi interaktif berbasis **Slidev** disertai halaman bacaan statis (`/mate
 │  ├─ og-card.svg
 │  └─ materi/              # Halaman /materi statis (HTML, CSS, JS, font woff2, KaTeX lokal)
 ├─ vercel.json             # Konfigurasi build & routing SPA vs /materi
-├─ NASKAH.md               # Naskah bicara, kartu hafalan slide & rumus, 17 antisipasi pertanyaan dosen
+├─ NASKAH.md               # Naskah bicara 12 slide, kartu hafalan slide & rumus, 17 antisipasi pertanyaan dosen
 ├─ VERIFIKASI.md           # Audit sumber dan status verifikasi tiap klaim, rumus, & contoh soal
 └─ NOTES-sumber-tugas.md   # Catatan internal dari berkas soal (tidak dipublikasikan)
 ```
@@ -62,5 +64,5 @@ Saat diminta nama proyek, gunakan slug `baterai-pertanian` (atau sesuai keingina
 
 Ganti teks placeholder `Kelompok <isi nanti>` dengan nama kelompok/anggota pada dua berkas:
 
-- `slides.md` (Slide 1 dan Slide 25)
+- `slides.md` (Slide 1 dan Slide 12)
 - `public/materi/index.html` (bagian header materi dan footer)

@@ -1,11 +1,12 @@
-# Naskah Presentasi: Baterai & Energi untuk Pertanian
+# Naskah Presentasi: Baterai & Energi untuk Pertanian (Versi Ringkas 12 Slide)
 
-- **Target durasi:** 13 sampai 18 menit (25 slide).
+- **Target durasi:** 7 sampai 10 menit (12 slide, rata-rata 40 sampai 50 detik per slide).
 - **Gaya penyampaian:** santai-rapi, berbicara langsung dari ingatan (luar kepala), tidak membaca layar.
 - **Saran pembagian peran (fleksibel bila 1 orang berhalangan):**
-  - **2 presenter:** Orang A memegang Slide 1-13 (Pembuka + Bagian 1 Jenis Baterai); Orang B memegang Slide 14-25 (Bagian 2 Rumus Baterai + Bagian 3 Energi Masa Depan + Penutup).
-  - **3 presenter:** Orang A Slide 1-13 (Jenis Baterai); Orang B Slide 14-19 (Rumus Baterai & Contoh Hitung); Orang C Slide 20-25 (Energi Masa Depan & Penutup).
+  - **2 presenter:** Orang A memegang Slide 1-7 (Pembuka + Jenis Baterai & Matriks Alat); Orang B memegang Slide 8-12 (Rumus Inti + Contoh Pompa + Energi Masa Depan + Penutup).
+  - **3 presenter:** Orang A Slide 1-5 (Konteks, Timbal-Asam, Lithium-Ion); Orang B Slide 6-9 (Baterai Lain, Matriks, Rumus & Contoh Hitung); Orang C Slide 10-12 (Energi Masa Depan, Mikrogrid & Penutup).
 - Tanda `[KLIK]` menandai tombol panah kanan / spasi untuk memunculkan animasi `v-click`.
+- Catatan cadangan: versi penuh 25 slide tersimpan di `slides.lengkap.md`, dan seluruh detail rumus lanjutan serta 30 sumber tersedia di halaman `/materi`.
 
 ---
 
@@ -13,31 +14,18 @@
 
 | Slide | Judul Pendek | Inti 1 Baris (Pemicu Ingatan) |
 |---|---|---|
-| 01 | Cover | Pertanian butuh cara menyimpan dan memanen energi lokal. |
+| 01 | Cover | Pertanian modern butuh cara menyimpan dan memanen energi lokal di lahan. |
 | 02 | Konteks 30% | Sekitar 30% energi dunia dipakai rantai pangan; baterai jadi penyangga lepas dari solar. |
-| 03 | Peta Alur | Tiga tahap: jenis baterai di lahan, rumus menghitungnya, lalu sumber energi masa depannya. |
-| 04 | Pembuka Bagian 1 | Tidak ada satu baterai untuk semua alat tani. |
-| 05 | Timbal-Asam | Murah di awal, daur ulang >95%, tapi berat dan jangan kuras di bawah 50% DoD. |
-| 06 | LFP vs NMC | LFP unggul awet dan tahan panas (80% BESS baru); NMC unggul ringan untuk alat terbang. |
-| 07 | Contoh Nyata | Fendt e100 Vario pakai 100 kWh; DJI Agras T50 pakai 1,57 kWh isi ulang 9-12 menit. |
-| 08 | Baterai Nikel | NiCd dan NiMH ditinggalkan karena kalah densitas, efek memori, dan racun kadmium (EU 2023/1542). |
-| 09 | Flow Battery | Tangki cairan terpisah dari stack: awet 10.000-20.000 siklus elektrolit, cocok skala mikrogrid besar. |
-| 10 | Sodium & Solid-State | Sodium-ion berpotensi 30% lebih murah dari LFP; solid-state masih riset menuju pasca-2030. |
-| 11 | Superkapasitor | Bukan baterai, tapi pelindung lonjakan arus start (>100.000 siklus) dalam sistem HESS. |
-| 12 | Tabel Perbandingan | LFP paling hemat per siklus harian; VRFB kuat di durasi panjang 4-12+ jam. |
-| 13 | Cocok untuk Apa | Pompa = LFP; Traktor = LFP/NMC + SC; Drone = NMC; Sensor IoT = Li-SOCl2 / LFP kecil. |
-| 14 | Dasar & Susunan Sel | Ah saja belum cukup: `E (Wh) = V x Ah`. Seri tambah V, paralel tambah Ah (`nS mP`). |
-| 15 | C-rate & Arus Maks | `C-rate = I / C_nom`; Pb-Acid 0,05-0,2C, LFP 1-3C, NMC power drone sampai 10C. |
-| 16 | Energi Efektif & Peukert | `E_usable = V x Ah x DoD x η`, lalu bagi Watt; aki timbal-asam menyusut di arus besar (Peukert k = 1,25). |
-| 17 | Waktu Cas & Rugi | `t_cas ≈ (Ah / I_cas) x f_rugi` (1,1 Li-ion, 1,2-1,3 Pb); Li-ion CC-CV tanpa float, Pb 3 tahap. |
-| 18 | Contoh Pompa Surya | Aki 12 V 100 Ah (DoD 50%, η 85%) -> 510 Wh -> pompa 60 W menyala 8,50 jam; cas 10 A butuh 6,00 jam. |
-| 19 | Perancangan Lahan | `C_perlu = (E_harian x hari) / (V x DoD x η)`; kebun 920 Wh/hari 2 hari: Pb 191,67 Ah vs LFP 106,48 Ah (-44%). |
-| 20 | Pembuka Bagian 3 | Baterai hanya wadah; sumber energinya dipanen langsung di sekitar lahan. |
-| 21 | Surya & Agrivoltaik | Panel di atas tanaman naikkan efisiensi lahan >60%; pompa surya India naikkan pendapatan >50%. |
-| 22 | Biogas, Angin, Hidro | Sumber pelengkap malam hari: biogas ~1.000 bcme global, angin pesisir, mikrohidro saluran irigasi. |
-| 23 | Hidrogen & Amonia | Efisiensi listriknya cuma 30-40%; realistisnya untuk pupuk amonia hijau dan hub koperasi. |
-| 24 | Mikrogrid & Indonesia | Gabungkan sumber lokal + baterai + V2G; potensi EBT Indonesia 3.687 GW tapi baru terpakai <0,5%. |
-| 25 | Kesimpulan Realistis | Bertahap: sekarang Surya+LFP+Biogas, menengah Mikrogrid+Sodium-ion, panjang V2G+Amonia hijau. |
+| 03 | Peta Jenis Baterai | Empat kelompok: konvensional (Pb), utama (LFP/NMC), stasioner-transisi (Flow/Na-ion/Nikel), riset & pelengkap (Solid-state/SC). |
+| 04 | Timbal-Asam | Murah di awal, daur ulang >95%, tapi berat (30-50 Wh/kg) dan batas aman 50% DoD. |
+| 05 | Lithium-Ion + Alat | LFP awet & tahan panas (80% BESS baru; Fendt e100 = 100 kWh); NMC ringan (DJI T50 = 1,57 kWh, cas 9-12 mnt). |
+| 06 | Baterai Lain & HESS | Nikel tergeser (EU 2023/1542); Flow 4-12+ jam; Na-ion -30% biaya; Solid-state >2030; SC pelindung start (>100k siklus). |
+| 07 | Matriks Alat Tani | Pompa = LFP; Traktor = LFP/NMC + SC; Drone = NMC; Cold storage = LFP/VRFB; Sensor IoT = Li-SOCl2 / LFP mini. |
+| 08 | Rumus Inti Baterai | `E = V x Ah`; `C-rate = I / C`; `E_usable = E x DoD x η`; `t = E_usable / P`; `t_cas = (Ah / I_cas) x f_rugi`. |
+| 09 | Contoh Pompa Surya | Aki 12 V 100 Ah (DoD 50%, η 85%) -> 510 Wh -> pompa 60 W nyala 8,50 jam; cas 10 A (f = 1,2) butuh 6,00 jam. |
+| 10 | Energi ke Depan | Surya/agrivoltaik (+60% lahan, +50% income pompa), biogas (~1.000 bcme), angin/mikrohidro malam, hidrogen (30-40%) untuk pupuk. |
+| 11 | Mikrogrid & Indonesia | Padukan sumber lokal + baterai + V2G; potensi EBT Indonesia 3.687 GW tapi baru terpasang 16,28 GW (<0,5%). |
+| 12 | Kesimpulan Realistis | Bertahap: sekarang Surya+LFP+Biogas, menengah Mikrogrid+Sodium-ion, panjang >2030 V2G+Solid-state+Amonia hijau. |
 
 ---
 
@@ -46,189 +34,96 @@
 | Yang Dihitung | Rumus 1 Baris | Trik Ingat Cepat |
 |---|---|---|
 | Energi total | `E (Wh) = V x Ah` | Jangan bandingkan Ah saja, selalu kalikan Volt. |
-| Susunan sel | `Seri -> tambah V`; `Paralel -> tambah Ah` | **S**eri = **S**ambung tegangan; **P**aralel = **P**erbesar Ah. |
-| Batas arus | `I_max = C-rate_max x C_nom` | 1C = habis 1 jam; 10C = 10x angka Ah (drone 30 Ah -> 300 A). |
+| Batas arus | `C-rate = I / C_nom` | 1C = habis 1 jam; Pb 0,2C, LFP 1C, drone NMC sampai 10C. |
 | Lama pakai | `t = (V x Ah x DoD x η) / P` | **Urutan emas: Wh dulu -> kali DoD & efisiensi -> bagi Watt.** |
-| Waktu cas | `t_cas = (Ah_diisi / I_cas) x f_rugi` | **Ah bagi arus cas, lalu tambah 10% (Li-ion) atau 20% (aki).** |
-| Ukuran bank lahan | `C_perlu = (E_harian x hari) / (V x DoD x η)` | Atas = kebutuhan total mendung; Bawah = kemampuan efektif per Ah. |
-| Panel surya | `P_panel = E_harian / (4,8 x 0,75)` | Di Indonesia ingat angka **4,8 PSH** (rata-rata matahari per hari). |
+| Waktu cas | `t_cas = (Ah_diisi / I_cas) x f_rugi` | **Ah diisi bagi arus cas, lalu tambah 10% (Li-ion) atau 20% (aki).** |
+| Rumus lanjutan (di `/materi`) | Peukert `k = 1,25`; `C_perlu`; PSH `4,8` | Sebut singkat saat ditanya dosen; detail & kalkulator ada di `/materi`. |
 
 ---
 
 ## 2. Naskah Bicara Lengkap per Slide
 
 ### Slide 01: Cover (Baterai & Energi untuk Pertanian)
-**Pesan utama: Pertanian modern tidak hanya soal tanah dan air, tapi soal bagaimana energi disimpan dan dipakai di lahan.**
+**Pesan utama: Pertanian modern tidak hanya soal tanah dan air, tapi soal cara menyimpan dan memanen energi lokal di lahan.**
 
-Selamat pagi Pak Aldon dan teman-teman. Hari ini kelompok kami membahas peran baterai di bidang pertanian dan arah sumber energi pertanian ke depannya. Fokusnya langsung ke dua hal yang Bapak minta: baterai apa saja yang dipakai di lapangan, lalu energi apa yang realistis menggantikan solar di masa depan.
+Selamat pagi Pak Aldon dan teman-teman. Hari ini kelompok kami membahas tiga hal yang saling terhubung: jenis baterai apa saja yang dipakai di pertanian, rumus cepat menghitung kemampuan baterai, lalu sumber energi masa depan yang realistis menggantikan solar di lahan.
 
-*Transisi:* Sebelum masuk ke jenis baterainya, mari lihat dulu seberapa besar energi yang sebenarnya dipakai oleh sektor pangan.
+*Transisi:* Sebelum masuk ke jenis baterainya, mari lihat seberapa besar energi yang sebenarnya dipakai oleh sektor pangan.
 
 ### Slide 02: Konteks Energi Pangan (30%)
-**Pesan utama: Rantai pangan dunia menyerap sekitar 30 persen energi global, dan baterai menjadi jembatan supaya lahan bisa lepas dari solar.**
+**Pesan utama: Sekitar 30 persen energi dunia terserap rantai pangan, dan baterai menjadi penyangga agar lahan bisa beralih dari solar.**
 
-Menurut laporan gabungan FAO dan IRENA, sekitar sepertiga energi dunia dipakai untuk memproduksi, mengolah, sampai mendistribusikan pangan. `[KLIK]` Di lapangan, beban terbesarnya ada di pompa irigasi, mesin traktor, dan pendingin pascapanen yang mayoritas masih memakai solar. `[KLIK]` Padahal di sekitar lahan ada matahari dan limbah organik; masalahnya cuma satu, energi itu butuh disimpan dengan baterai yang tepat.
+Menurut laporan gabungan FAO dan IRENA, hampir sepertiga energi global dipakai untuk memproduksi hingga mengolah pangan. `[KLIK]` Di lapangan, beban terbesar ada pada pompa irigasi, traktor, dan pendingin pascapanen yang mayoritas masih memakai solar. `[KLIK]` Padahal energi matahari dan limbah organik melimpah di sekitar lahan; kuncinya adalah menyimpan energi itu dengan baterai yang tepat.
 
-*Transisi:* Karena itu, pembahasan kita hari ini terbagi jadi dua alur yang saling terhubung.
+*Transisi:* Karena tiap alat tani punya tuntutan berbeda, mari lihat peta seluruh jenis baterai yang dipakai di pertanian.
 
-### Slide 03: Peta Alur Pembahasan
-**Pesan utama: Kita mulai dari jenis baterainya, belajar cara menghitung kapasitas dan lama pakainya, baru melihat sumber energi masa depan yang mengisinya.**
+### Slide 03: Peta Jenis Baterai Pertanian
+**Pesan utama: Baterai pertanian terbagi empat kelompok peran: konvensional, andalan utama hari ini, stasioner-transisi, serta riset dan pelengkap.**
 
-Supaya gampang diingat, alurnya dibagi tiga. `[KLIK]` Pertama, kita bedah semua jenis baterai yang dipakai di lahan dan kecocokan alatnya. `[KLIK]` Kedua, kita masuk ke rumus dasar supaya bisa menghitung sendiri berapa jam baterai kuat menyalakan pompa dan berapa lama mengisinya. `[KLIK]` Ketiga, kita lihat sumber energi masa depan yang realistis mengisi baterai tersebut, termasuk potensi di Indonesia.
+Ini gambaran sekali lihat seluruh jenis baterai yang kita bahas. `[KLIK]` Di lapisan konvensional ada timbal-asam yang masih akrab di desa. `[KLIK]` Andalan utama hari ini adalah Lithium-ion, terbagi antara LFP yang awet dan NMC yang ringan. `[KLIK]` Untuk skala stasioner desa dan masa transisi ada Flow battery dan Sodium-ion sementara baterai nikel mulai ditinggalkan. `[KLIK]` Terakhir ada solid-state yang masih riset, plus superkapasitor sebagai pelindung lonjakan arus start.
 
-*Transisi:* Langsung masuk ke bagian pertama: jenis baterai yang digunakan di bidang pertanian.
+*Transisi:* Kita bedah mulai dari yang paling umum ditemui di lahan: baterai timbal-asam.
 
-### Slide 04: Pembuka Bagian 01
-**Pesan utama: Pemilihan baterai di pertanian bergantung pada bobot alat, frekuensi pakai, dan biaya per siklus.**
+### Slide 04: Timbal-Asam (Flooded, AGM, Gel)
+**Pesan utama: Timbal-asam masih dominan untuk starter mesin dan pompa kecil karena murah di awal, tapi batas aman pakainya cuma separuh kapasitas.**
 
-Masuk ke bagian pertama. Di bengkel dan lahan pertanian, setiap alat punya tuntutan berbeda: ada yang butuh arus start besar sebentar, ada yang butuh bobot sangat ringan supaya bisa terbang, dan ada yang diam di gudang bertahun-tahun. Kita mulai dari baterai yang paling sering ditemui di desa: timbal-asam.
+Aki timbal-asam terdiri dari tipe basah flooded, AGM, dan Gel yang minim perawatan. `[KLIK]` Densitas energinya rendah di 30 sampai 50 Wh/kg dengan efisiensi 75 sampai 80 persen, jadi fisiknya berat. `[KLIK]` Siklus hidupnya 500 sampai 1.000 siklus dan tidak boleh sering dikuras melebihi 50 persen DoD agar tidak cepat sulfasi, walau tingkat daur ulang timbalnya memang sangat tinggi di atas 95 persen. `[KLIK]` Di lapangan, aki ini dipakai untuk starter traktor, pompa surya kecil, dan cadangan listrik kandang.
 
-*Transisi:* Jenis pertama adalah aki timbal-asam.
+*Transisi:* Untuk alat harian yang butuh lebih ringan, awet, dan bisa dikuras dalam, pertanian modern beralih ke Lithium-ion.
 
-### Slide 05: Timbal-Asam (Flooded, AGM, Gel)
-**Pesan utama: Timbal-asam masih dominan untuk starter mesin dan pompa kecil karena murah di awal, tapi batas pakai aman hanya separuh kapasitas.**
+### Slide 05: Lithium-Ion (LFP vs NMC) & Contoh Alat Nyata
+**Pesan utama: Pilih LFP saat mengejar keawetan harian dan aman panas, pilih NMC saat bobot ringan menentukan muatan alat.**
 
-Timbal-asam ada tiga tipe utama: flooded atau aki basah yang perlu tambah air suling, lalu AGM dan Gel yang tertutup rapat sehingga minim perawatan. `[KLIK]` Kelemahannya terlihat jelas di angka densitas yang hanya 30 sampai 50 Wh/kg, artinya fisiknya sangat berat. `[KLIK]` Siklus pakainya juga terbatas di 500 sampai 1.000 siklus, jangan sering dikuras di bawah 50 persen DoD agar tidak cepat soak, meski tingkat daur ulang timbalnya memang sangat tinggi di atas 95 persen. `[KLIK]` Di lapangan, aki ini paling sering dipakai untuk starter traktor, pompa surya kecil, dan cadangan listrik kandang.
+Harga Lithium-ion sudah turun 90 persen sejak 2010 dengan efisiensi 90 sampai 95 persen. `[KLIK]` Di kiri, LFP bebas kobalt, tahan suhu sawah yang panas, dan awet 2.000 sampai 7.000 siklus sehingga menguasai 80 persen penyimpanan energi baru; contohnya di pompa surya dan traktor listrik seperti Fendt e100 Vario berkapasitas 100 kWh dengan pengisian cepat DC 80 kW. `[KLIK]` Di kanan, NMC lebih padat hingga 280 Wh/kg jadi cocok untuk alat terbang seperti drone semprot DJI Agras T50 berkapasitas 1,57 kWh yang bisa diisi ulang 9 sampai 12 menit.
 
-*Transisi:* Kalau ingin baterai yang lebih ringan, awet, dan bisa dikuras lebih dalam, industri pertanian kini beralih ke Lithium-ion.
+*Transisi:* Selain timbal-asam dan Lithium-ion, bagaimana posisi baterai nikel, flow battery, sodium-ion, solid-state, dan superkapasitor?
 
-### Slide 06: Lithium-Ion (LFP vs NMC)
-**Pesan utama: Di pertanian, LFP menang di keawetan dan keamanan panas, sedangkan NMC dipilih saat bobot alat menjadi batas utama.**
+### Slide 06: Baterai Lain & Pelengkap (Nikel, Flow, Sodium-Ion, Solid-State, Superkapasitor)
+**Pesan utama: Baterai nikel makin tergeser, Flow dan Sodium-ion mengisi penyimpanan stasioner desa, solid-state masih riset, dan superkapasitor melindungi baterai utama.**
 
-Harga baterai Lithium-ion sudah turun sekitar 90 persen sejak 2010 menurut IEA, dengan efisiensi pengisian bolak-balik di kisaran 90 sampai 95 persen. `[KLIK]` Pertama ada LFP atau LiFePO4: tidak memakai nikel atau kobalt, lebih stabil di suhu panas lapangan, dan umurnya bisa 2.000 sampai 7.000 siklus. Karena itu LFP menguasai 80 persen penyimpanan energi baru. `[KLIK]` Kedua ada NMC: densitasnya jauh lebih padat hingga 280 Wh/kg sehingga ringan, tapi lebih mahal dan sensitif panas, jadi dipakai khusus pada drone semprot dan robot panen.
+Kita bahas keempatnya secara ringkas dan jujur. `[KLIK]` Pertama, NiCd dan NiMH makin ditinggalkan karena kalah padat dan kadmium dibatasi Regulasi Baterai Eropa 2023/1542. `[KLIK]` Kedua, Vanadium Redox Flow Battery menyimpan energi di tangki cairan terpisah hingga 10.000 sampai 20.000 siklus elektrolit, cocok untuk gudang dingin dan mikrogrid durasi panjang 4 sampai 12 jam. `[KLIK]` Ketiga, Sodium-ion tanpa litium berpotensi 30 persen lebih murah dari LFP untuk desa, sementara solid-state baru realistis setelah 2030. `[KLIK]` Keempat, superkapasitor bukan baterai, tapi dipasangkan sebagai HESS untuk menyerap lonjakan start motor pompa dan traktor.
 
-*Transisi:* Supaya tidak hanya teori, mari lihat dua alat pertanian nyata yang sudah diproduksi memakai baterai ini.
+*Transisi:* Sekarang kita rangkum semua jenis baterai tadi sekaligus memasangkannya ke tiap alat pertanian.
 
-### Slide 07: Contoh Nyata (Traktor & Drone Listrik)
-**Pesan utama: Traktor butuh kapasitas besar dan torsi tinggi, sedangkan drone penyemprot mengejar bobot ringan dan isi ulang super cepat.**
+### Slide 07: Perbandingan & Matriks "Baterai Mana untuk Alat Apa?"
+**Pesan utama: Cara memilih baterai pertanian selalu dimulai dari karakter alatnya: diam, bergerak di tanah, terbang, atau ditinggal di sawah.**
 
-Ini dua contoh spesifikasi pabrikan asli. `[KLIK]` Di kiri ada traktor listrik Fendt e100 Vario dengan paket baterai 100 kWh, daya kontinu 55 kW, torsi puncak 347 Nm, dan bisa diisi cepat DC hingga 80 kW. `[KLIK]` Di kanan ada drone semprot DJI Agras T50 yang banyak dipakai di perkebunan sawit dan padi: baterai DB1560-nya sekitar 1,57 kWh dengan bobot 12,1 kg, bisa diisi ulang 9 sampai 12 menit memakai charger 9 kW. Keduanya menunjukkan kenapa kimia Lithium-ion sangat krusial untuk alat bergerak.
+Kalau ditanya dosen baterai mana paling bagus, jawabannya tergantung alat. `[KLIK]` Pompa irigasi surya paling hemat jangka panjang memakai LFP, atau timbal-asam bila modal awal terbatas. `[KLIK]` Traktor listrik memadukan paket besar LFP atau NMC dengan superkapasitor peredam lonjakan torsi. `[KLIK]` Drone semprot wajib NMC karena tiap kilogram mengurangi daya angkut tangki. `[KLIK]` Gudang dingin dan mikrogrid durasi panjang cocok memakai LFP atau Flow VRFB. `[KLIK]` Sedangkan sensor IoT butuh baterai primer Li-SOCl2 atau LFP mini berswa-lepas amat rendah.
 
-*Transisi:* Lalu bagaimana nasib baterai lama berbasis nikel seperti NiCd dan NiMH?
+*Transisi:* Setelah tahu jenis dan kecocokan baterainya, bagaimana cara menghitung berapa jam alat bisa menyala dan berapa lama mengisinya?
 
-### Slide 08: Baterai Nikel (NiMH & NiCd)
-**Pesan utama: Baterai NiCd dan NiMH makin ditinggalkan karena kalah efisien dari Lithium-ion dan terbentur aturan lingkungan soal kadmium.**
+### Slide 08: Rumus Inti Baterai (Wh, C-rate, DoD, Efisiensi, Waktu Cas)
+**Pesan utama: Ingat urutan emasnya: hitung Wh dulu, cek C-rate aman, kalikan DoD dan efisiensi, lalu bagi Watt beban.**
 
-Dulu baterai berbasis nikel sering ada di perkakas kebun nirkabel dan alat ukur lapangan. Sekarang posisinya tergeser karena tiga hal. `[KLIK]` Pertama, densitasnya cuma 60 sampai 120 Wh/kg dan cepat habis sendiri saat disimpan. `[KLIK]` Kedua, NiCd punya efek memori bila dicas sebelum kosong. `[KLIK]` Ketiga, kadmium merupakan logam berat beracun bagi tanah, sehingga Regulasi Baterai Eropa 2023/1542 makin membatasinya.
+Semua hitungan baterai di lapangan bertumpu pada empat rumus ini. Pertama, energi sebenarnya adalah Wh sama dengan V dikali Ah. `[KLIK]` Kedua, C-rate adalah arus dibagi kapasitas nominal untuk cek batas arus aman: timbal-asam di 0,05 sampai 0,2C, LFP 1C ke atas, dan drone NMC bisa 10C. `[KLIK]` Ketiga, energi yang aman dipakai harus dikali batas DoD dan efisiensi inverter-baterai. `[KLIK]` Keempat, bagi energi efektif dengan daya alat untuk dapat jam nyala; dan untuk waktu cas, bagi Ah yang diisi dengan arus charger lalu kali faktor rugi 1,1 sampai 1,3. Catatan: khusus aki timbal-asam berarus besar, berlaku efek Peukert yang menyusutkan kapasitas efektif (rincian lengkap tersedia di `/materi`).
 
-*Transisi:* Kalau tadi semua baterai menyatukan elektroda di dalam satu kotak, jenis berikutnya justru menyimpan energi dalam tangki cairan.
+*Transisi:* Mari langsung kita uji empat rumus tadi pada kasus nyata pompa irigasi tenaga surya.
 
-### Slide 09: Flow Battery (Vanadium Redox)
-**Pesan utama: Keunggulan unik flow battery adalah daya dan kapasitasnya bisa diperbesar terpisah, cocok untuk mikrogrid pertanian besar.**
+### Slide 09: Contoh Hitung Pompa Irigasi Tenaga Surya
+**Pesan utama: Satu aki 12 V 100 Ah menghasilkan energi efektif 510 Wh untuk menyalakan pompa 60 W selama 8,50 jam, dan butuh 6,00 jam untuk diisi ulang.**
 
-Pada Vanadium Redox Flow Battery, energi disimpan dalam dua tangki cairan elektrolit di luar sel. Jadi kalau butuh listrik tahan lebih lama, kita cukup memperbesar tangkinya tanpa mengganti stack di tengah. `[KLIK]` Umur elektrolitnya mencapai 10.000 sampai 20.000 siklus, meski komponen stack dan membran tetap butuh peremajaan berkala. `[KLIK]` Baterai ini unggul untuk penyimpanan durasi panjang 4 sampai 12 jam ke atas. `[KLIK]` Kekurangannya, efisiensi di 70 sampai 85 persen dan fisiknya sangat besar sehingga hanya cocok untuk stasioner seperti mikrogrid kawasan tani atau rumah kaca besar.
+Kita praktikkan langsung pada pompa irigasi surya 60 Watt dengan aki timbal-asam 12 volt 100 Ah, DoD 50 persen, dan efisiensi 85 persen. `[KLIK]` Langkah satu, energi nominal 12 kali 100 sama dengan 1.200 Wh. `[KLIK]` Langkah dua, dikali DoD 0,50 dan efisiensi 0,85, energi yang aman dipakai tinggal 510 Wh. `[KLIK]` Langkah tiga, 510 Wh dibagi 60 Watt sama dengan 8,50 jam nyala. `[KLIK]` Langkah empat, untuk mengisi kembali 50 Ah yang terpakai memakai charger 10 Ampere dan faktor rugi 1,2, butuh tepat 6 jam penuh.
 
-*Transisi:* Selain flow battery, ada dua teknologi yang ramai dibicarakan untuk masa depan: Sodium-ion dan Solid-state.
+*Transisi:* Baterai dan cara menghitungnya sudah jelas. Sekarang kita masuk ke pertanyaan kedua: dari mana sumber energi pertanian ke depannya?
 
-### Slide 10: Sodium-Ion & Solid-State
-**Pesan utama: Sodium-ion realistis masuk ke penyimpanan desa dalam beberapa tahun dekat, sedangkan solid-state masih di tahap riset menuju pasca-2030.**
+### Slide 10: Sumber Energi Pertanian ke Depan
+**Pesan utama: Tenaga surya paling cepat diterapkan di lahan, dilengkapi biogas, angin, dan mikrohidro untuk malam hari, sementara hidrogen lebih realistis untuk pupuk dan skala koperasi.**
 
-Kita perlu jujur soal tingkat kesiapan teknologi baru. `[KLIK]` Pertama, Sodium-ion memakai natrium yang melimpah tanpa litium. IEA mencatat biaya produksinya berpotensi sampai 30 persen lebih murah dari LFP, jadi sangat menarik untuk penyimpanan listrik desa berbiaya rendah meski densitasnya sedikit di bawah LFP. `[KLIK]` Kedua, Solid-state memang menjanjikan keamanan tinggi dan kapasitas lebih besar karena memakai elektrolit padat, tapi IEA menegaskan komersialisasinya baru mengarah ke setelah 2030 akibat kendala manufaktur dan antarmuka elektroda.
+Di sisi sumber energi masa depan, semuanya bekerja saling melengkapi. `[KLIK]` Pertama, tenaga surya lewat pompa irigasi yang menaikkan pendapatan petani India lebih dari 50 persen menurut FAO, dan agrivoltaik Fraunhofer ISE yang menaikkan efisiensi lahan lebih dari 60 persen. `[KLIK]` Kedua, biogas dari kotoran ternak dan residu panen bisa menyala malam hari sekaligus menghasilkan pupuk digestate, dengan potensi global hampir 1.000 bcme. `[KLIK]` Ketiga, turbin angin kecil efektif di pesisir terbuka, sedangkan mikrohidro bisa dipasang langsung di saluran irigasi desa. `[KLIK]` Keempat, kita perlu jujur soal hidrogen hijau: efisiensi listriknya baru 30 sampai 40 persen, sehingga lebih realistis untuk bahan baku pupuk amonia hijau lewat hub koperasi.
 
-*Transisi:* Sebelum menutup bagian baterai, ada satu perangkat pelengkap yang bukan baterai tapi sering menyelamatkan umur baterai alat tani.
+*Transisi:* Lalu bagaimana semua pembangkit lokal dan baterai ini disatukan di lahan, khususnya untuk konteks Indonesia?
 
-### Slide 11: Pelengkap (Superkapasitor / HESS)
-**Pesan utama: Superkapasitor menyimpan energi sedikit, tapi daya sesaatnya sangat tinggi untuk menyerap lonjakan arus start motor.**
-
-Superkapasitor bukan baterai karena menyimpan muatan secara elektrostatis. `[KLIK]` Keunggulannya, ia tahan lebih dari 100.000 siklus dan merespons dalam hitungan detik. `[KLIK]` Memang energinya kecil, hanya 5 sampai 10 Wh/kg, jadi tidak bisa menggantikan baterai utama. `[KLIK]` Tapi saat dipasangkan sebagai HESS di pompa surya atau traktor listrik, superkapasitor menyerap lonjakan arus saat start motor atau membajak tanah keras, sehingga arus dari baterai Li-ion tetap rata dan umur pakainya jauh lebih awet.
-
-*Transisi:* Mari kita rangkum semua jenis baterai tadi dalam satu tabel perbandingan.
-
-### Slide 12: Tabel Perbandingan Baterai
-**Pesan utama: Jika dihitung biaya per siklus jangka panjang, LFP unggul untuk pemakaian harian, sementara VRFB unggul di durasi panjang.**
-
-Tabel ini memudahkan kita membandingkan keenam kimia secara cepat. `[KLIK]` Timbal-asam murah di awal tapi siklus pendek. `[KLIK]` LFP paling seimbang untuk pemakaian harian karena efisiensi 90 sampai 95 persen dan LCOS rendah. `[KLIK]` NMC padat energi tapi mahal. `[KLIK]` NiMH dan NiCd makin tergeser. `[KLIK]` Flow battery VRFB juara di durasi panjang. `[KLIK]` Dan Sodium-ion menyusul sebagai alternatif murah untuk penyimpanan stasioner desa.
-
-*Transisi:* Sekarang kita terjemahkan angka tabel itu langsung ke alat pertanian di lapangan.
-
-### Slide 13: Matriks Pemilihan (Cocok untuk Alat Apa?)
-**Pesan utama: Kuncinya sederhana: cek dulu apakah alatnya diam, berjalan di tanah, terbang, atau ditinggal di sawah bertahun-tahun.**
-
-Kalau ditanya baterai mana yang paling bagus, jawabannya tergantung alatnya. `[KLIK]` Pompa irigasi surya cocok dengan LFP, atau timbal-asam bila modal awal sangat terbatas, apalagi kalau ditambah tandon air. `[KLIK]` Traktor listrik butuh LFP atau NMC kapasitas besar plus superkapasitor peredam lonjakan torsi. `[KLIK]` Drone penyemprot wajib NMC karena bobot langsung menentukan muatan tangki. `[KLIK]` Sedangkan sensor IoT kelembapan tanah cocok memakai Li-SOCl2 yang tahan bertahun-tahun atau LFP mini dengan panel surya kecil.
-
-*Transisi:* Setelah tahu jenis baterainya, bagaimana cara menghitung energi, arus aman, dan lama pakainya di lahan? Kita masuk ke bagian kedua: rumus dasar baterai.
-
-### Slide 14: Bagian 02 - Dasar Energi & Susunan Sel (`nS mP`)
-**Pesan utama: Kapasitas Ah saja belum cukup; kalikan dengan tegangan V supaya tahu energi sebenarnya dalam Wh.**
-
-Masuk ke bagian kedua tentang perhitungan dasar baterai. Di lapangan orang sering hanya melihat angka Ah, padahal energi sesungguhnya adalah hasil kali tegangan V dan kapasitas Ah, yang dinyatakan dalam Watt-hour atau Wh. `[KLIK]` Dari hukum daya P sama dengan V kali I, energi juga setara daya dikali jam pemakaian, dan dibagi 1.000 untuk jadi kWh. `[KLIK]` Untuk mencapai tegangan dan kapasitas alat tani, sel dirangkai seri-paralel: seri menaikkan tegangan, paralel menaikkan kapasitas Ah. Contohnya paket LFP 4S2P dari sel 3,2 volt 50 Ah menghasilkan 12,8 volt 100 Ah atau 1,28 kWh.
-
-*Transisi:* Setelah tahu jumlah energinya, pertanyaan berikutnya adalah seberapa cepat arus boleh ditarik dari baterai tersebut.
-
-### Slide 15: C-rate & Arus Maksimal
-**Pesan utama: C-rate mengukur kecepatan arus terhadap kapasitas baterai; 1C berarti baterai kosong dalam 1 jam.**
-
-Kalau kapasitas adalah ukuran tangki air, maka C-rate adalah lebar kerannya. Rumusnya arus I dibagi kapasitas nominal C. `[KLIK]` Dari sini kita bisa menghitung arus kontinu maksimal yang aman ditarik alat tani. `[KLIK]` Semakin besar C-rate, semakin singkat waktu pengosongan idealnya: 0,2C sekitar 5 jam, 1C sekitar 1 jam. Di kanan terlihat bedanya di lapangan: timbal-asam ideal di 0,05 sampai 0,2C, LFP nyaman di 1C ke atas untuk pompa dan traktor, sedangkan power cell NMC di drone semprot sanggup melepas arus hingga 10C atau 300 Ampere pada paket 30 Ah.
-
-*Transisi:* Namun di dunia nyata, energi yang tercetak di label tidak semuanya boleh dipakai. Mari lihat faktor DoD, efisiensi, dan hukum Peukert.
-
-### Slide 16: Energi Efektif, DoD, Peukert & Waktu Pakai
-**Pesan utama: Selalu kalikan energi nominal dengan batas DoD dan efisiensi sebelum membaginya dengan daya alat.**
-
-Ini rumus paling sering menyelamatkan kita dari salah hitung di lapangan. Energi yang benar-benar bisa dipakai bukan V kali Ah penuh, melainkan harus dikali batas Depth of Discharge dan efisiensi sistem seperti inverter dan baterai. `[KLIK]` Setelah dapat energi efektifnya, barulah dibagi daya beban dalam Watt untuk memperoleh jam pemakaian. `[KLIK]` Khusus aki timbal-asam, ada efek Peukert dengan eksponen k sekitar 1,1 sampai 1,3, umumnya 1,25: makin besar arus yang ditarik, kapasitas efektifnya makin menyusut. Sebagai gambaran, aki 100 Ah yang ditarik 25 Ampere bukan bertahan 4 jam, tapi turun menjadi sekitar 2,67 jam.
-
-*Transisi:* Setelah baterai terpakai di lahan, berapa lama waktu yang dibutuhkan untuk mengisinya kembali?
-
-### Slide 17: Waktu Pengisian & Faktor Rugi
-**Pesan utama: Pengisian tidak pernah secepat Ah dibagi arus charger karena ada rugi panas dan perlambatan di tahap akhir.**
-
-Untuk menghitung lama pengisian, kita bagi kapasitas Ah yang ingin diisi dengan arus charger, lalu wajib dikali faktor rugi sekitar 1,1 pada Lithium-ion dan 1,2 sampai 1,3 pada timbal-asam. `[KLIK]` Daya listrik yang dibutuhkan pengisi adalah tegangan cas dikali arus cas. `[KLIK]` Mengapa selalu lebih lambat dari hitungan ideal? Karena baterai tidak diisi dengan arus penuh sampai 100 persen. Pada Lithium-ion memakai metode CC-CV: arus tetap sampai sekitar 70 sampai 80 persen, lalu melambat saat tegangan dijaga konstan, dan langsung berhenti tanpa float. Pada timbal-asam ada tiga tahap: bulk, absorption yang melambat untuk mengisi 30 persen terakhir, lalu float untuk menjaga muatan.
-
-*Transisi:* Supaya semua rumus tadi langsung terasa di praktik pertanian, mari kita hitung bersama kasus pompa irigasi tenaga surya.
-
-### Slide 18: Contoh Hitung Pompa Irigasi Tenaga Surya
-**Pesan utama: Ingat urutannya: hitung Wh dulu, kali DoD dan efisiensi, baru bagi daya beban.**
-
-Mari kita buktikan langsung di kasus nyata: pompa irigasi surya 60 Watt memakai satu aki timbal-asam 12 volt 100 Ah, batas DoD 50 persen, dan efisiensi sistem 85 persen. `[KLIK]` Langkah satu, cari energi nominal: 12 volt dikali 100 Ah sama dengan 1.200 Wh. `[KLIK]` Langkah dua, kalikan dengan DoD 0,50 dan efisiensi 0,85, hasilnya energi yang aman dipakai tinggal 510 Wh. `[KLIK]` Langkah tiga, 510 Wh dibagi daya pompa 60 Watt menghasilkan tepat 8,50 jam nyala. Lalu saat diisi ulang dengan charger 10 Ampere dan faktor rugi 1,2, 50 Ah yang terpakai butuh 6 jam penuh.
-
-*Transisi:* Sekarang bagaimana kalau dibalik: kita punya daftar alat di kebun, lalu ingin merancang berapa besar baterai yang harus dibeli?
-
-### Slide 19: Perancangan Kapasitas Baterai Lahan
-**Pesan utama: Untuk beban lahan yang sama persis, baterai LFP butuh kapasitas nominal hampir setengah lebih kecil daripada timbal-asam.**
-
-Ini rumus penutup untuk merancang bank baterai di lahan pertanian: jumlahkan energi harian semua alat, kalikan jumlah hari otonomi saat mendung, lalu bagi dengan tegangan sistem, DoD maksimal, dan efisiensi. `[KLIK]` Kita uji pada kebun dengan beban 920 Wh per hari (pompa, lampu kandang, dan sensor IoT) untuk 2 hari cadangan di sistem 24 volt. Memakai timbal-asam butuh 191,67 Ah atau beli 200 Ah, sedangkan LFP cukup 106,48 Ah, 44 persen lebih ringkas karena boleh dikuras 80 persen dengan efisiensi 90 persen. `[KLIK]` Untuk mengisi energi 920 Wh harian tadi dengan rata-rata matahari Indonesia 4,8 peak sun hours, cukup panel surya 300 Wp.
-
-*Transisi:* Sekarang kita sudah tahu jenis baterai dan cara menghitung ukurannya. Pertanyaan terakhir: dari mana sumber energi masa depan yang akan mengisi baterai-baterai ini di lahan?
-
-### Slide 20: Pembuka Bagian 03
-**Pesan utama: Pertanian masa depan tidak membeli semua energi dari luar, tapi memanen energi langsung dari matahari, limbah, air, dan angin di sekitar lahan.**
-
-Masuk ke bagian ketiga. Karena sifat energi terbarukan tidak selalu mengalir 24 jam, pembahasan sumber energi masa depan ini selalu berpasangan dengan baterai dan perhitungan ukuran yang baru saja kita bahas. Kita mulai dari sumber paling melimpah di negara tropis: tenaga surya.
-
-*Transisi:* Pertama, tenaga surya, agrivoltaik, dan pompa irigasi.
-
-### Slide 21: Tenaga Surya, Agrivoltaik & Pompa Irigasi
-**Pesan utama: Tenaga surya menjadi tulang punggung paling cepat diterapkan lewat pompa irigasi dan agrivoltaik, dengan baterai sebagai penyeimbang siang-malam.**
-
-Di kiri kita melihat konsep agrivoltaik: panel surya dipasang setinggi 5 meter di atas lahan supaya traktor dan tanaman tetap bekerja di bawahnya. `[KLIK]` Uji coba Fraunhofer ISE di Jerman menunjukkan efisiensi lahan gabungan naik lebih dari 60 persen; jujurnya memang hasil kentang dan gandum sempat turun sekitar 18 sampai 19 persen karena naungan, tapi nilai total lahan jauh lebih tinggi dan naungan membantu mengurangi penguapan air. `[KLIK]` Untuk pompa irigasi surya, laporan FAO mencatat pendapatan petani di India naik minimal 50 persen dibanding tadah hujan. Tantangannya ada pada malam dan cuaca mendung, yang ditutup oleh baterai LFP atau tandon air.
-
-*Transisi:* Kalau matahari hanya ada siang hari, bagaimana dengan energi yang bisa dinyalakan kapan saja dari limbah lahan sendiri?
-
-### Slide 22: Biogas, Biomassa, Angin & Mikrohidro
-**Pesan utama: Biogas, angin kecil, dan mikrohidro melengkapi tenaga surya karena bisa memasok listrik di malam hari atau terus-menerus.**
-
-`[KLIK]` Pertanian punya limbah melimpah dari kotoran ternak dan residu panen. Lewat digester biogas, limbah itu diubah jadi gas dan listrik yang bisa dinyalakan kapan saja, sekaligus menghasilkan pupuk organik digestate. IEA 2025 mencatat potensi biogas berkelanjutan global hampir 1.000 bcme tanpa mengganggu lahan pangan. `[KLIK]` Di wilayah pesisir atau lahan terbuka seperti NTT dan Sulawesi Selatan, turbin angin skala kecil bisa membantu mengisi baterai saat malam. `[KLIK]` Sedangkan di desa beririgasi perbukitan, mikrohidro bisa dipasang di saluran air dengan kontrol variable-speed agar tetap aman di musim kemarau.
-
-*Transisi:* Lalu bagaimana dengan hidrogen hijau dan amonia hijau yang sering muncul di berita? Mari lihat kelayakannya secara jujur.
-
-### Slide 23: Hidrogen & Amonia Hijau (Realistis?)
-**Pesan utama: Untuk listrik harian di lahan, baterai jauh lebih efisien dari hidrogen; hidrogen dan amonia hijau lebih tepat untuk industri pupuk dan skala koperasi.**
-
-Banyak berita memuji hidrogen hijau seolah langsung menggantikan semua traktor besok. Faktanya, efisiensi listrik ke hidrogen lalu balik ke listrik hanya sekitar 30 sampai 40 persen, jauh di bawah baterai Li-ion yang 90 sampai 95 persen, dengan biaya di atas 250 EUR/MWh. `[KLIK]` Peran paling masuk akal justru sebagai bahan baku pupuk nitrogen atau amonia hijau dan penyimpanan lintas musim. `[KLIK]` Studi kelayakan 2025 juga menegaskan elektroliser untuk satu kebun tunggal belum ekonomis karena pemakaiannya musiman; model paling realistis adalah hub koperasi bersama lintas kelompok tani.
-
-*Transisi:* Kalau bukan satu pembangkit tunggal, lalu sistem seperti apa yang paling mungkin berkembang di lapangan?
-
-### Slide 24: Mikrogrid Hibrida & Konteks Indonesia
+### Slide 11: Mikrogrid Hibrida & Potensi EBT Indonesia
 **Pesan utama: Mikrogrid hibrida yang memadukan surya, biogas, dan baterai adalah arsitektur paling adaptif, apalagi potensi EBT Indonesia sangat besar.**
 
-Ini gambaran utuh pertanian energi masa depan. Siang hari panel surya mengisi baterai LFP atau Flow; malam atau musim hujan biogas dan mikrohidro menopang. Listriknya dipakai untuk pompa presisi, gudang dingin, sensor IoT, sampai traktor listrik yang saat parkir di luar musim tanam bisa menyuplai balik listrik lewat skema V2G. `[KLIK]` Lihat data Kementerian ESDM 2026 di bawah: potensi EBT Indonesia mencapai 3.687 GW, didominasi surya 3.294 GW, air 95 GW, dan bioenergi 57 GW, tapi kapasitas terpasangnya baru 16,28 GW atau kurang dari 0,5 persen. Artinya peluang penerapannya di pertanian kita masih amat besar.
+Ini gambaran utuh pertanian energi masa depan. Siang hari panel surya mengisi baterai LFP atau Flow; malam atau musim hujan biogas dan mikrohidro ikut menopang. Listriknya menggerakkan pompa presisi, gudang dingin, sensor IoT, sampai traktor listrik yang saat parkir bisa menjadi cadangan daya V2G ke mikrogrid. `[KLIK]` Menurut data Kementerian ESDM 2026, potensi EBT Indonesia mencapai 3.687 GW didominasi surya 3.294 GW, air 95 GW, dan bioenergi 57 GW, namun pemanfaatannya baru 16,28 GW atau kurang dari 0,5 persen. Ruangnya masih amat besar.
 
-*Transisi:* Sebagai penutup, apa kesimpulan paling realistis yang perlu kita bawa pulang hari ini?
+*Transisi:* Sebagai penutup, apa tiga langkah paling realistis yang perlu kita bawa pulang hari ini?
 
-### Slide 25: Kesimpulan Realistis & Penutup
+### Slide 12: Kesimpulan Realistis & Penutup
 **Pesan utama: Strategi terbaik adalah memadukan teknologi yang sudah terbukti hari ini sambil menyiapkan infrastruktur untuk tahap berikutnya.**
 
-Jadi kesimpulannya tidak muluk-muluk. `[KLIK]` Jangka pendek sekarang, kombinasi paling realistis adalah pompa surya, baterai LFP, drone NMC, dan biogas limbah ternak. `[KLIK]` Jangka menengah, mikrogrid hibrida pedesaan, baterai Sodium-ion yang lebih murah, dan traktor listrik kecil mulai masuk. `[KLIK]` Baru untuk jangka panjang pasca-2030 kita melihat peran solid-state, armada V2G, dan hub koperasi pupuk amonia hijau. Semua data lengkap, rumus, kalkulator mini, dan 30 sumber pustaka tersedia di halaman bacaan pendamping. Terima kasih Pak Aldon dan teman-teman, kami buka sesi tanya jawab.
+Jadi kesimpulannya tiga tahap yang realistis. `[KLIK]` Jangka pendek sekarang, langsung fokus pada pompa surya, baterai LFP, drone NMC, dan biogas limbah ternak. `[KLIK]` Jangka menengah, mikrogrid hibrida desa, Sodium-ion yang lebih murah, dan traktor listrik kecil mulai masuk. `[KLIK]` Baru untuk jangka panjang pasca-2030 kita melihat peran solid-state, traktor V2G, dan hub koperasi pupuk amonia hijau. Semua data lengkap, rumus lanjutan, kalkulator mini, dan 30 daftar pustaka sudah kami rangkum di halaman bacaan `/materi`. Terima kasih Pak Aldon dan teman-teman, kami buka sesi tanya jawab.
 
 ---
 
@@ -247,24 +142,24 @@ Jadi kesimpulannya tidak muluk-muluk. `[KLIK]` Jangka pendek sekarang, kombinasi
 6. **Mengapa di literatur ada yang menulis siklus flow battery 2.000-2.500, tapi sumber lain menulis 10.000-20.000?**
    - **Jawaban:** Karena bagian yang diukur berbeda. Cairan elektrolit vanadium sendiri hampir tidak terdegradasi sehingga bisa 10.000-20.000 siklus (Pinoski et al., 2026), tetapi komponen *cell stack*, membran, dan pompa tetap memerlukan penggantian atau perawatan berkala lebih awal (Gharbia et al., 2026).
 7. **Di agrivoltaik, apakah panel surya di atas sawah tidak menghalangi fotosintesis tanaman?**
-   - **Jawaban:** Betul, sebagian cahaya terhalang. Pada pilot Fraunhofer ISE di Jerman, panen kentang dan gandum turun 18-19%, sedangkan rumput pakan hanya turun 5,3%. Namun efisiensi lahan gabungan tetap naik di atas 60% karena ada panen listrik, dan di daerah panas tropis naungan parsial justru menekan penguapan air. Kuncinya memilih tanaman toleran teduh atau mengatur jarak panel.
+   - **Jawaban:** Betul, sebagian cahaya terhalang. Pada pilot Fraunhofer ISE di Jerman, panen kentang dan gandum turun 18-19%, sedangkan rumput pakan hanya turun 5,3%. Namun efisiensi lahan gabungan tetap naik di atas 60% karena ada panen listrik, dan di daerah panas tropis naungan parsial justru menekan penguapan air.
 8. **Kalau traktor pakai hidrogen hijau, kenapa dibilang kurang realistis untuk petani kecil sekarang?**
    - **Jawaban:** Ada dua sebab: efisiensi listrik -> hidrogen -> listrik baru 30-40% (banyak energi terbuang dibanding baterai 90-95%), dan biaya elektroliser sangat mahal jika hanya dipakai musiman di satu lahan. Karena itu studi 2025 menyarankan model hub koperasi dan fokus ke pupuk amonia hijau dulu.
 9. **Apa keuntungan nyata memasang superkapasitor bersama baterai di traktor atau pompa?**
    - **Jawaban:** Superkapasitor menyerap lonjakan arus sesaat ketika motor pompa mulai berputar atau bajak menabrak tanah keras. Dengan arus puncak diserap superkapasitor, baterai Li-ion bekerja di arus rata yang aman sehingga umur pakainya memanjang signifikan.
 10. **Menurut kelompok kalian, di Indonesia daerah mana yang paling cocok menerapkan mikrogrid hibrida pertanian?**
-    - **Jawaban:** Daerah sentra pangan dan perkebunan yang jauh dari jaringan listrik stabil, misalnya kawasan hortikultura dataran tinggi (bisa gabungkan surya + mikrohidro irigasi untuk *cold storage*), sentra peternakan sapi di Jawa/NTB (surya + biogas kotoran ternak), serta lahan kering di NTT/Sulsel (surya + angin kecil untuk pompa air).
+    - **Jawaban:** Daerah sentra pangan dan perkebunan yang jauh dari jaringan listrik stabil, misalnya kawasan hortikultura dataran tinggi (surya + mikrohidro irigasi untuk *cold storage*), sentra peternakan sapi di Jawa/NTB (surya + biogas kotoran ternak), serta lahan kering di NTT/Sulsel (surya + angin kecil untuk pompa air).
 11. **Apa bedanya Ah dan Wh? Kalau ada aki 12 V 100 Ah dan baterai 24 V 50 Ah, mana yang menyimpan energi lebih banyak?**
     - **Jawaban:** Keduanya menyimpan energi yang persis sama, yaitu 1.200 Wh (1,2 kWh). Ah hanya menyatakan muatan arus per jam, sedangkan energi sesungguhnya adalah Wh = V x Ah. Jadi jangan pernah membandingkan ukuran baterai lintas tegangan hanya dari angka Ah-nya.
 12. **Kenapa aki timbal-asam 100 Ah tidak boleh dipakai sampai 100 Ah penuh?**
     - **Jawaban:** Karena pengosongan terlalu dalam pada timbal-asam mempercepat sulfasi permanen di pelat timbal dan memangkas umur siklusnya drastis. Standar desain pabrikan membatasi DoD siklik timbal-asam di sekitar 50%, sehingga yang aman dipakai hanya 50 Ah (sisanya menjaga umur aki).
 13. **Apa itu C-rate? Mengapa baterai drone bisa 10C sedangkan aki surya cuma 0,2C?**
-    - **Jawaban:** C-rate adalah perbandingan arus terhadap kapasitas nominal (`I / C_nom`). 1C artinya kapasitas habis dalam 1 jam. Aki timbal-asam punya reaksi kimia dan difusi elektrolit yang lambat sehingga diukur di 0,05C (20 jam) sampai 0,2C (5 jam). Sebaliknya, sel *power cell* NMC pada drone dirancang berhambatan dalam sangat rendah agar sanggup menyemburkan arus tinggi sampai 10C (300 A pada paket 30 Ah) untuk mengangkat beban tangki semprot.
+    - **Jawaban:** C-rate adalah perbandingan arus terhadap kapasitas nominal (`I / C_nom`). 1C artinya kapasitas habis dalam 1 jam. Aki timbal-asam punya reaksi kimia dan difusi elektrolit yang lambat sehingga diukur di 0,05C (20 jam) sampai 0,2C (5 jam). Sebaliknya, sel *power cell* NMC pada drone dirancang berhambatan dalam sangat rendah agar sanggup menyemburkan arus tinggi sampai 10C (300 A pada paket 30 Ah). Detail soal drone 14S6P juga ada di `/materi`.
 14. **Apa maksud hukum Peukert dan kapan kita wajib memakainya di perhitungan?**
-    - **Jawaban:** Hukum Peukert (`t = H x (C / (I x H))^k`) menjelaskan bahwa kapasitas efektif aki timbal-asam menyusut jika ditarik arus besar di atas arus ratingnya (eksponen k umumnya 1,1 sampai 1,3; bawaan Victron 1,25). Kita wajib memakainya saat aki timbal-asam menanggung beban berat seperti pompa besar atau inverter daya tinggi. Pada baterai Lithium-ion, nilai k mendekati 1,00-1,05 sehingga efek Peukert hampir bisa diabaikan.
+    - **Jawaban:** Hukum Peukert (`t = H x (C / (I x H))^k`) menjelaskan bahwa kapasitas efektif aki timbal-asam menyusut jika ditarik arus besar di atas arus ratingnya (eksponen k umumnya 1,1 sampai 1,3; bawaan Victron 1,25). Kita wajib memakainya saat aki timbal-asam menanggung beban berat seperti pompa besar atau inverter daya tinggi. Pada Lithium-ion, k mendekati 1,00-1,05 sehingga efeknya hampir bisa diabaikan. Perhitungannya lengkap di `/materi`.
 15. **Kenapa waktu mengisi ulang baterai selalu lebih lama dari hitungan `Ah / I_cas`?**
     - **Jawaban:** Karena ada rugi energi menjadi panas dan arus pengisian sengaja diperlambat pada tahap akhir agar tidak merusak sel. Pada Lithium-ion (metode CC-CV), 20-30% terakhir melambat pada fase tegangan konstan sehingga butuh faktor rugi ~1,1. Pada timbal-asam (Bulk-Absorption-Float), fase absorption melambat cukup lama agar tidak terjadi sulfasi, sehingga faktor ruginya sekitar 1,2 sampai 1,3.
 16. **Kenapa aki yang sudah tua tegangannya cepat drop saat motor pompa baru dinyalakan?**
-    - **Jawaban:** Karena seiring usia, hambatan dalam (`R_dalam`) baterai meningkat. Berdasarkan rumus `V_terminal = V_oc - I x R_dalam`, ketika motor menarik arus start besar, jatuh tegangan `I x R_dalam` menjadi besar dan memicu rugi panas `I^2 x R_dalam`, sehingga inverter atau pompa bisa langsung mati karena tegangan di bawah batas aman (*cut-off*).
-17. **Di contoh soal perancangan kebun (920 Wh/hari, 2 hari otonomi, 24 V), kenapa LFP cuma butuh ~106 Ah sedangkan timbal-asam butuh ~192 Ah?**
-    - **Jawaban:** Karena pembaginya di rumus perancangan memuat `DoD x efisiensi`. LFP bisa dipakai hingga DoD 80% dengan efisiensi 90% (`0,80 x 0,90 = 0,72`), sedangkan timbal-asam hanya DoD 50% dan efisiensi sistem 80% (`0,50 x 0,80 = 0,40`). Akibatnya, untuk energi pakai yang persis sama, kapasitas nominal LFP yang harus dibeli 44% lebih kecil daripada timbal-asam.
+    - **Jawaban:** Karena seiring usia, hambatan dalam (`R_dalam`) baterai meningkat. Berdasarkan rumus `V_terminal = V_oc - I x R_dalam` (ada di `/materi`), ketika motor menarik arus start besar, jatuh tegangan `I x R_dalam` menjadi besar dan memicu rugi panas `I^2 x R_dalam`, sehingga inverter atau pompa bisa langsung mati karena tegangan jatuh di bawah batas *cut-off*.
+17. **Kalau kita punya kebun dengan beban 920 Wh/hari untuk 2 hari cadangan (sistem 24 V), berapa besar baterai yang harus dibeli?**
+    - **Jawaban:** Memakai rumus perancangan `C_perlu = (E_harian x hari) / (V x DoD x η)` di `/materi`, untuk timbal-asam (DoD 50%, η 80%) dibutuhkan **191,67 Ah** (pilih 200 Ah), sedangkan LFP (DoD 80%, η 90%) cukup **106,48 Ah** atau 44% lebih kecil, dengan perkiraan panel surya sekitar **300 Wp** pada PSH Indonesia 4,8 jam/hari.
