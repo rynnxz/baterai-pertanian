@@ -52,7 +52,7 @@ class: slide-forest
       Dari aki traktor sampai mikrogrid lahan.
     </p>
     <div class="flex items-center gap-6 text-sm font-mono-num text-muted">
-      <span>Kelompok &lt;isi nanti&gt;</span>
+      <span>Kelompok 1</span>
     </div>
   </div>
   <div
@@ -1326,7 +1326,7 @@ class: slide-forest
   </div>
   <div class="flex justify-between items-center pt-3 border-t border-[#F4EFE6]/15 text-sm">
     <span>Terima kasih. Silakan jika ada pertanyaan.</span>
-    <span class="font-mono-num text-accent">Kelompok &lt;isi nanti&gt;</span>
+    <span class="font-mono-num text-accent">Kelompok 1</span>
   </div>
 </div>
 

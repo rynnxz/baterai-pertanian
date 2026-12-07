@@ -50,6 +50,6 @@ Dokumen ini mencatat status verifikasi setiap klaim, rumus, nilai tipikal, dan a
 
 ## Hal yang Perlu Dicek Manual Sebelum Tampil
 
-1. Isi nama kelompok dan anggota menggantikan placeholder `Kelompok <isi nanti>` di `slides.md` (Slide 1 dan Slide 12) dan `public/materi/index.html`.
+1. Pastikan nama anggota **Kelompok 1** sudah disiapkan bila ingin ditambahkan saat perkenalan lisan di kelas.
 2. Cek ulang angka **Sodium-ion (100-160 Wh/kg, 3.000+ siklus, 3,0-3,2 V/sel)** serta asumsi efisiensi sistem PV (`0,75`) apabila dosen meminta perhitungan spesifik untuk satu merek inverter atau daerah tertentu.
 3. Coba langsung **Kalkulator Mini Baterai** di `/materi#kalkulator-baterai` sebelum kelas bila ingin mendemonstrasikan simulasi angka secara langsung di layar.

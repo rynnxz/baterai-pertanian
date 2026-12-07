@@ -62,7 +62,4 @@ Saat diminta nama proyek, gunakan slug `baterai-pertanian` (atau sesuai keingina
 
 ## Sebelum Presentasi
 
-Ganti teks placeholder `Kelompok <isi nanti>` dengan nama kelompok/anggota pada dua berkas:
-
-- `slides.md` (Slide 1 dan Slide 12)
-- `public/materi/index.html` (bagian header materi dan footer)
+Identitas kelompok pada slide dan halaman materi sudah diatur ke **Kelompok 1** (bisa ditambah daftar nama anggota bila diperlukan pada `slides.md` dan `public/materi/index.html`).
