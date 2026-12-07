@@ -137,26 +137,39 @@ class: slide-paper
     <span class="cell-stamp" aria-hidden="true"><i /><i /><i class="dim" /><i class="dim" /></span>
     <span>Alur Pembahasan</span>
   </div>
-  <h2 class="mb-10">Dua pertanyaan inti yang kita bedah hari ini.</h2>
-  <div class="grid grid-cols-11 gap-4 items-center">
-    <div v-click class="col-span-5 surface-card border-t-4 !border-t-[#173225]">
-      <div class="font-mono-num text-xs text-muted mb-2">BAGIAN 01</div>
-      <h3 class="text-2xl font-bold mb-2">Jenis Baterai di Pertanian</h3>
-      <p class="text-sm text-muted">
-        Timbal-asam, Lithium-ion, Nikel, Flow, Sodium-ion, Solid-state, plus superkapasitor.
+  <h2 class="mb-8">Tiga tahap yang saling terhubung hari ini.</h2>
+  <div class="grid grid-cols-11 gap-3 items-center">
+    <div v-click class="col-span-3 surface-card border-t-4 !border-t-[#173225] h-full">
+      <div class="font-mono-num text-xs text-muted mb-1.5">BAGIAN 01</div>
+      <h3 class="text-xl font-bold mb-2">Jenis Baterai</h3>
+      <p class="text-xs text-muted">
+        Timbal-asam, Li-ion, Nikel, Flow, Sodium-ion, Solid-state, &amp; superkapasitor.
       </p>
     </div>
     <div v-after class="col-span-1 flex justify-center">
-      <svg viewBox="0 0 60 24" width="52" height="24" aria-hidden="true">
-        <path d="M4 12 L48 12" stroke="#8E4D04" stroke-width="3" class="flow-line" />
-        <polyline points="42,6 50,12 42,18" fill="none" stroke="#8E4D04" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <svg viewBox="0 0 44 24" width="36" height="24" aria-hidden="true">
+        <path d="M2 12 L34 12" stroke="#8E4D04" stroke-width="3" class="flow-line" />
+        <polyline points="28,6 36,12 28,18" fill="none" stroke="#8E4D04" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
     </div>
-    <div v-click class="col-span-5 surface-card border-t-4 !border-t-[#8E4D04]">
-      <div class="font-mono-num text-xs text-muted mb-2">BAGIAN 02</div>
-      <h3 class="text-2xl font-bold mb-2">Energi Pertanian Masa Depan</h3>
-      <p class="text-sm text-muted">
-        Surya &amp; agrivoltaik, biogas, angin, mikrohidro, hidrogen, hingga mikrogrid hibrida.
+    <div v-click class="col-span-3 surface-card border-t-4 !border-t-[#234C6B] h-full">
+      <div class="font-mono-num text-xs text-muted mb-1.5">BAGIAN 02</div>
+      <h3 class="text-xl font-bold mb-2">Rumus Baterai</h3>
+      <p class="text-xs text-muted">
+        Energi Wh, C-rate, DoD, Peukert, waktu cas, dan hitung ukuran bank lahan.
+      </p>
+    </div>
+    <div v-after class="col-span-1 flex justify-center">
+      <svg viewBox="0 0 44 24" width="36" height="24" aria-hidden="true">
+        <path d="M2 12 L34 12" stroke="#8E4D04" stroke-width="3" class="flow-line" />
+        <polyline points="28,6 36,12 28,18" fill="none" stroke="#8E4D04" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </div>
+    <div v-click class="col-span-3 surface-card border-t-4 !border-t-[#8E4D04] h-full">
+      <div class="font-mono-num text-xs text-muted mb-1.5">BAGIAN 03</div>
+      <h3 class="text-xl font-bold mb-2">Energi Masa Depan</h3>
+      <p class="text-xs text-muted">
+        Surya &amp; agrivoltaik, biogas, angin, mikrohidro, hidrogen, &amp; mikrogrid hibrida.
       </p>
     </div>
   </div>
@@ -165,9 +178,9 @@ class: slide-paper
 <SlideFooter section="Peta Materi" />
 
 <!--
-**Pesan utama: Kita mulai dari teknologi penyimpanan baterainya dulu, baru melihat sumber energi masa depan yang mengisinya.**
+**Pesan utama: Kita mulai dari jenis baterainya, belajar cara menghitung kapasitas dan lama pakainya, baru melihat sumber energi masa depan yang mengisinya.**
 
-Supaya gampang diingat, alurnya dibagi dua. Pertama, kita urutkan semua jenis baterai yang dipakai di lahan, dari aki paling umum sampai teknologi baru, lengkap dengan kecocokan alatnya. Kedua, kita lihat sumber energi masa depan yang masuk akal untuk mengisi baterai tersebut, termasuk data potensi di Indonesia.
+Supaya gampang diingat, alurnya dibagi tiga. Pertama, kita bedah semua jenis baterai yang dipakai di lahan dan kecocokan alatnya. Kedua, kita masuk ke rumus dasar supaya bisa menghitung sendiri berapa jam baterai kuat menyalakan pompa dan berapa lama mengisinya. Ketiga, kita lihat sumber energi masa depan yang realistis mengisi baterai tersebut, termasuk potensi Indonesia.
 
 Transisi: Langsung masuk ke bagian pertama: jenis baterai yang digunakan di bidang pertanian.
 -->
@@ -690,7 +703,371 @@ class: slide-paper
 
 Kalau ditanya dosen baterai mana yang paling bagus, jawaban paling tepat adalah tergantung alatnya. Pompa irigasi surya cocok dengan LFP, atau timbal-asam kalau modal awal sangat terbatas, apalagi jika dikombinasikan dengan tandon air elevasi. Traktor listrik butuh LFP atau NMC berkapasitas besar plus superkapasitor untuk meredam lonjakan beban bajak. Drone penyemprot wajib NMC karena tiap gram bobot mengurangi muatan pestisida. Sedangkan sensor IoT kelembapan tanah cocok memakai Li-SOCl2 sekali pakai yang tahan bertahun-tahun atau LFP mini dengan panel surya kecil.
 
-Transisi: Baterai hanyalah tempat menyimpan. Sekarang kita masuk ke pertanyaan kedua: dari mana sumber energi pertanian ke depannya?
+Transisi: Setelah tahu jenis baterainya, bagaimana cara menghitung energi, arus aman, dan lama pakainya di lahan? Kita masuk ke bagian kedua: rumus dasar baterai.
+-->
+
+---
+class: slide-forest
+---
+
+<div class="h-full flex flex-col justify-between pb-10">
+<div>
+  <div class="kicker">
+    <span class="cell-stamp" aria-hidden="true"><i /><i /><i /><i class="dim" /></span>
+    <span>BAGIAN 02 · 01 / DASAR ENERGI &amp; SUSUNAN SEL</span>
+  </div>
+  <h2>Tiga besaran dasar baterai.</h2>
+  <div class="var-legend mt-1">
+    <span class="var-pill var-v"><span class="var-dot bg-[#F0AD3C]" />V Tegangan</span>
+    <span class="var-pill var-i"><span class="var-dot bg-[#F7926A]" />I Arus</span>
+    <span class="var-pill var-e"><span class="var-dot bg-[#66C784]" />Ah / Wh Kapasitas &amp; Energi</span>
+    <span class="var-pill var-t"><span class="var-dot bg-[#8CC5ED]" />t / DoD / η Faktor</span>
+  </div>
+</div>
+
+<div class="grid grid-cols-12 gap-5 items-center my-auto">
+<div class="col-span-7 flex flex-col gap-3">
+<div class="formula-box formula-hero">
+
+$$
+\textcolor{#66C784}{E\,(\text{Wh})} = \textcolor{#F0AD3C}{V} \times \textcolor{#66C784}{Ah}
+$$
+
+</div>
+<div v-click class="formula-box formula-md">
+
+$$
+P = \textcolor{#F0AD3C}{V} \times \textcolor{#F7926A}{I} \qquad \textcolor{#66C784}{E} = P \times \textcolor{#8CC5ED}{t} \qquad \text{kWh} = \frac{\text{Wh}}{1000}
+$$
+
+</div>
+</div>
+
+<div v-click class="col-span-5 surface-card flex flex-col gap-3">
+  <div class="font-mono-num text-xs text-accent font-semibold">SUSUNAN SEL (nS mP)</div>
+  <div class="flex justify-between items-center text-sm border-b border-[#F4EFE6]/15 pb-2">
+    <span><strong>Seri (nS)</strong></span>
+    <span class="font-mono-num var-v">V bertambah, Ah tetap</span>
+  </div>
+  <div class="flex justify-between items-center text-sm border-b border-[#F4EFE6]/15 pb-2">
+    <span><strong>Paralel (mP)</strong></span>
+    <span class="font-mono-num var-e">Ah bertambah, V tetap</span>
+  </div>
+  <div class="font-mono-num text-xs text-muted leading-relaxed">
+    Contoh LFP <strong class="text-[#F4EFE6]">4S2P</strong> (3,2 V · 50 Ah):<br />
+    <span class="var-v">12,8 V</span> × <span class="var-e">100 Ah</span> = <strong class="text-[#F4EFE6]">1,28 kWh</strong>
+  </div>
+</div>
+</div>
+</div>
+
+<SlideFooter section="Bagian 02 · Dasar & Susunan Sel" />
+
+<!--
+**Pesan utama: Kapasitas Ah saja belum cukup; kalikan dengan tegangan V supaya tahu energi sebenarnya dalam Wh.**
+
+Masuk ke bagian kedua tentang perhitungan dasar baterai. Di lapangan orang sering hanya melihat angka Ah, padahal energi sesungguhnya adalah hasil kali tegangan V dan kapasitas Ah, yang dinyatakan dalam Watt-hour atau Wh. [KLIK] Dari hukum daya P sama dengan V kali I, energi juga setara daya dikali jam pemakaian, dan dibagi 1.000 untuk jadi kWh. [KLIK] Untuk mencapai tegangan dan kapasitas alat tani, sel dirangkai seri-paralel: seri menaikkan tegangan, paralel menaikkan kapasitas Ah. Contohnya paket LFP 4S2P dari sel 3,2 volt 50 Ah menghasilkan 12,8 volt 100 Ah atau 1,28 kWh.
+
+Transisi: Setelah tahu jumlah energinya, pertanyaan berikutnya adalah seberapa cepat arus boleh ditarik dari baterai tersebut.
+-->
+
+---
+class: slide-paper
+---
+
+<div class="h-full flex flex-col justify-between pb-10">
+<div>
+  <div class="kicker"><span>BAGIAN 02 · 02 / C-RATE &amp; ARUS MAKSIMAL</span></div>
+  <h2>C-rate mengatur batas arus aman baterai.</h2>
+</div>
+
+<div class="grid grid-cols-12 gap-5 items-center my-auto">
+<div class="col-span-5 flex flex-col gap-3">
+<div class="formula-box formula-hero">
+
+$$
+\textcolor{#A63414}{\text{C-rate}} = \frac{\textcolor{#A63414}{I}}{\textcolor{#1B5E3A}{C_{\text{nom}}}}
+$$
+
+</div>
+<div v-click class="formula-box formula-md">
+
+$$
+\textcolor{#A63414}{I_{\max}} = \textcolor{#A63414}{\text{C-rate}_{\max}} \times \textcolor{#1B5E3A}{C_{\text{nom}}}
+$$
+
+</div>
+<div v-click class="formula-box formula-sm">
+
+$$
+\textcolor{#234C6B}{t_{\text{ideal}}\,(\text{jam})} \approx \frac{1}{\textcolor{#A63414}{\text{C-rate}}}
+$$
+
+</div>
+</div>
+
+<div class="col-span-7 flex flex-col gap-3">
+  <div class="surface-card grid grid-cols-3 gap-2 items-start py-4">
+    <CRateGauge :crate="0.2" :max-crate="10" current-text="20 A (100 Ah)" label="Timbal-Asam" sublabel="Rating C20 / C5" tone="amber" />
+    <CRateGauge :crate="1" :max-crate="10" current-text="100 A (100 Ah)" label="Li-ion LFP" sublabel="Pompa & traktor" tone="green" :delay-ms="140" />
+    <CRateGauge :crate="10" :max-crate="10" current-text="300 A (30 Ah)" label="NMC Power" sublabel="Drone 14S6P" tone="rust" :delay-ms="280" />
+  </div>
+  <div class="text-xs font-mono-num text-muted px-1">
+    Nilai tipikal kontinu: Pb-Acid 0,05C-0,2C · LFP 1C-3C · NMC Power hingga 10C (BU-402, BU-205)
+  </div>
+</div>
+</div>
+</div>
+
+<SlideFooter section="Bagian 02 · C-rate & Arus Maksimal" />
+
+<!--
+**Pesan utama: C-rate mengukur kecepatan arus terhadap kapasitas baterai; 1C berarti baterai kosong dalam 1 jam.**
+
+Kalau kapasitas adalah ukuran tangki air, maka C-rate adalah lebar kerannya. Rumusnya arus I dibagi kapasitas nominal C. [KLIK] Dari sini kita bisa menghitung arus kontinu maksimal yang aman ditarik alat tani. [KLIK] Semakin besar C-rate, semakin singkat waktu pengosongan idealnya: 0,2C sekitar 5 jam, 1C sekitar 1 jam. Di kanan terlihat bedanya di lapangan: timbal-asam ideal di 0,05 sampai 0,2C, LFP nyaman di 1C ke atas untuk pompa dan traktor, sedangkan power cell NMC di drone semprot sanggup melepas arus hingga 10C atau 300 Ampere pada paket 30 Ah.
+
+Transisi: Namun di dunia nyata, energi yang tercetak di label tidak semuanya boleh dipakai. Mari lihat faktor DoD, efisiensi, dan hukum Peukert.
+-->
+
+---
+class: slide-paper
+---
+
+<div class="h-full flex flex-col justify-between pb-10">
+<div>
+  <div class="kicker"><span>BAGIAN 02 · 03 / ENERGI EFEKTIF &amp; WAKTU PAKAI</span></div>
+  <h2>Energi nyata menyusut oleh DoD, efisiensi, dan arus besar.</h2>
+</div>
+
+<div class="grid grid-cols-12 gap-6 items-center my-auto">
+<div class="col-span-8 flex flex-col gap-3">
+<div class="formula-box formula-md">
+
+$$
+\textcolor{#1B5E3A}{E_{\text{usable}}} = \textcolor{#8E4D04}{V} \times \textcolor{#1B5E3A}{Ah} \times \textcolor{#234C6B}{\text{DoD}_{\max}} \times \textcolor{#234C6B}{\eta}
+$$
+
+</div>
+<div v-click class="formula-box formula-md">
+
+$$
+\textcolor{#234C6B}{t\,(\text{jam})} = \frac{\textcolor{#1B5E3A}{E_{\text{usable}}}}{P_{\text{beban}}} \qquad \left(\text{SoC} = 100\% - \text{DoD}\right)
+$$
+
+</div>
+<div v-click class="formula-box formula-sm border-l-4 !border-l-[#A63414]">
+  <div class="font-mono-num text-[11px] var-i font-semibold mb-1">HUKUM PEUKERT (KHUSUS TIMBAL-ASAM · k = 1,1-1,3)</div>
+
+$$
+\textcolor{#234C6B}{t} = H\left(\frac{\textcolor{#1B5E3A}{C}}{\textcolor{#A63414}{I} \cdot H}\right)^{\textcolor{#234C6B}{k}}
+$$
+
+</div>
+</div>
+
+<div class="col-span-4 flex flex-col items-center">
+  <BatteryGauge :start-level="100" :end-level="50" :safe-floor="50" label="Batas DoD 50%" sublabel="Timbal-asam (LFP aman 80-90%)" />
+</div>
+</div>
+</div>
+
+<SlideFooter section="Bagian 02 · Energi Efektif & Peukert" />
+
+<!--
+**Pesan utama: Selalu kalikan energi nominal dengan batas DoD dan efisiensi sebelum membaginya dengan daya alat.**
+
+Ini rumus paling sering menyelamatkan kita dari salah hitung di lapangan. Energi yang benar-benar bisa dipakai bukan V kali Ah penuh, melainkan harus dikali batas Depth of Discharge dan efisiensi sistem seperti inverter dan baterai. [KLIK] Setelah dapat energi efektifnya, barulah dibagi daya beban dalam Watt untuk memperoleh jam pemakaian. [KLIK] Khusus aki timbal-asam, ada efek Peukert dengan eksponen k sekitar 1,1 sampai 1,3, umumnya 1,25: makin besar arus yang ditarik, kapasitas efektifnya makin menyusut. Sebagai gambaran, aki 100 Ah yang ditarik 25 Ampere bukan bertahan 4 jam, tapi turun menjadi sekitar 2,67 jam.
+
+Transisi: Setelah baterai terpakai di lahan, berapa lama waktu yang dibutuhkan untuk mengisinya kembali?
+-->
+
+---
+class: slide-forest
+---
+
+<div class="h-full flex flex-col justify-between pb-10">
+<div>
+  <div class="kicker"><span>BAGIAN 02 · 04 / WAKTU PENGISIAN &amp; RUGI</span></div>
+  <h2>Waktu cas realistis selalu dikali faktor rugi.</h2>
+</div>
+
+<div class="flex flex-col gap-4 my-auto">
+<div class="grid grid-cols-12 gap-4 items-stretch">
+<div class="col-span-7 formula-box formula-hero flex items-center justify-center">
+
+$$
+\textcolor{#8CC5ED}{t_{\text{cas}}} \approx \frac{\textcolor{#66C784}{Ah_{\text{diisi}}}}{\textcolor{#F7926A}{I_{\text{cas}}}} \times \textcolor{#8CC5ED}{f_{\text{rugi}}}
+$$
+
+</div>
+<div v-click class="col-span-5 formula-box formula-md flex flex-col justify-center">
+
+$$
+P_{\text{cas}} = \textcolor{#F0AD3C}{V_{\text{cas}}} \times \textcolor{#F7926A}{I_{\text{cas}}}
+$$
+
+  <div class="text-center font-mono-num text-[11px] text-muted mt-1">
+    f_rugi: <span class="var-t">1,1</span> (Li-ion) · <span class="var-v">1,2-1,3</span> (Timbal-asam)
+  </div>
+</div>
+</div>
+
+<div v-click class="grid grid-cols-2 gap-4">
+  <div class="surface-card">
+    <div class="font-mono-num text-xs var-e font-semibold mb-2">LITHIUM-ION · 2 TAHAP (CC-CV)</div>
+    <div class="phase-bar">
+      <div class="phase-seg bg-[#234B37] text-[#F4EFE6]" style="width: 68%">CC · Arus Tetap (~70-80%)</div>
+      <div class="phase-seg bg-[#1D3A2C] text-[#8CC5ED]" style="width: 32%">CV · Melambat</div>
+    </div>
+    <div class="text-xs text-muted mt-2">Berhenti saat penuh; tanpa tahap float (BU-409).</div>
+  </div>
+  <div class="surface-card">
+    <div class="font-mono-num text-xs var-v font-semibold mb-2">TIMBAL-ASAM · 3 TAHAP</div>
+    <div class="phase-bar">
+      <div class="phase-seg bg-[#8E4D04] text-[#F4EFE6]" style="width: 52%">Bulk (~70%)</div>
+      <div class="phase-seg bg-[#5C4332] text-[#F4EFE6]" style="width: 32%">Absorption</div>
+      <div class="phase-seg bg-[#142B20] text-[#C5D1C8]" style="width: 16%">Float</div>
+    </div>
+    <div class="text-xs text-muted mt-2">Tahap absorption panjang mencegah sulfasi plat (BU-403).</div>
+  </div>
+</div>
+</div>
+</div>
+
+<SlideFooter section="Bagian 02 · Pengisian & Faktor Rugi" />
+
+<!--
+**Pesan utama: Pengisian tidak pernah secepat Ah dibagi arus charger karena ada rugi panas dan perlambatan di tahap akhir.**
+
+Untuk menghitung lama pengisian, kita bagi kapasitas Ah yang ingin diisi dengan arus charger, lalu wajib dikali faktor rugi sekitar 1,1 pada Lithium-ion dan 1,2 sampai 1,3 pada timbal-asam. [KLIK] Daya listrik yang dibutuhkan pengisi adalah tegangan cas dikali arus cas. [KLIK] Mengapa selalu lebih lambat dari hitungan ideal? Karena baterai tidak diisi dengan arus penuh sampai 100 persen. Pada Lithium-ion memakai metode CC-CV: arus tetap sampai sekitar 70 sampai 80 persen, lalu melambat saat tegangan dijaga konstan, dan langsung berhenti tanpa float. Pada timbal-asam ada tiga tahap: bulk, absorption yang melambat untuk mengisi 30 persen terakhir, lalu float untuk menjaga muatan.
+
+Transisi: Supaya semua rumus tadi langsung terasa di praktik pertanian, mari kita hitung bersama kasus pompa irigasi tenaga surya.
+-->
+
+---
+class: slide-paper
+---
+
+<div class="h-full flex flex-col justify-between pb-10">
+<div>
+  <div class="kicker"><span>BAGIAN 02 · 05 / CONTOH HITUNG LAHAN</span></div>
+  <h2>Pompa irigasi surya 60 W dengan aki 12 V 100 Ah.</h2>
+  <div class="flex flex-wrap gap-2 mt-2 font-mono-num text-xs">
+    <span class="px-2.5 py-1 rounded bg-[#ECE5D6] border border-[#1C231D]/15"><strong class="var-v">V = 12 V</strong></span>
+    <span class="px-2.5 py-1 rounded bg-[#ECE5D6] border border-[#1C231D]/15"><strong class="var-e">C = 100 Ah</strong></span>
+    <span class="px-2.5 py-1 rounded bg-[#ECE5D6] border border-[#1C231D]/15"><strong class="var-t">DoD = 50%</strong></span>
+    <span class="px-2.5 py-1 rounded bg-[#ECE5D6] border border-[#1C231D]/15"><strong class="var-t">η = 85%</strong></span>
+    <span class="px-2.5 py-1 rounded bg-[#ECE5D6] border border-[#1C231D]/15"><strong>P = 60 W</strong></span>
+  </div>
+</div>
+
+<div class="grid grid-cols-12 gap-5 items-center my-auto">
+<div class="col-span-7 flex flex-col gap-2.5">
+<div v-click class="formula-step formula-sm">
+  <span class="formula-step-num">1</span>
+  <div>
+
+$$
+\textcolor{#1B5E3A}{E_{\text{nom}}} = \textcolor{#8E4D04}{12} \times \textcolor{#1B5E3A}{100} = \textcolor{#1B5E3A}{1.200\text{ Wh}}
+$$
+
+  </div>
+</div>
+<div v-click class="formula-step formula-sm">
+  <span class="formula-step-num">2</span>
+  <div>
+
+$$
+\textcolor{#1B5E3A}{E_{\text{usable}}} = 1.200 \times \textcolor{#234C6B}{0{,}50} \times \textcolor{#234C6B}{0{,}85} = \textcolor{#1B5E3A}{510\text{ Wh}}
+$$
+
+  </div>
+</div>
+<div v-click class="formula-step formula-sm">
+  <span class="formula-step-num">3</span>
+  <div>
+
+$$
+\textcolor{#234C6B}{t} = \frac{\textcolor{#1B5E3A}{510}}{60} = \textcolor{#234C6B}{8{,}50\text{ jam}}
+$$
+
+  </div>
+</div>
+</div>
+
+<div v-after class="col-span-5 surface-card border-t-4 !border-t-[#173225] flex flex-col justify-between py-5">
+  <div class="font-mono-num text-xs text-muted uppercase">Lama Pompa Menyala</div>
+  <div class="big-figure text-6xl text-accent my-2">
+    <CountUp :to="8.5" :decimals="2" suffix=" jam" :duration="650" />
+  </div>
+  <div class="text-xs text-muted border-t border-[#1C231D]/15 pt-3 font-mono-num">
+    Isi ulang 50 Ah (charger 10 A, f = 1,2):<br />
+    <strong class="text-[#1C231D]">t_cas = (50 / 10) × 1,2 = 6,00 jam</strong>
+  </div>
+</div>
+</div>
+</div>
+
+<SlideFooter section="Bagian 02 · Contoh Pompa Surya" />
+
+<!--
+**Pesan utama: Ingat urutannya: hitung Wh dulu, kali DoD dan efisiensi, baru bagi daya beban.**
+
+Mari kita buktikan langsung di kasus nyata: pompa irigasi surya 60 Watt memakai satu aki timbal-asam 12 volt 100 Ah, batas DoD 50 persen, dan efisiensi sistem 85 persen. [KLIK] Langkah satu, cari energi nominal: 12 volt dikali 100 Ah sama dengan 1.200 Wh. [KLIK] Langkah dua, kalikan dengan DoD 0,50 dan efisiensi 0,85, hasilnya energi yang aman dipakai tinggal 510 Wh. [KLIK] Langkah tiga, 510 Wh dibagi daya pompa 60 Watt menghasilkan tepat 8,50 jam nyala. Lalu saat diisi ulang dengan charger 10 Ampere dan faktor rugi 1,2, 50 Ah yang terpakai butuh 6 jam penuh.
+
+Transisi: Sekarang bagaimana kalau dibalik: kita punya daftar alat di kebun, lalu ingin merancang berapa besar baterai yang harus dibeli?
+-->
+
+---
+class: slide-paper
+---
+
+<div class="h-full flex flex-col justify-between pb-10">
+<div>
+  <div class="kicker"><span>BAGIAN 02 · 06 / PERANCANGAN KAPASITAS LAHAN</span></div>
+  <h2>Rumus penutup: merancang bank baterai kebun.</h2>
+</div>
+
+<div class="flex flex-col gap-4 my-auto">
+<div class="formula-box formula-hero">
+
+$$
+\textcolor{#1B5E3A}{C_{\text{perlu}}\,(\text{Ah})} = \frac{\textcolor{#1B5E3A}{E_{\text{harian}}} \times \textcolor{#234C6B}{\text{hari}_{\text{otonomi}}}}{\textcolor{#8E4D04}{V_{\text{sistem}}} \times \textcolor{#234C6B}{\text{DoD}_{\max}} \times \textcolor{#234C6B}{\eta}}
+$$
+
+</div>
+
+<div v-click class="grid grid-cols-12 gap-4 items-stretch">
+  <div class="col-span-7 surface-card flex flex-col gap-3">
+    <div class="font-mono-num text-xs text-muted font-semibold">CONTOH LAHAN: 920 Wh/HARI · 2 HARI OTONOMI · 24 V</div>
+    <SpecBar label="Timbal-Asam (DoD 50%, η 80%)" value-text="191,67 Ah" :percent="100" tone="amber" />
+    <SpecBar label="Li-ion LFP (DoD 80%, η 90%)" value-text="106,48 Ah (-44%)" :percent="56" tone="green" :delay-ms="160" />
+  </div>
+<div v-click class="col-span-5 surface-card border-l-4 !border-l-[#8E4D04] flex flex-col justify-between">
+  <div class="font-mono-num text-xs text-accent font-semibold">PERKIRAAN PANEL SURYA</div>
+<div class="formula-sm my-1">
+
+$$
+P_{\text{panel}} \approx \frac{E_{\text{harian}}}{\text{PSH} \times \eta_{\text{sis}}}
+$$
+
+</div>
+  <div class="font-mono-num text-xs text-muted">
+    PSH Indonesia <strong class="text-[#1C231D]">4,8 jam/hari</strong> (Silalahi 2021) -> <strong class="text-[#1C231D]">256 Wp</strong> (pilih 300 Wp)
+  </div>
+</div>
+</div>
+</div>
+</div>
+
+<SlideFooter section="Bagian 02 · Perancangan Lahan" />
+
+<!--
+**Pesan utama: Untuk beban lahan yang sama persis, baterai LFP butuh kapasitas nominal hampir setengah lebih kecil daripada timbal-asam.**
+
+Ini rumus penutup untuk merancang bank baterai di lahan pertanian: jumlahkan energi harian semua alat, kalikan jumlah hari otonomi saat mendung, lalu bagi dengan tegangan sistem, DoD maksimal, dan efisiensi. [KLIK] Kita uji pada kebun dengan beban 920 Wh per hari (pompa, lampu kandang, dan sensor IoT) untuk 2 hari cadangan di sistem 24 volt. Memakai timbal-asam butuh 191,67 Ah atau beli 200 Ah, sedangkan LFP cukup 106,48 Ah, 44 persen lebih ringkas karena boleh dikuras 80 persen dengan efisiensi 90 persen. [KLIK] Untuk mengisi energi 920 Wh harian tadi dengan rata-rata matahari Indonesia 4,8 peak sun hours, cukup panel surya 300 Wp.
+
+Transisi: Sekarang kita sudah tahu jenis baterai dan cara menghitung ukurannya. Pertanyaan terakhir: dari mana sumber energi masa depan yang akan mengisi baterai-baterai ini di lahan?
 -->
 
 ---
@@ -701,7 +1078,7 @@ transition: fade-out
 <div class="h-full flex flex-col justify-center pb-8">
   <div class="kicker">
     <span class="cell-stamp" aria-hidden="true"><i /><i /><i /><i /></span>
-    <span>Bagian 02</span>
+    <span>Bagian 03</span>
   </div>
   <h1
     v-motion
@@ -716,12 +1093,12 @@ transition: fade-out
   </p>
 </div>
 
-<SlideFooter section="Bagian 02" />
+<SlideFooter section="Bagian 03" />
 
 <!--
 **Pesan utama: Pertanian masa depan tidak membeli semua energi dari luar, tapi memanen energi langsung dari matahari, limbah, air, dan angin di sekitar lahan.**
 
-Masuk ke bagian kedua. Karena sifat energi terbarukan tidak selalu mengalir 24 jam, pembahasan sumber energi masa depan ini selalu berpasangan dengan baterai yang tadi kita bahas. Kita mulai dari sumber paling melimpah di negara tropis: tenaga surya.
+Masuk ke bagian ketiga. Karena sifat energi terbarukan tidak selalu mengalir 24 jam, pembahasan sumber energi masa depan ini selalu berpasangan dengan baterai dan perhitungan ukuran yang baru saja kita bahas. Kita mulai dari sumber paling melimpah di negara tropis: tenaga surya.
 
 Transisi: Pertama, tenaga surya, agrivoltaik, dan pompa irigasi.
 -->
@@ -762,7 +1139,7 @@ class: slide-paper
   </div>
 </div>
 
-<SlideFooter section="Bagian 02 · Tenaga Surya" />
+<SlideFooter section="Bagian 03 · Tenaga Surya" />
 
 <!--
 **Pesan utama: Tenaga surya menjadi tulang punggung paling cepat diterapkan lewat pompa irigasi dan agrivoltaik, dengan baterai sebagai penyeimbang siang-malam.**
@@ -810,7 +1187,7 @@ class: slide-paper
   </div>
 </div>
 
-<SlideFooter section="Bagian 02 · Energi Lokal" />
+<SlideFooter section="Bagian 03 · Energi Lokal" />
 
 <!--
 **Pesan utama: Biogas, angin kecil, dan mikrohidro melengkapi tenaga surya karena bisa memasok listrik di malam hari atau terus-menerus.**
@@ -857,7 +1234,7 @@ class: slide-forest
   </div>
 </div>
 
-<SlideFooter section="Bagian 02 · Hidrogen & Amonia" />
+<SlideFooter section="Bagian 03 · Hidrogen & Amonia" />
 
 <!--
 **Pesan utama: Untuk listrik harian di lahan, baterai jauh lebih efisien dari hidrogen; hidrogen dan amonia hijau lebih tepat untuk industri pupuk dan skala koperasi.**
@@ -896,7 +1273,7 @@ class: slide-paper
   </div>
 </div>
 
-<SlideFooter section="Bagian 02 · Mikrogrid & Indonesia" />
+<SlideFooter section="Bagian 03 · Mikrogrid & Indonesia" />
 
 <!--
 **Pesan utama: Mikrogrid hibrida yang memadukan surya, biogas, dan baterai adalah arsitektur paling adaptif, apalagi potensi EBT Indonesia sangat besar.**
@@ -956,5 +1333,5 @@ class: slide-forest
 <!--
 **Pesan utama: Strategi terbaik adalah memadukan teknologi yang sudah terbukti hari ini sambil menyiapkan infrastruktur untuk tahap berikutnya.**
 
-Jadi kesimpulannya tidak muluk-muluk. Dalam jangka pendek, kombinasi paling realistis di lapangan adalah pompa irigasi surya, baterai LFP, drone NMC, dan biogas dari limbah ternak atau panen. Untuk jangka menengah, mikrogrid hibrida pedesaan dan baterai Sodium-ion akan menurunkan biaya investasi. Baru untuk jangka panjang pasca-2030 kita melihat peran solid-state, traktor V2G, dan hub koperasi pupuk amonia hijau. Semua tabel data, penjelasan lengkap, dan 20 daftar pustaka juga sudah kami rangkum lengkap sebagai bahan bacaan. Terima kasih Pak Aldon dan teman-teman, kami buka sesi tanya jawab.
+Jadi kesimpulannya tidak muluk-muluk. Dalam jangka pendek, kombinasi paling realistis di lapangan adalah pompa irigasi surya, baterai LFP, drone NMC, dan biogas dari limbah ternak atau panen. Untuk jangka menengah, mikrogrid hibrida pedesaan dan baterai Sodium-ion akan menurunkan biaya investasi. Baru untuk jangka panjang pasca-2030 kita melihat peran solid-state, traktor V2G, dan hub koperasi pupuk amonia hijau. Semua tabel data, penjelasan lengkap, rumus perhitungan, dan 30 daftar pustaka juga sudah kami rangkum lengkap sebagai bahan bacaan. Terima kasih Pak Aldon dan teman-teman, kami buka sesi tanya jawab.
 -->

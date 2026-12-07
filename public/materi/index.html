@@ -4,12 +4,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Materi Lengkap: Baterai &amp; Energi untuk Pertanian</title>
-  <meta name="description" content="Bahan bacaan kuliah dan referensi terverifikasi tentang jenis baterai di bidang pertanian serta sumber energi pertanian masa depan." />
+  <meta name="description" content="Bahan bacaan kuliah dan referensi terverifikasi tentang jenis baterai di bidang pertanian, rumus perhitungan baterai, kalkulator mini, serta sumber energi pertanian masa depan." />
   <meta property="og:title" content="Baterai &amp; Energi untuk Pertanian (Halaman Materi)" />
-  <meta property="og:description" content="Penjelasan lengkap jenis baterai pertanian, tabel perbandingan spesifikasi, sumber energi masa depan, data Indonesia, dan 20 daftar pustaka." />
+  <meta property="og:description" content="Penjelasan lengkap jenis baterai pertanian, rumus perhitungan dengan contoh soal dan kalkulator mini, sumber energi masa depan, data Indonesia, dan 30 daftar pustaka." />
   <meta property="og:image" content="/og-card.svg" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/materi/vendor/katex/katex.min.css" />
   <link rel="stylesheet" href="/materi/styles.css" />
+  <script defer src="/materi/vendor/katex/katex.min.js"></script>
+  <script defer src="/materi/vendor/katex/contrib/auto-render.min.js"></script>
   <script defer src="/materi/script.js"></script>
 </head>
 <body>
@@ -65,7 +68,16 @@
           <li class="toc-sub"><a href="#bat-baru">Sodium-Ion &amp; Solid-State</a></li>
           <li class="toc-sub"><a href="#bat-superkapasitor">Superkapasitor (HESS)</a></li>
           <li class="toc-sub"><a href="#perbandingan">Tabel Perbandingan &amp; Pilihan Alat</a></li>
-          <li><a href="#bagian-b">Bagian B: Energi Masa Depan</a></li>
+          <li><a href="#bagian-rumus">Bagian B: Rumus Baterai</a></li>
+          <li class="toc-sub"><a href="#rumus-dasar">Dasar, Seri-Paralel &amp; C-rate</a></li>
+          <li class="toc-sub"><a href="#rumus-efektif">Energi Efektif, DoD &amp; Peukert</a></li>
+          <li class="toc-sub"><a href="#rumus-cas">Pengisian, Rugi &amp; Umur</a></li>
+          <li class="toc-sub"><a href="#rumus-rancang">Perancangan Sistem Lahan</a></li>
+          <li class="toc-sub"><a href="#tabel-contekan">Contekan Rumus &amp; Nilai Tipikal</a></li>
+          <li class="toc-sub"><a href="#contoh-soal">4 Contoh Soal Pertanian</a></li>
+          <li class="toc-sub"><a href="#kalkulator-baterai">Kalkulator Mini Baterai</a></li>
+          <li class="toc-sub"><a href="#kesalahan-umum">Kesalahan Umum</a></li>
+          <li><a href="#bagian-b">Bagian C: Energi Masa Depan</a></li>
           <li class="toc-sub"><a href="#energi-surya">Surya, Agrivoltaik &amp; Pompa</a></li>
           <li class="toc-sub"><a href="#energi-biogas">Biogas &amp; Biomassa</a></li>
           <li class="toc-sub"><a href="#energi-angin-hidro">Angin Kecil &amp; Mikrohidro</a></li>
@@ -75,7 +87,7 @@
           <li><a href="#kesimpulan">Kesimpulan Realistis</a></li>
           <li><a href="#inti-hafalan">Inti yang Harus Diingat</a></li>
           <li><a href="#glosarium">Glosarium Istilah</a></li>
-          <li><a href="#daftar-pustaka">Daftar Pustaka (20 Sumber)</a></li>
+          <li><a href="#daftar-pustaka">Daftar Pustaka (30 Sumber)</a></li>
         </ul>
       </nav>
     </div>
@@ -95,7 +107,16 @@
           <li class="toc-sub"><a href="#bat-baru">Sodium-Ion &amp; Solid-State</a></li>
           <li class="toc-sub"><a href="#bat-superkapasitor">Superkapasitor (HESS)</a></li>
           <li class="toc-sub"><a href="#perbandingan">Tabel &amp; Pemilih Alat</a></li>
-          <li><a href="#bagian-b">Bagian B: Energi Masa Depan</a></li>
+          <li><a href="#bagian-rumus">Bagian B: Rumus Baterai</a></li>
+          <li class="toc-sub"><a href="#rumus-dasar">Dasar, Seri-Paralel &amp; C-rate</a></li>
+          <li class="toc-sub"><a href="#rumus-efektif">Energi Efektif &amp; Peukert</a></li>
+          <li class="toc-sub"><a href="#rumus-cas">Pengisian, Rugi &amp; Umur</a></li>
+          <li class="toc-sub"><a href="#rumus-rancang">Perancangan Lahan</a></li>
+          <li class="toc-sub"><a href="#tabel-contekan">Contekan &amp; Nilai Tipikal</a></li>
+          <li class="toc-sub"><a href="#contoh-soal">4 Contoh Soal</a></li>
+          <li class="toc-sub"><a href="#kalkulator-baterai">Kalkulator Mini</a></li>
+          <li class="toc-sub"><a href="#kesalahan-umum">Kesalahan Umum</a></li>
+          <li><a href="#bagian-b">Bagian C: Energi Masa Depan</a></li>
           <li class="toc-sub"><a href="#energi-surya">Surya &amp; Agrivoltaik</a></li>
           <li class="toc-sub"><a href="#energi-biogas">Biogas &amp; Biomassa</a></li>
           <li class="toc-sub"><a href="#energi-angin-hidro">Angin &amp; Mikrohidro</a></li>
@@ -105,7 +126,7 @@
           <li><a href="#kesimpulan">Kesimpulan Realistis</a></li>
           <li><a href="#inti-hafalan">Inti yang Harus Diingat</a></li>
           <li><a href="#glosarium">Glosarium</a></li>
-          <li><a href="#daftar-pustaka">Daftar Pustaka (20)</a></li>
+          <li><a href="#daftar-pustaka">Daftar Pustaka (30)</a></li>
         </ul>
       </nav>
     </aside>
@@ -434,8 +455,522 @@
         </div>
       </section>
 
+      <section id="bagian-rumus">
+        <h2><span class="section-num">BAGIAN B</span>Rumus dan Perhitungan Baterai untuk Pertanian</h2>
+        <p>
+          Memilih jenis baterai saja belum cukup di lapangan. Petani, teknisi, atau mahasiswa teknologi pertanian tetap perlu menghitung sendiri: berapa jam pompa irigasi bisa menyala, seberapa besar arus aman yang boleh ditarik motor atau drone, berapa lama mengisi ulang baterai, dan berapa kapasitas bank baterai yang wajib dibeli untuk kebutuhan harian kebun.
+        </p>
+
+        <div class="var-legend" aria-label="Legenda warna variabel rumus">
+          <span class="var-legend-item"><span class="var-swatch swatch-v" aria-hidden="true"></span><span><span class="var-v">V</span> Tegangan (Volt)</span></span>
+          <span class="var-legend-item"><span class="var-swatch swatch-i" aria-hidden="true"></span><span><span class="var-i">I / C-rate</span> Arus &amp; laju arus</span></span>
+          <span class="var-legend-item"><span class="var-swatch swatch-e" aria-hidden="true"></span><span><span class="var-e">Ah / Wh / E</span> Kapasitas &amp; energi</span></span>
+          <span class="var-legend-item"><span class="var-swatch swatch-t" aria-hidden="true"></span><span><span class="var-t">t / DoD / η / k</span> Waktu &amp; faktor</span></span>
+        </div>
+
+        <article id="rumus-dasar" class="formula-group">
+          <h3>A. Rumus Dasar Energi dan Daya</h3>
+          <p>
+            Label baterai selalu mencantumkan tegangan nominal (<span class="var-v">V</span>) dan kapasitas muatan (<span class="var-e">Ah</span>). Kapasitas <em>Ampere-hour</em> (Ah) hanya menyatakan berapa ampere arus yang dapat dialirkan selama satu jam, bukan energi totalnya <sup class="cite"><a href="#ref-21">[21]</a><a href="#ref-22">[22]</a></sup>. Untuk mengetahui isi energi sebenarnya dalam <em>Watt-hour</em> (Wh), kapasitas harus dikalikan tegangan. Hubungan ini berasal langsung dari hukum daya listrik \(P = V \times I\) yang dikalikan waktu \(t\): karena \(E = P \times t = (V \times I) \times t = V \times (I \times t)\) dan \(I \times t = \text{Ah}\), maka diperoleh \(E = V \times \text{Ah}\).
+          </p>
+          <div class="formula-card">
+            $$\htmlClass{var-e}{E\,(\text{Wh})} = \htmlClass{var-v}{V} \times \htmlClass{var-e}{\text{Ah}} \qquad P\,(\text{W}) = \htmlClass{var-v}{V} \times \htmlClass{var-i}{I}$$
+            $$\htmlClass{var-e}{E\,(\text{Wh})} = P \times \htmlClass{var-t}{t\,(\text{jam})} \qquad \text{kWh} = \frac{\text{Wh}}{1000}$$
+            <p class="formula-meta">
+              <strong>Kapan dipakai:</strong> langkah pertama setiap kali membandingkan dua baterai bertegangan berbeda (misalnya aki 12 V 100 Ah = 1.200 Wh vs baterai 24 V 50 Ah = 1.200 Wh) atau mengubah angka Watt pompa menjadi kebutuhan Wh harian <sup class="cite"><a href="#ref-21">[21]</a></sup>.
+            </p>
+          </div>
+
+          <h3>B. Susunan Sel dan Paket Baterai (Seri, Paralel, dan nS mP)</h3>
+          <p>
+            Satu sel baterai hanya bertegangan sekitar 1,2 V hingga 3,7 V tergantung kimianya <sup class="cite"><a href="#ref-21">[21]</a><a href="#ref-29">[29]</a></sup>. Untuk mencapai tegangan kerja pompa (12 V / 24 V), drone (~52 V), atau traktor listrik, beberapa sel identik digabung secara seri dan paralel <sup class="cite"><a href="#ref-30">[30]</a></sup>. Hukum rangkaian listrik menetapkan bahwa sambungan <strong>seri</strong> menjumlahkan beda potensial tiap sel sementara arus tetap melewati jalur tunggal (Ah tetap), sedangkan sambungan <strong>paralel</strong> membagi arus ke banyak cabang sehingga muatan total bertambah sementara tegangan tetap.
+          </p>
+          <div class="formula-card">
+            $$\text{Seri: } \htmlClass{var-v}{V_{\text{total}}} = \htmlClass{var-v}{V_1 + V_2 + \dots} \quad (\htmlClass{var-e}{\text{Ah tetap}})$$
+            $$\text{Paralel: } \htmlClass{var-e}{\text{Ah}_{\text{total}}} = \htmlClass{var-e}{\text{Ah}_1 + \text{Ah}_2 + \dots} \quad (\htmlClass{var-v}{V\text{ tetap}})$$
+            $$\text{Paket } n\text{S}\,m\text{P}: \quad \htmlClass{var-v}{V_{\text{total}}} = n \times \htmlClass{var-v}{V_{\text{sel}}}, \quad \htmlClass{var-e}{\text{Ah}_{\text{total}}} = m \times \htmlClass{var-e}{\text{Ah}_{\text{sel}}}, \quad \htmlClass{var-e}{E_{\text{total}}} = \htmlClass{var-v}{V_{\text{total}}} \times \htmlClass{var-e}{\text{Ah}_{\text{total}}}$$
+            <p class="formula-meta">
+              <strong>Contoh ringkas (4S2P LFP):</strong> paket 4 seri 2 paralel dari sel LiFePO<sub>4</sub> 3,2 V 50 Ah menghasilkan \(V_{\text{total}} = 4 \times 3{,}2 = 12{,}80\text{ V}\), \(\text{Ah}_{\text{total}} = 2 \times 50 = 100{,}00\text{ Ah}\), dan energi \(E_{\text{total}} = 12{,}80 \times 100{,}00 = 1.280{,}00\text{ Wh} = 1{,}28\text{ kWh}\) <sup class="cite"><a href="#ref-29">[29]</a><a href="#ref-30">[30]</a></sup>. Jangan pernah mencampur sel dengan usia, kapasitas, atau kimia berbeda karena sel terlemah akan cepat rusak dan memicu ketidakseimbangan <sup class="cite"><a href="#ref-30">[30]</a></sup>.
+            </p>
+          </div>
+
+          <h3>C. C-rate dan Arus Maksimal</h3>
+          <p>
+            Agar kecepatan pengisian dan pengosongan bisa dibandingkan lintas ukuran baterai, industri memakai normalisasi terhadap kapasitas nominal yang disebut <strong>C-rate</strong> <sup class="cite"><a href="#ref-21">[21]</a><a href="#ref-23">[23]</a></sup>. Laju 1C berarti seluruh kapasitas nominal dikosongkan (atau diisi) secara teoretis dalam 1 jam; 0,2C (sering ditulis C/5 atau C5) berarti dalam 5 jam; 0,05C (C20) dalam 20 jam; dan 5C dalam 12 menit <sup class="cite"><a href="#ref-22">[22]</a><a href="#ref-23">[23]</a></sup>.
+          </p>
+          <div class="formula-card">
+            $$\htmlClass{var-i}{\text{C-rate}} = \frac{\htmlClass{var-i}{I}}{\htmlClass{var-e}{C_{\text{nominal}}}} \qquad \htmlClass{var-i}{I_{\max}} = \htmlClass{var-i}{\text{C-rate}_{\max}} \times \htmlClass{var-e}{C_{\text{nominal}}} \qquad \htmlClass{var-t}{t_{\text{ideal}}\,(\text{jam})} \approx \frac{1}{\htmlClass{var-i}{\text{C-rate}}}$$
+            <p class="formula-meta">
+              <strong>Nilai tipikal C-rate kontinu:</strong> timbal-asam lazim diukur pada <strong>0,05C (C20)</strong> hingga <strong>0,2C (C5)</strong> karena reaksi elektrolitnya lamban <sup class="cite"><a href="#ref-23">[23]</a></sup>; sel <em>energy cell</em> Li-ion dibatasi \(\le 1\text{C}\), LFP stasioner dan traktor umumnya <strong>1C-3C</strong>, sedangkan <em>power cell</em> NMC untuk alat daya besar dan drone semprot mampu menyalurkan arus kontinu hingga <strong>10C</strong> <sup class="cite"><a href="#ref-23">[23]</a><a href="#ref-29">[29]</a></sup>.
+            </p>
+          </div>
+        </article>
+
+        <article id="rumus-efektif" class="formula-group">
+          <h3>D. Energi Efektif, DoD, Waktu Pakai, dan Hukum Peukert</h3>
+          <p>
+            Baterai tidak boleh dikuras hingga benar-benar 0% karena pengosongan terlalu dalam mempercepat kerusakan elektroda (terutama sulfasi pada timbal-asam) <sup class="cite"><a href="#ref-21">[21]</a><a href="#ref-27">[27]</a></sup>. Selain itu, sebagian energi hilang menjadi panas di dalam baterai, kabel, dan inverter DC-AC (efisiensi inverter tipikal 85-90%) <sup class="cite"><a href="#ref-27">[27]</a></sup>. Karena itu, energi yang benar-benar bisa dimanfaatkan alat tani adalah hasil kali energi nominal dengan batas <em>Depth of Discharge</em> (<span class="var-t">DoD</span>) dan efisiensi sistem (<span class="var-t">\(\eta\)</span>).
+          </p>
+          <div class="formula-card">
+            $$\htmlClass{var-t}{\text{DoD}\,(\%)} = \frac{\htmlClass{var-e}{\text{Ah}_{\text{terpakai}}}}{\htmlClass{var-e}{C_{\text{nominal}}}} \times 100\% \qquad \htmlClass{var-t}{\text{SoC}\,(\%)} = 100\% - \htmlClass{var-t}{\text{DoD}}$$
+            $$\htmlClass{var-e}{E_{\text{usable}}} = \htmlClass{var-v}{V} \times \htmlClass{var-e}{\text{Ah}} \times \htmlClass{var-t}{\text{DoD}_{\max}} \times \htmlClass{var-t}{\eta}$$
+            $$\htmlClass{var-t}{t\,(\text{jam})} = \frac{\htmlClass{var-e}{E_{\text{usable}}}}{P_{\text{beban}}} \quad \text{atau dalam arus DC:} \quad \htmlClass{var-t}{t\,(\text{jam})} = \frac{\htmlClass{var-e}{\text{Ah}} \times \htmlClass{var-t}{\text{DoD}_{\max}}}{\htmlClass{var-i}{I_{\text{beban}}}}$$
+            <p class="formula-meta">
+              <strong>Kapan dipakai:</strong> selalu dipakai saat menghitung lama nyala pompa irigasi, lampu kandang, atau <em>cold storage</em>. Untuk beban AC lewat inverter, gunakan nilai efisiensi gabungan baterai dan inverter (misalnya 0,80-0,85 pada sistem timbal-asam) <sup class="cite"><a href="#ref-4">[4]</a><a href="#ref-27">[27]</a></sup>.
+            </p>
+          </div>
+          <p>
+            <strong>Hukum Peukert (khusus timbal-asam):</strong> saat aki timbal-asam ditarik arus jauh lebih besar dari arus ratingnya (misalnya rating C20 = 5 A untuk aki 100 Ah), reaksi kimia tidak sempat menembus pori pelat elektroda sehingga kapasitas efektifnya menyusut tajam <sup class="cite"><a href="#ref-22">[22]</a></sup>. Efek ini dimodelkan dengan eksponen Peukert \(k\):
+          </p>
+          <div class="formula-card">
+            $$\htmlClass{var-t}{t} = H \times \left(\frac{\htmlClass{var-e}{C}}{\htmlClass{var-i}{I} \times H}\right)^{\htmlClass{var-t}{k}}$$
+            <p class="formula-meta">
+              <strong>Arti variabel &amp; nilai tipikal:</strong> \(H\) = jam rating pabrikan (umumnya 20 jam untuk aki C20), \(C\) = kapasitas rating (Ah), \(I\) = arus beban (A), dan \(k\) = eksponen Peukert. Baterai ideal memiliki \(k = 1{,}00\); baterai <strong>timbal-asam</strong> memiliki \(k \approx 1{,}1\text{-}1{,}3\) (nilai bawaan monitor baterai Victron adalah <strong>1,25</strong>) <sup class="cite"><a href="#ref-22">[22]</a></sup>, sedangkan <strong>Lithium-ion</strong> sangat kecil efeknya (\(k \approx 1{,}00\text{-}1{,}05\)). Contoh: aki 100 Ah (C20) ditarik arus 25 A secara ideal bertahan \(100 / 25 = 4{,}00\text{ jam}\), tetapi dengan \(k = 1{,}25\) waktunya turun menjadi \(20 \times (100 / (25 \times 20))^{1{,}25} = \mathbf{2{,}67\text{ jam}}\) (kapasitas efektif hanya 66,87 Ah) <sup class="cite"><a href="#ref-22">[22]</a></sup>.
+            </p>
+          </div>
+        </article>
+
+        <article id="rumus-cas" class="formula-group">
+          <h3>E. Perhitungan Pengisian (Charging) dan Tahapannya</h3>
+          <p>
+            Secara ideal, waktu mengisi ulang tinggal membagi kapasitas Ah yang hilang dengan arus pengisi (<span class="var-i">\(I_{\text{cas}}\)</span>). Di lapangan waktu cas selalu lebih panjang karena dua sebab: sebagian arus berubah menjadi panas atau reaksi samping, dan arus sengaja diturunkan pada tahap akhir agar sel tidak rusak akibat <em>overcharge</em> <sup class="cite"><a href="#ref-24">[24]</a><a href="#ref-25">[25]</a></sup>. Oleh karena itu hitungan ideal dikalikan faktor rugi (<em>charge factor</em>) antara <strong>1,1 sampai 1,3</strong>.
+          </p>
+          <div class="formula-card">
+            $$\htmlClass{var-t}{t_{\text{cas, ideal}}} = \frac{\htmlClass{var-e}{\text{Ah}_{\text{yang diisi}}}}{\htmlClass{var-i}{I_{\text{cas}}}} \qquad \htmlClass{var-t}{t_{\text{cas}}} \approx \frac{\htmlClass{var-e}{\text{Ah}_{\text{yang diisi}}}}{\htmlClass{var-i}{I_{\text{cas}}}} \times \htmlClass{var-t}{f_{\text{rugi}}} \qquad P_{\text{cas}} = \htmlClass{var-v}{V_{\text{cas}}} \times \htmlClass{var-i}{I_{\text{cas}}}$$
+            <p class="formula-meta">
+              <strong>Nilai faktor rugi:</strong> Lithium-ion memiliki efisiensi kolumbik mendekati 99% namun tetap melambat pada fase CV sehingga faktor praktis sekitar <strong>1,1</strong> <sup class="cite"><a href="#ref-25">[25]</a></sup>; timbal-asam memiliki rugi elektrokimia lebih besar dan fase saturasi panjang sehingga faktor praktis berada di kisaran <strong>1,2-1,3</strong> <sup class="cite"><a href="#ref-4">[4]</a><a href="#ref-24">[24]</a></sup>.
+            </p>
+          </div>
+          <ul>
+            <li>
+              <strong>Pengisian Lithium-ion (2 tahap CC-CV):</strong> tahap pertama <em>Constant Current</em> (CC) mengisi cepat dengan arus konstan (disarankan 0,5C-0,8C agar awet) sampai tegangan ambang sel tercapai (~70-85% SoC). Tahap kedua <em>Constant Voltage</em> (CV) menjaga tegangan tetap sementara arus menurun perlahan hingga 3-5% rating, lalu <strong>pengisian berhenti total tanpa float/trickle</strong> karena Li-ion tidak toleran terhadap <em>overcharge</em> <sup class="cite"><a href="#ref-21">[21]</a><a href="#ref-25">[25]</a></sup>.
+            </li>
+            <li>
+              <strong>Pengisian Timbal-Asam (3 tahap Bulk-Absorption-Float):</strong> tahap <em>Bulk</em> (arus konstan) mengisi cepat sekitar 70% kapasitas; tahap <em>Absorption / Topping</em> menjaga tegangan di 2,30-2,45 V/sel (13,8-14,7 V untuk aki 12 V) sambil memperlambat arus untuk mengisi 30% sisanya agar tidak terjadi sulfasi; tahap <em>Float</em> menurunkan tegangan (2,25-2,30 V/sel) hanya untuk menutup swa-lepas <sup class="cite"><a href="#ref-24">[24]</a></sup>.
+            </li>
+          </ul>
+
+          <h3>F. Efisiensi, Hambatan Dalam, dan Swa-lepas (Self-Discharge)</h3>
+          <p>
+            Setiap sel nyata dapat dimodelkan sebagai sumber tegangan ideal \(V_{\text{oc}}\) (<em>open-circuit voltage</em>) yang terseri dengan hambatan dalam \(R_{\text{dalam}}\) <sup class="cite"><a href="#ref-21">[21]</a></sup>. Begitu arus beban mengalir, terjadi penurunan tegangan (hukum Ohm: \(I \times R_{\text{dalam}}\)) dan sebagian daya berubah menjadi panas (hukum Joule: \(I^2 \times R_{\text{dalam}}\)). Semakin tua atau dingin baterai, \(R_{\text{dalam}}\) naik sehingga tegangan cepat jatuh saat motor pompa mulai berputar.
+          </p>
+          <div class="formula-card">
+            $$\htmlClass{var-t}{\eta_{\text{round-trip}}} = \frac{\htmlClass{var-e}{E_{\text{keluar}}}}{\htmlClass{var-e}{E_{\text{masuk}}}} \times 100\% \qquad \htmlClass{var-v}{V_{\text{terminal}}} = \htmlClass{var-v}{V_{\text{oc}}} - \htmlClass{var-i}{I} \times R_{\text{dalam}} \qquad P_{\text{rugi}} = \htmlClass{var-i}{I}^2 \times R_{\text{dalam}}$$
+            <p class="formula-meta">
+              <strong>Ilustrasi cepat:</strong> jika aki 12 V memiliki \(V_{\text{oc}} = 12{,}60\text{ V}\) dan \(R_{\text{dalam}} = 0{,}02\,\Omega\) ditarik beban 25 A, maka tegangan terminal turun menjadi \(12{,}60 - (25 \times 0{,}02) = 12{,}10\text{ V}\) dan rugi panas internal sebesar \(25^2 \times 0{,}02 = 12{,}50\text{ W}\). Selain itu, baterai yang disimpan diam tetap kehilangan muatan lewat <strong>swa-lepas (<em>self-discharge</em>)</strong>: timbal-asam ~<strong>5%/bulan</strong>, Li-ion <strong>1-2%/bulan</strong> (plus ~3%/bulan untuk sirkuit proteksi BMS), NiCd/NiMH <strong>10-15%/bulan</strong>, sedangkan baterai primer litium-metal (sensor IoT) hanya ~<strong>10% dalam 5 tahun</strong> <sup class="cite"><a href="#ref-26">[26]</a></sup>. Laju swa-lepas kira-kira berlipat ganda setiap kenaikan suhu 10 °C <sup class="cite"><a href="#ref-26">[26]</a></sup>.
+            </p>
+          </div>
+
+          <h3>G. Kepadatan Energi, Umur Siklus, SoH, dan Biaya per Siklus</h3>
+          <p>
+            Untuk alat bergerak seperti drone dan traktor, ukuran fisik dan berat menjadi penentu. Kepadatan gravimetrik (Wh/kg) menentukan berat paket baterai, sedangkan kepadatan volumetrik (Wh/L) menentukan ruang dudukannya di rangka mesin <sup class="cite"><a href="#ref-21">[21]</a></sup>. Kesehatan baterai seiring pemakaian diukur lewat <em>State of Health</em> (SoH); secara standar industri, baterai dianggap mencapai akhir masa pakai siklik (<em>end of life</em>) ketika kapasitas tersisanya turun ke kisaran <strong>80%</strong> dari kapasitas awal <sup class="cite"><a href="#ref-21">[21]</a><a href="#ref-27">[27]</a></sup>.
+          </p>
+          <div class="formula-card">
+            $$\text{Kepadatan gravimetrik}\,(\text{Wh/kg}) = \frac{\htmlClass{var-e}{E}}{\text{massa (kg)}} \qquad \text{Kepadatan volumetrik}\,(\text{Wh/L}) = \frac{\htmlClass{var-e}{E}}{\text{volume (L)}}$$
+            $$\htmlClass{var-t}{\text{SoH}\,(\%)} = \frac{\htmlClass{var-e}{C_{\text{sekarang}}}}{\htmlClass{var-e}{C_{\text{awal}}}} \times 100\% \qquad \text{Biaya per kWh per siklus} \approx \frac{\text{Harga beli}}{\text{Kapasitas}_{\text{kWh}} \times \text{Siklus} \times \htmlClass{var-t}{\text{DoD}}}$$
+            <p class="formula-meta">
+              <strong>Kenapa LFP lebih murah dalam jangka panjang?</strong> Dengan perkiraan harga paket LFP $105/kWh (titik tengah rentang $90-120/kWh <sup class="cite"><a href="#ref-2">[2]</a></sup>), 3.000 siklus, dan DoD 80%, biaya per kWh siklusnya hanya sekitar <strong>$0,04/kWh</strong>. Sebagai perbandingan ilustratif, aki timbal-asam seharga $100/kWh dengan 500 siklus pada DoD 50% menghasilkan sekitar <strong>$0,40/kWh</strong> per siklus (hampir sepuluh kali lipat). Catatan: di lingkungan tropis bersuhu 35 °C terus-menerus, usia timbal-asam bahkan bisa menyusut hingga separuhnya <sup class="cite"><a href="#ref-27">[27]</a></sup>.
+            </p>
+          </div>
+        </article>
+
+        <article id="rumus-rancang" class="formula-group">
+          <h3>H. Rumus Penutup: Perancangan Sistem Baterai dan Panel Surya Lahan</h3>
+          <p>
+            Saat merancang sistem tenaga surya mandiri (<em>off-grid</em>) untuk pompa irigasi, kandang, atau gudang dingin desa, langkahnya dimulai dari mendaftar semua beban harian, menentukan berapa hari cadangan saat hujan/mendung (<em>hari otonomi</em>), lalu membagi dengan tegangan sistem, batas DoD aman, dan efisiensi <sup class="cite"><a href="#ref-27">[27]</a></sup>.
+          </p>
+          <div class="formula-card">
+            $$\htmlClass{var-e}{E_{\text{harian}}} = \sum \left(P_{\text{alat}} \times \htmlClass{var-t}{\text{jam pakai}}\right)$$
+            $$\htmlClass{var-e}{C_{\text{perlu}}\,(\text{Ah})} = \frac{\htmlClass{var-e}{E_{\text{harian}}} \times \htmlClass{var-t}{\text{hari}_{\text{otonomi}}}}{\htmlClass{var-v}{V_{\text{sistem}}} \times \htmlClass{var-t}{\text{DoD}_{\max}} \times \htmlClass{var-t}{\eta}}$$
+            $$P_{\text{panel}}\,(\text{Wp}) \approx \frac{\htmlClass{var-e}{E_{\text{harian}}}}{\text{PSH} \times \htmlClass{var-t}{\eta_{\text{sistem}}}}$$
+            <p class="formula-meta">
+              <strong>Konteks Indonesia (PSH):</strong> Silalahi dkk. (2021) di jurnal <em>Energies</em> mencatat rata-rata iradiasi surya horizontal harian (GHI) Indonesia sebesar <strong>4,8 kWh/m<sup>2</sup>/hari</strong> (merata sepanjang khatulistiwa, jauh lebih tinggi dibanding Jerman 2,9 atau Jepang 3,6 kWh/m<sup>2</sup>/hari) <sup class="cite"><a href="#ref-28">[28]</a></sup>. Nilai ini setara <strong>Peak Sun Hours (PSH) = 4,8 jam/hari</strong>. Efisiensi sistem panel keseluruhan \(\eta_{\text{sistem}}\) (rugi panas modul, debu, kabel, kontroler MPPT, dan pengisian baterai) lazim diambil di kisaran <strong>0,70-0,75</strong> untuk desain aman.
+            </p>
+          </div>
+        </article>
+
+        <article id="tabel-contekan" class="formula-group">
+          <h3>Tabel Ringkas Contekan Rumus Baterai (Siap Cetak)</h3>
+          <div class="table-scroll">
+            <table class="cheat-table">
+              <thead>
+                <tr>
+                  <th>Kategori</th>
+                  <th>Besaran</th>
+                  <th>Rumus Inti</th>
+                  <th>Satuan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Dasar</strong></td>
+                  <td>Energi &amp; Daya</td>
+                  <td>\(E = V \times \text{Ah}\); &nbsp; \(P = V \times I\); &nbsp; \(E = P \times t\)</td>
+                  <td class="mono">Wh, W, jam</td>
+                </tr>
+                <tr>
+                  <td><strong>Susunan Sel</strong></td>
+                  <td>Paket \(n\text{S}\,m\text{P}\)</td>
+                  <td>\(V_{\text{tot}} = n \cdot V_{\text{sel}}\); &nbsp; \(\text{Ah}_{\text{tot}} = m \cdot \text{Ah}_{\text{sel}}\)</td>
+                  <td class="mono">V, Ah</td>
+                </tr>
+                <tr>
+                  <td><strong>C-rate</strong></td>
+                  <td>Laju &amp; Arus Maks</td>
+                  <td>\(\text{C-rate} = I / C_{\text{nom}}\); &nbsp; \(I_{\max} = \text{C-rate}_{\max} \cdot C_{\text{nom}}\)</td>
+                  <td class="mono">C, A</td>
+                </tr>
+                <tr>
+                  <td><strong>Energi Efektif</strong></td>
+                  <td>Energi Pakai &amp; Runtime</td>
+                  <td>\(E_{\text{usable}} = V \cdot \text{Ah} \cdot \text{DoD}_{\max} \cdot \eta\); &nbsp; \(t = E_{\text{usable}} / P\)</td>
+                  <td class="mono">Wh, jam</td>
+                </tr>
+                <tr>
+                  <td><strong>Peukert</strong></td>
+                  <td>Koreksi Arus Besar (Pb)</td>
+                  <td>\(t = H \cdot (C / (I \cdot H))^k\) &nbsp; (\(k \approx 1{,}1\text{-}1{,}3\))</td>
+                  <td class="mono">jam</td>
+                </tr>
+                <tr>
+                  <td><strong>Pengisian</strong></td>
+                  <td>Waktu &amp; Daya Cas</td>
+                  <td>\(t_{\text{cas}} \approx (\text{Ah}_{\text{diisi}} / I_{\text{cas}}) \cdot f_{\text{rugi}}\); &nbsp; \(P_{\text{cas}} = V_{\text{cas}} \cdot I_{\text{cas}}\)</td>
+                  <td class="mono">jam, W</td>
+                </tr>
+                <tr>
+                  <td><strong>Rugi Internal</strong></td>
+                  <td>Jatuh Tegangan &amp; Panas</td>
+                  <td>\(V_{\text{term}} = V_{\text{oc}} - I \cdot R_{\text{dalam}}\); &nbsp; \(P_{\text{rugi}} = I^2 \cdot R_{\text{dalam}}\)</td>
+                  <td class="mono">V, W</td>
+                </tr>
+                <tr>
+                  <td><strong>Umur &amp; Kepadatan</strong></td>
+                  <td>SoH &amp; Gravimetrik</td>
+                  <td>\(\text{SoH} = (C_{\text{kini}} / C_{\text{awal}}) \cdot 100\%\); &nbsp; \(\text{Wh/kg} = E / m\)</td>
+                  <td class="mono">%, Wh/kg</td>
+                </tr>
+                <tr>
+                  <td><strong>Perancangan</strong></td>
+                  <td>Bank Baterai &amp; Panel PV</td>
+                  <td>\(C_{\text{perlu}} = \dfrac{E_{\text{harian}} \cdot \text{hari}}{V_{\text{sis}} \cdot \text{DoD}_{\max} \cdot \eta}\); &nbsp; \(P_{\text{panel}} \approx \dfrac{E_{\text{harian}}}{\text{PSH} \cdot \eta_{\text{sis}}}\)</td>
+                  <td class="mono">Ah, Wp</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Tabel Nilai Tipikal Parameter Hitung per Jenis Baterai</h3>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Jenis Baterai</th>
+                  <th>Tegangan Nominal</th>
+                  <th>DoD Disarankan</th>
+                  <th>C-rate Kontinu</th>
+                  <th>Siklus (ke 80%)</th>
+                  <th>Efisiensi (RTE)</th>
+                  <th>Swa-lepas / bln</th>
+                  <th>Kepadatan (Wh/kg)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Timbal-Asam</strong> (Flooded/AGM)</td>
+                  <td class="mono">2,0 V/sel (12 V = 6S) <sup class="cite"><a href="#ref-29">[29]</a></sup></td>
+                  <td class="mono">50% <sup class="cite"><a href="#ref-27">[27]</a></sup></td>
+                  <td class="mono">0,05C-0,2C <sup class="cite"><a href="#ref-23">[23]</a></sup></td>
+                  <td class="mono">500-1.000 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">75-80% <sup class="cite"><a href="#ref-4">[4]</a></sup></td>
+                  <td class="mono">~5% <sup class="cite"><a href="#ref-26">[26]</a></sup></td>
+                  <td class="mono">30-50 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                </tr>
+                <tr>
+                  <td><strong>Li-ion LFP</strong> (LiFePO<sub>4</sub>)</td>
+                  <td class="mono">3,2 V/sel (12,8 V = 4S) <sup class="cite"><a href="#ref-29">[29]</a></sup></td>
+                  <td class="mono">80-90% <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-21">[21]</a></sup></td>
+                  <td class="mono">1C-3C <sup class="cite"><a href="#ref-23">[23]</a><a href="#ref-29">[29]</a></sup></td>
+                  <td class="mono">2.000-7.000 <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></td>
+                  <td class="mono">90-95% <sup class="cite"><a href="#ref-4">[4]</a></sup></td>
+                  <td class="mono">1-2% (+3% BMS) <sup class="cite"><a href="#ref-26">[26]</a></sup></td>
+                  <td class="mono">140-220 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                </tr>
+                <tr>
+                  <td><strong>Li-ion NMC</strong></td>
+                  <td class="mono">3,6-3,7 V/sel <sup class="cite"><a href="#ref-29">[29]</a><a href="#ref-30">[30]</a></sup></td>
+                  <td class="mono">80% <sup class="cite"><a href="#ref-21">[21]</a></sup></td>
+                  <td class="mono">1C (energy) s.d. 10C (power) <sup class="cite"><a href="#ref-23">[23]</a><a href="#ref-29">[29]</a></sup></td>
+                  <td class="mono">1.500-3.000 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">90-95% <sup class="cite"><a href="#ref-4">[4]</a></sup></td>
+                  <td class="mono">1-2% (+3% BMS) <sup class="cite"><a href="#ref-26">[26]</a></sup></td>
+                  <td class="mono">150-280 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                </tr>
+                <tr>
+                  <td><strong>NiMH / NiCd</strong></td>
+                  <td class="mono">1,2 V/sel</td>
+                  <td class="mono">80%</td>
+                  <td class="mono">1C-3C</td>
+                  <td class="mono">500-3.000 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">70-91% <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">10-15% <sup class="cite"><a href="#ref-26">[26]</a></sup></td>
+                  <td class="mono">60-120 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                </tr>
+                <tr>
+                  <td><strong>Flow (VRFB)</strong></td>
+                  <td class="mono">1,2-1,4 V/sel (stack) <sup class="cite"><a href="#ref-7">[7]</a></sup></td>
+                  <td class="mono">80-100% <sup class="cite"><a href="#ref-3">[3]</a></sup></td>
+                  <td class="mono">0,1C-0,25C (4-10 jam) <sup class="cite"><a href="#ref-3">[3]</a></sup></td>
+                  <td class="mono">10.000-20.000* <sup class="cite"><a href="#ref-3">[3]</a></sup></td>
+                  <td class="mono">70-85% <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></td>
+                  <td class="mono">Sangat rendah (tangki terpisah)</td>
+                  <td class="mono">20-70 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                </tr>
+                <tr>
+                  <td><strong>Sodium-Ion</strong></td>
+                  <td class="mono">~3,0-3,2 V/sel (perkiraan) <sup class="cite"><a href="#ref-5">[5]</a></sup></td>
+                  <td class="mono">80-90%</td>
+                  <td class="mono">1C-2C (perkiraan)</td>
+                  <td class="mono">3.000+ <sup class="cite"><a href="#ref-5">[5]</a></sup></td>
+                  <td class="mono">85-90% <sup class="cite"><a href="#ref-5">[5]</a></sup></td>
+                  <td class="mono">~2-3% (perkiraan)</td>
+                  <td class="mono">100-160 <sup class="cite"><a href="#ref-5">[5]</a></sup></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">
+            Catatan: nilai eksponen Peukert timbal-asam \(k \approx 1{,}1\text{-}1{,}3\) (bawaan 1,25 <sup class="cite"><a href="#ref-22">[22]</a></sup>), sedangkan Lithium-ion mendekati 1,00-1,05. Tanda (*) pada VRFB merujuk umur elektrolit; stack/membran tetap butuh peremajaan berkala.
+          </p>
+        </article>
+
+        <article id="contoh-soal" class="formula-group">
+          <h3>4 Contoh Soal Perhitungan Pertanian (Langkah demi Langkah)</h3>
+          <p>
+            Seluruh hasil hitungan di bawah telah diverifikasi secara matematis hingga dua angka di belakang koma agar bisa dijadikan acuan langsung saat latihan maupun presentasi kelas.
+          </p>
+
+          <div class="example-card">
+            <h4>Contoh Soal 1: Lama Nyala Pompa Irigasi Tenaga Surya</h4>
+            <div class="example-given">
+              <strong>Diketahui:</strong> Pompa air irigasi berdaya \(P_{\text{beban}} = 60\text{ W}\), baterai timbal-asam \(V = 12\text{ V}\) kapasitas \(C = 100\text{ Ah}\) (rating C20), batas \(\text{DoD}_{\max} = 50\%\,(0{,}50)\), dan efisiensi sistem \(\eta = 85\%\,(0{,}85)\).
+            </div>
+            <ol class="example-steps">
+              <li>
+                <strong>Hitung energi nominal baterai:</strong>
+                $$E_{\text{nominal}} = 12\text{ V} \times 100\text{ Ah} = 1.200{,}00\text{ Wh} = 1{,}20\text{ kWh}$$
+              </li>
+              <li>
+                <strong>Hitung energi efektif yang aman dipakai:</strong>
+                $$E_{\text{usable}} = 1.200 \times 0{,}50 \times 0{,}85 = 510{,}00\text{ Wh}$$
+              </li>
+              <li>
+                <strong>Hitung lama nyala pompa (<em>runtime</em>):</strong>
+                $$t = \frac{510{,}00\text{ Wh}}{60\text{ W}} = 8{,}50\text{ jam}$$
+              </li>
+            </ol>
+            <p class="example-result">
+              <strong>Hasil:</strong> Energi efektif <strong>510,00 Wh</strong> dan pompa 60 W dapat menyala selama <strong>8,50 jam</strong> (arus efektif ~5,88 A, dekat dengan rating C20 = 5 A sehingga efek Peukert masih kecil). <em>Catatan pembanding:</em> jika aki yang sama dipaksa menanggung pompa besar 25 A, hukum Peukert (\(k = 1{,}25\)) memangkas durasi ideal 4,00 jam menjadi hanya <strong>2,67 jam</strong>.
+            </p>
+          </div>
+
+          <div class="example-card">
+            <h4>Contoh Soal 2: Waktu Pengisian Ulang (Charging)</h4>
+            <div class="example-given">
+              <strong>Diketahui:</strong> Aki timbal-asam 12 V 100 Ah pada Soal 1 baru dipakai sampai DoD 50% sehingga muatan yang harus diisi kembali \(\text{Ah}_{\text{diisi}} = 50\text{ Ah}\). Pengisi (<em>charger</em>) mengalirkan arus \(I_{\text{cas}} = 10\text{ A}\) pada tegangan bulk \(V_{\text{cas}} = 14{,}4\text{ V}\) (2,40 V/sel <sup class="cite"><a href="#ref-24">[24]</a></sup>), dengan faktor rugi \(f_{\text{rugi}} = 1{,}2\).
+            </div>
+            <ol class="example-steps">
+              <li>
+                <strong>Hitung waktu pengisian ideal (tanpa rugi):</strong>
+                $$t_{\text{ideal}} = \frac{50\text{ Ah}}{10\text{ A}} = 5{,}00\text{ jam}$$
+              </li>
+              <li>
+                <strong>Hitung waktu pengisian realistis (memperhitungkan rugi dan tahap <em>absorption</em>):</strong>
+                $$t_{\text{cas}} = 5{,}00 \times 1{,}2 = 6{,}00\text{ jam}$$
+              </li>
+              <li>
+                <strong>Hitung daya pengisi pada tahap <em>bulk</em>:</strong>
+                $$P_{\text{cas}} = 14{,}4\text{ V} \times 10\text{ A} = 144{,}00\text{ W}$$
+              </li>
+            </ol>
+            <p class="example-result">
+              <strong>Hasil:</strong> Pengisian ulang realistis membutuhkan sekitar <strong>6,00 jam</strong> (1 jam lebih lama dari hitungan ideal) dengan daya pengisi tahap awal <strong>144,00 W</strong>.
+            </p>
+          </div>
+
+          <div class="example-card">
+            <h4>Contoh Soal 3: Paket Baterai Lithium Drone Penyemprot (14S6P &amp; C-rate)</h4>
+            <div class="example-given">
+              <strong>Diketahui:</strong> Paket baterai drone penyemprot pertanian dirangkai dengan susunan <strong>14S6P</strong> memakai sel <em>power cell</em> Li-ion NMC \(V_{\text{sel}} = 3{,}7\text{ V}\), \(C_{\text{sel}} = 5\text{ Ah}\) (5.000 mAh), dan \(\text{C-rate}_{\max} = 10\text{C}\) kontinu <sup class="cite"><a href="#ref-23">[23]</a><a href="#ref-29">[29]</a></sup> (konfigurasi sekelas baterai DB1560 DJI Agras T50 <sup class="cite"><a href="#ref-11">[11]</a></sup>).
+            </div>
+            <ol class="example-steps">
+              <li>
+                <strong>Tegangan total (14 sel seri):</strong>
+                $$V_{\text{total}} = 14 \times 3{,}7\text{ V} = 51{,}80\text{ V}$$
+              </li>
+              <li>
+                <strong>Kapasitas total (6 baris paralel):</strong>
+                $$\text{Ah}_{\text{total}} = 6 \times 5\text{ Ah} = 30{,}00\text{ Ah}\;(30.000\text{ mAh})$$
+              </li>
+              <li>
+                <strong>Energi nominal paket:</strong>
+                $$E_{\text{total}} = 51{,}80\text{ V} \times 30{,}00\text{ Ah} = 1.554{,}00\text{ Wh} = 1{,}55\text{ kWh}$$
+              </li>
+              <li>
+                <strong>Arus kontinu maksimal dan daya puncaknya:</strong>
+                $$I_{\max} = 10 \times 30{,}00 = 300{,}00\text{ A} \qquad P_{\max} = 51{,}80 \times 300{,}00 = 15.540\text{ W} = 15{,}54\text{ kW}$$
+              </li>
+              <li>
+                <strong>Cek durasi terbang pada daya rata-rata semprot 6.000 W (\(\text{DoD} = 80\%\), \(\eta = 90\%\)):</strong>
+                $$I_{\text{kerja}} = \frac{6.000}{51{,}80} = 115{,}83\text{ A}\;(\text{setara } 3{,}86\text{C, aman } &lt; 10\text{C})$$
+                $$E_{\text{usable}} = 1.554 \times 0{,}80 \times 0{,}90 = 1.118{,}88\text{ Wh} \implies t = \frac{1.118{,}88}{6.000} \times 60 = 11{,}19\text{ menit}$$
+              </li>
+            </ol>
+            <p class="example-result">
+              <strong>Hasil:</strong> Paket 14S6P menghasilkan <strong>51,80 V</strong>, <strong>30,00 Ah</strong>, energi <strong>1,55 kWh</strong>, sanggup melepas arus hingga <strong>300,00 A</strong> (15,54 kW), dan terbang menyemprot sekitar <strong>11,19 menit</strong> per baterai (cocok dengan siklus lapangan drone semprot).
+            </p>
+          </div>
+
+          <div class="example-card">
+            <h4>Contoh Soal 4: Perancangan Bank Baterai Harian Kebun (Timbal-Asam vs LFP)</h4>
+            <div class="example-given">
+              <strong>Diketahui:</strong> Sebuah kebun hortikultura mandiri memakai sistem tegangan \(V_{\text{sistem}} = 24\text{ V}\) dengan cadangan \(\text{hari}_{\text{otonomi}} = 2\text{ hari}\) untuk tiga beban harian: pompa irigasi 120 W (4 jam/hari), lampu kandang &amp; gudang 40 W (8 jam/hari), serta sensor IoT + kontroler 5 W (24 jam/hari). Bandingkan kapasitas yang dibutuhkan jika memakai timbal-asam (\(\text{DoD} = 50\%\), \(\eta = 80\%\)) versus LFP (\(\text{DoD} = 80\%\), \(\eta = 90\%\)), lalu perkirakan ukuran panel surya di Indonesia (\(\text{PSH} = 4{,}8\text{ jam/hari}\), \(\eta_{\text{sis}} = 0{,}75\)).
+            </div>
+            <ol class="example-steps">
+              <li>
+                <strong>Hitung total kebutuhan energi harian:</strong>
+                $$E_{\text{harian}} = (120 \times 4) + (40 \times 8) + (5 \times 24) = 480 + 320 + 120 = 920{,}00\text{ Wh/hari}$$
+              </li>
+              <li>
+                <strong>Opsi A (Timbal-Asam, DoD 50%, \(\eta = 80\%\)):</strong>
+                $$C_{\text{Pb}} = \frac{920 \times 2}{24 \times 0{,}50 \times 0{,}80} = \frac{1.840}{9{,}60} = 191{,}67\text{ Ah} \implies \text{pilih bank } \mathbf{24\text{ V } 200\text{ Ah}}$$
+              </li>
+              <li>
+                <strong>Opsi B (Li-ion LFP, DoD 80%, \(\eta = 90\%\)):</strong>
+                $$C_{\text{LFP}} = \frac{920 \times 2}{24 \times 0{,}80 \times 0{,}90} = \frac{1.840}{17{,}28} = 106{,}48\text{ Ah} \implies \text{pilih paket } \mathbf{24\text{ V } 110\text{-}120\text{ Ah}}$$
+              </li>
+              <li>
+                <strong>Perkiraan ukuran panel surya (PSH Indonesia 4,8 jam/hari <sup class="cite"><a href="#ref-28">[28]</a></sup>):</strong>
+                $$P_{\text{panel}} \approx \frac{920}{4{,}8 \times 0{,}75} = \frac{920}{3{,}60} = 255{,}56\text{ Wp} \implies \text{pilih panel } \mathbf{300\text{ Wp}}$$
+              </li>
+            </ol>
+            <p class="example-result">
+              <strong>Hasil perbandingan:</strong> Untuk beban dan cadangan mendung yang sama persis, baterai <strong>LFP hanya butuh 106,48 Ah</strong> dibanding <strong>191,67 Ah pada timbal-asam</strong> (kapasitas Ah yang dibeli <strong>44,44% lebih kecil</strong> dan bobotnya jauh lebih ringan), dipasangkan dengan panel surya sekitar <strong>300 Wp</strong>.
+            </p>
+          </div>
+        </article>
+
+        <article id="kalkulator-baterai" class="formula-group">
+          <h3>Kalkulator Mini Baterai Pertanian (Interaktif)</h3>
+          <p>
+            Uji angka peralatan di lahan sendiri atau klik salah satu tombol contoh di bawah untuk langsung mencocokkan hasil soal. Semua perhitungan dijalankan lokal di peramban tanpa koneksi eksternal.
+          </p>
+          <div class="calc-box">
+            <div class="calc-presets no-print" aria-label="Pilih contoh cepat">
+              <button type="button" class="btn" data-calc-preset="pompa">Contoh: Pompa Surya (Pb-Acid)</button>
+              <button type="button" class="btn" data-calc-preset="lfp">Contoh: Kebun LFP 24 V</button>
+              <button type="button" class="btn" data-calc-preset="drone">Contoh: Drone 14S6P</button>
+              <button type="button" class="btn" id="calc-reset">Reset</button>
+            </div>
+
+            <form id="battery-calc-form" novalidate>
+              <div class="calc-grid">
+                <div class="calc-field">
+                  <label for="calc-v">Tegangan nominal \(V\) (Volt)</label>
+                  <input id="calc-v" type="number" step="any" min="0.1" value="12" inputmode="decimal" required />
+                  <span class="calc-hint">Mis. 12, 24, atau 51,8 V</span>
+                </div>
+                <div class="calc-field">
+                  <label for="calc-ah">Kapasitas nominal \(\text{Ah}\)</label>
+                  <input id="calc-ah" type="number" step="any" min="0.1" value="100" inputmode="decimal" required />
+                  <span class="calc-hint">Kapasitas tertulis di label</span>
+                </div>
+                <div class="calc-field">
+                  <label for="calc-dod">Batas \(\text{DoD}\) (%)</label>
+                  <input id="calc-dod" type="number" step="any" min="1" max="100" value="50" inputmode="decimal" required />
+                  <span class="calc-hint">Pb-Acid 50%, LFP 80-90%</span>
+                </div>
+                <div class="calc-field">
+                  <label for="calc-eta">Efisiensi sistem \(\eta\) (%)</label>
+                  <input id="calc-eta" type="number" step="any" min="1" max="100" value="85" inputmode="decimal" required />
+                  <span class="calc-hint">Baterai + inverter (75-95%)</span>
+                </div>
+                <div class="calc-field">
+                  <label for="calc-power">Daya beban alat \(P\) (Watt)</label>
+                  <input id="calc-power" type="number" step="any" min="0.1" value="60" inputmode="decimal" required />
+                  <span class="calc-hint">Mis. pompa 60 W atau 120 W</span>
+                </div>
+                <div class="calc-field">
+                  <label for="calc-icharge">Arus pengisi \(I_{\text{cas}}\) (Ampere)</label>
+                  <input id="calc-icharge" type="number" step="any" min="0.1" value="10" inputmode="decimal" required />
+                  <span class="calc-hint">Arus output charger / MPPT</span>
+                </div>
+                <div class="calc-field">
+                  <label for="calc-factor">Faktor rugi cas \(f_{\text{rugi}}\)</label>
+                  <input id="calc-factor" type="number" step="0.05" min="1" max="2.5" value="1.2" inputmode="decimal" required />
+                  <span class="calc-hint">1,1 (Li-ion) atau 1,2-1,3 (Pb)</span>
+                </div>
+              </div>
+
+              <div class="calc-actions no-print">
+                <button type="submit" class="btn btn-primary">Hitung Ulang</button>
+              </div>
+            </form>
+
+            <div id="calc-error" class="calc-error" role="alert" aria-live="assertive" hidden>
+              <span aria-hidden="true">[!]</span>
+              <span id="calc-error-text">Periksa kembali angka yang dimasukkan.</span>
+            </div>
+
+            <div class="calc-results" aria-live="polite">
+              <div class="calc-metric">
+                <div class="calc-metric-label">Energi Nominal</div>
+                <div id="out-enom" class="calc-metric-val">1.200,00 Wh</div>
+                <div id="out-enom-sub" class="calc-metric-sub">Setara 1,20 kWh</div>
+              </div>
+              <div class="calc-metric">
+                <div class="calc-metric-label">Energi Efektif (Usable)</div>
+                <div id="out-euse" class="calc-metric-val">510,00 Wh</div>
+                <div id="out-euse-sub" class="calc-metric-sub">50,00 Ah terpakai (DoD 50%)</div>
+              </div>
+              <div class="calc-metric">
+                <div class="calc-metric-label">Lama Pakai Alat</div>
+                <div id="out-runtime" class="calc-metric-val">8,50 jam</div>
+                <div id="out-runtime-sub" class="calc-metric-sub">Arus beban ~5,88 A (0,06C)</div>
+              </div>
+              <div class="calc-metric">
+                <div class="calc-metric-label">Waktu Cas Realistis</div>
+                <div id="out-charge" class="calc-metric-val">6,00 jam</div>
+                <div id="out-charge-sub" class="calc-metric-sub">Ideal 5,00 jam x faktor 1,20</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="kesalahan-umum" class="formula-group">
+          <h3>Kesalahan Umum Saat Menghitung Baterai di Lapangan</h3>
+          <ul class="pitfall-list">
+            <li>
+              <strong>1. Mencampur Ah dan Wh tanpa memperhatikan tegangan:</strong> baterai 24 V 50 Ah tidak "setengah" dari aki 12 V 100 Ah; keduanya menyimpan energi identik sebesar 1.200 Wh. Selalu samakan satuan ke <strong>Wh atau kWh</strong> sebelum membandingkan.
+            </li>
+            <li>
+              <strong>2. Lupa mengalikan batas DoD:</strong> mengira aki 12 V 100 Ah (1.200 Wh) bisa menyalakan pompa 60 W selama 20 jam penuh. Jika terus dikuras sampai kosong, aki timbal-asam bisa soak hanya dalam hitungan bulan <sup class="cite"><a href="#ref-27">[27]</a></sup>.
+            </li>
+            <li>
+              <strong>3. Mengabaikan efisiensi inverter dan rugi kabel:</strong> beban pompa AC 220 V yang disuplai dari baterai DC melalui inverter selalu kehilangan sekitar 10-15% daya di dalam inverter, ditambah rugi panas \(I^2 R\) pada kabel panjang di lahan <sup class="cite"><a href="#ref-27">[27]</a></sup>.
+            </li>
+            <li>
+              <strong>4. Mengabaikan efek Peukert pada timbal-asam:</strong> menarik arus 25-50 A dari aki 100 Ah (jauh di atas rating C20 = 5 A) memangkas kapasitas efektifnya hingga 30-45% dibanding angka di stiker <sup class="cite"><a href="#ref-22">[22]</a></sup>.
+            </li>
+            <li>
+              <strong>5. Memakai arus cas terlalu besar atau membiarkan aki kepanasan:</strong> mengecas aki timbal-asam terlalu cepat tanpa fase <em>absorption</em> memicu sulfasi dan penguapan air aki, sedangkan menaruh bank aki di gudang seng bersuhu 35 °C dapat memotong umur pakainya sampai separuh <sup class="cite"><a href="#ref-24">[24]</a><a href="#ref-27">[27]</a></sup>.
+            </li>
+          </ul>
+        </article>
+      </section>
+
       <section id="bagian-b">
-        <h2><span class="section-num">BAGIAN B</span>Sumber Energi yang Mungkin Digunakan Pertanian ke Depannya</h2>
+        <h2><span class="section-num">BAGIAN C</span>Sumber Energi yang Mungkin Digunakan Pertanian ke Depannya</h2>
         <p>
           Baterai tidak menciptakan energi; ia menyimpan energi dari pembangkit. Masa depan energi pertanian bergantung pada kombinasi sumber terbarukan lokal yang sesuai kondisi geografis tiap wilayah.
         </p>
@@ -579,7 +1114,11 @@
           </div>
           <div class="summary-card">
             <strong>4. Angka pegangan tanya jawab</strong>
-            30% energi dunia di pangan (FAO), LFP 80% BESS baru (IEA), Fendt e100 = 100 kWh, DJI T50 = 1,57 kWh isi 9-12 menit, potensi EBT Indonesia = 3.687 GW (&lt;0,5% terpakai).
+            30% energi dunia di pangan (FAO), LFP 80% BESS baru (IEA), Fendt e100 = 100 kWh, DJI T50 = 1,57 kWh isi 9-12 menit, potensi EBT Indonesia = 3.687 GW (&lt;0,5% terpakai), PSH Indonesia = 4,8 jam/hari.
+          </div>
+          <div class="summary-card">
+            <strong>5. Urutan hafalan rumus baterai</strong>
+            <em>Wh dulu (V x Ah), lalu kali DoD dan efisiensi, baru bagi daya alat (W).</em> Untuk waktu cas: <em>Ah diisi bagi arus cas, lalu kali faktor rugi (1,1-1,3).</em>
           </div>
         </div>
       </section>
@@ -587,9 +1126,9 @@
       <section id="glosarium">
         <h2><span class="section-num">GLOSARIUM</span>Istilah Teknis Penting</h2>
         <div class="glossary-search">
-          <label for="glossary-filter">Cari istilah teknis (mis. DoD, LER, V2G, LCOS)</label>
+          <label for="glossary-filter">Cari istilah teknis (mis. DoD, Peukert, SoH, PSH, V2G)</label>
           <input id="glossary-filter" type="search" placeholder="Ketik istilah untuk menyaring..." autocomplete="off" />
-          <small id="glossary-count" class="table-note" aria-live="polite">12 istilah teknis.</small>
+          <small id="glossary-count" class="table-note" aria-live="polite">19 istilah teknis.</small>
         </div>
 
         <dl class="glossary-list">
@@ -641,6 +1180,34 @@
             <dt>Vehicle-to-Grid (V2G)</dt>
             <dd>Kemampuan kendaraan atau traktor listrik menyalurkan kembali listrik dari baterainya ke jaringan lokal saat sedang tidak beroperasi di lahan.</dd>
           </div>
+          <div class="glossary-item">
+            <dt>State of Health (SoH)</dt>
+            <dd>Persentase kapasitas maksimum baterai saat ini dibandingkan kapasitas awalnya saat baru keluar pabrik. Batas akhir umur siklik umumnya ditetapkan pada SoH 80%.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Hambatan Dalam (Internal Resistance)</dt>
+            <dd>Resistansi listrik di dalam elektroda, elektrolit, dan sambungan sel. Hambatan dalam menyebabkan jatuh tegangan (I x R) dan rugi panas (I^2 x R) saat arus mengalir.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Hukum Peukert</dt>
+            <dd>Hubungan empiris yang menunjukkan bahwa kapasitas efektif baterai (terutama timbal-asam, dengan eksponen k sekitar 1,1-1,3) menyusut saat arus pengosongan semakin besar.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Swa-lepas (Self-Discharge)</dt>
+            <dd>Kehilangan muatan baterai secara alami akibat reaksi internal meskipun tidak tersambung ke beban, dinyatakan dalam persen per bulan dan makin cepat pada suhu tinggi.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Konfigurasi nS mP</dt>
+            <dd>Notasi susunan paket baterai: n sel dihubungkan seri (S) untuk menaikkan tegangan dan m baris dihubungkan paralel (P) untuk memperbesar kapasitas Ah.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>CC-CV dan Bulk-Absorption-Float</dt>
+            <dd>Profil tahapan pengisian baterai. Lithium-ion memakai 2 tahap (Constant Current lalu Constant Voltage tanpa float), sedangkan timbal-asam memakai 3 tahap (Bulk, Absorption, lalu Float).</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Peak Sun Hours (PSH)</dt>
+            <dd>Jumlah jam ekuivalen dalam sehari saat intensitas radiasi matahari dianggap konstan 1.000 W/m^2. Nilai rata-rata Indonesia sekitar 4,8 jam/hari (4,8 kWh/m^2/hari).</dd>
+          </div>
         </dl>
 
         <div id="glossary-empty" class="empty-state" hidden>
@@ -650,7 +1217,7 @@
       </section>
 
       <section id="daftar-pustaka">
-        <h2><span class="section-num">REFERENSI TERVERIFIKASI</span>Daftar Pustaka (20 Sumber)</h2>
+        <h2><span class="section-num">REFERENSI TERVERIFIKASI</span>Daftar Pustaka (30 Sumber)</h2>
         <p class="table-note">
           Seluruh tautan di bawah telah dibuka dan diperiksa kesesuaian isinya pada 7 Desember 2026. Klik nomor sitasi pada teks di atas untuk langsung melompat ke sumber terkait.
         </p>
@@ -734,6 +1301,46 @@
           <li id="ref-20">
             <span class="ref-num">[20]</span>
             <div>Kementerian Energi dan Sumber Daya Mineral RI (ESDM) (2026). <em>Perkuat Ketahanan Energi, Indonesia-Jerman Percepat Investasi EBT dan Jaringan Listrik</em>. Siaran Berita Kementerian ESDM, 19 Agustus 2026. <a href="https://www.esdm.go.id/en/media-center/news-archives/perkuat-ketahanan-energi-indonesia-jerman-percepat-investasi-ebt-dan-jaringan-listrik" target="_blank" rel="noopener">https://www.esdm.go.id/en/media-center/news-archives/perkuat-ketahanan-energi-indonesia-jerman-percepat-investasi-ebt-dan-jaringan-listrik</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-21">
+            <span class="ref-num">[21]</span>
+            <div>MIT Electric Vehicle Team (2008). <em>A Guide to Understanding Battery Specifications</em>. Massachusetts Institute of Technology. <a href="https://web.mit.edu/evt/summary_battery_specifications.pdf" target="_blank" rel="noopener">https://web.mit.edu/evt/summary_battery_specifications.pdf</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-22">
+            <span class="ref-num">[22]</span>
+            <div>Victron Energy (2024). <em>BMV-702 Manual: Section 8, Battery Capacity and Peukert Exponent</em>. Victron Energy Technical Documentation. <a href="https://www.victronenergy.com/media/pg/BMV-702/en/battery-capacity-and-peukert-exponent.html" target="_blank" rel="noopener">https://www.victronenergy.com/media/pg/BMV-702/en/battery-capacity-and-peukert-exponent.html</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-23">
+            <span class="ref-num">[23]</span>
+            <div>Battery University / Cadex Electronics (2024). <em>BU-402: What Is C-rate?</em> Battery University. <a href="https://www.batteryuniversity.com/article/bu-402-what-is-c-rate" target="_blank" rel="noopener">https://www.batteryuniversity.com/article/bu-402-what-is-c-rate</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-24">
+            <span class="ref-num">[24]</span>
+            <div>Battery University / Cadex Electronics (2024). <em>BU-403: Charging Lead Acid</em>. Battery University. <a href="https://www.batteryuniversity.com/article/bu-403-charging-lead-acid" target="_blank" rel="noopener">https://www.batteryuniversity.com/article/bu-403-charging-lead-acid</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-25">
+            <span class="ref-num">[25]</span>
+            <div>Battery University / Cadex Electronics (2024). <em>BU-409: Charging Lithium-ion</em>. Battery University. <a href="https://www.batteryuniversity.com/article/bu-409-charging-lithium-ion" target="_blank" rel="noopener">https://www.batteryuniversity.com/article/bu-409-charging-lithium-ion</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-26">
+            <span class="ref-num">[26]</span>
+            <div>Battery University / Cadex Electronics (2024). <em>BU-802b: What Does Elevated Self-discharge Do?</em> Battery University. <a href="https://www.batteryuniversity.com/article/bu-802b-what-does-elevated-self-discharge-do" target="_blank" rel="noopener">https://www.batteryuniversity.com/article/bu-802b-what-does-elevated-self-discharge-do</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-27">
+            <span class="ref-num">[27]</span>
+            <div>Concorde Battery Corporation (2018). <em>Battery Sizing Tips for Stand Alone PV Systems (Sun Xtender Technical Guide)</em>. Concorde Battery Corporation. <a href="https://batterymanagement.concordebattery.com/BatteryDocs/sunextenderbatterysizingtips.pdf" target="_blank" rel="noopener">https://batterymanagement.concordebattery.com/BatteryDocs/sunextenderbatterysizingtips.pdf</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-28">
+            <span class="ref-num">[28]</span>
+            <div>Silalahi, D. F., Blakers, A., Stocks, M., Lu, B., Cheng, C., &amp; Hayes, L. (2021). <em>Indonesia's Vast Solar Energy Potential</em>. Energies, 14(17), 5424. DOI: 10.3390/en14175424. <a href="https://www.mdpi.com/1996-1073/14/17/5424" target="_blank" rel="noopener">https://www.mdpi.com/1996-1073/14/17/5424</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-29">
+            <span class="ref-num">[29]</span>
+            <div>Battery University / Cadex Electronics (2024). <em>BU-205: Types of Lithium-ion</em>. Battery University. <a href="https://www.batteryuniversity.com/article/bu-205-types-of-lithium-ion" target="_blank" rel="noopener">https://www.batteryuniversity.com/article/bu-205-types-of-lithium-ion</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-30">
+            <span class="ref-num">[30]</span>
+            <div>Battery University / Cadex Electronics (2024). <em>BU-302: Series and Parallel Battery Configurations</em>. Battery University. <a href="https://www.batteryuniversity.com/article/bu-302-series-and-parallel-battery-configurations" target="_blank" rel="noopener">https://www.batteryuniversity.com/article/bu-302-series-and-parallel-battery-configurations</a> (Diakses 7 Desember 2026).</div>
           </li>
         </ol>
       </section>

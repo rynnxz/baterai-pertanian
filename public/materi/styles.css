@@ -68,6 +68,12 @@
   --forest: #173225;
   --leaf: #234B37;
   --soil: #5C4332;
+  --var-v: #8E4D04;
+  --var-i: #A63414;
+  --var-e: #1B5E3A;
+  --var-t: #234C6B;
+  --error: #9E261B;
+  --error-bg: rgba(158, 38, 27, 0.1);
   --border: rgba(28, 35, 29, 0.16);
   --border-strong: rgba(28, 35, 29, 0.32);
   --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
@@ -89,6 +95,12 @@
   --forest: #5AB074;
   --leaf: #5AB074;
   --soil: #C99875;
+  --var-v: #F0AD3C;
+  --var-i: #F7926A;
+  --var-e: #66C784;
+  --var-t: #8CC5ED;
+  --error: #F58A82;
+  --error-bg: rgba(245, 138, 130, 0.14);
   --border: rgba(236, 231, 220, 0.16);
   --border-strong: rgba(236, 231, 220, 0.34);
 }
@@ -929,6 +941,273 @@ tbody tr:last-child td {
   font-weight: 600;
 }
 
+/* Rumus baterai, contoh soal, dan kalkulator mini */
+.var-v { color: var(--var-v); font-weight: 600; }
+.var-i { color: var(--var-i); font-weight: 600; }
+.var-e { color: var(--var-e); font-weight: 600; }
+.var-t { color: var(--var-t); font-weight: 600; }
+
+.var-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 0.95rem;
+  margin: 0.85rem 0 1.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.var-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.var-swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.swatch-v { background: var(--var-v); }
+.swatch-i { background: var(--var-i); }
+.swatch-e { background: var(--var-e); }
+.swatch-t { background: var(--var-t); }
+
+.formula-group {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.formula-group:first-of-type {
+  border-top: 0;
+  padding-top: 0.25rem;
+}
+
+.formula-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--forest);
+  border-radius: 0 8px 8px 0;
+  padding: 0.9rem 1.1rem;
+  margin: 0.85rem 0 1rem;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.formula-card .katex-display {
+  margin: 0.35rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.15rem;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+.formula-meta {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin: 0.45rem 0 0;
+}
+
+.formula-meta strong {
+  color: var(--ink);
+}
+
+.cheat-table td .katex {
+  font-size: 1em;
+}
+
+.example-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.15rem 1.25rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.example-card h4 {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 800;
+  margin: 0 0 0.65rem;
+  color: var(--ink);
+}
+
+.example-given {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.85rem;
+}
+
+.example-steps {
+  margin: 0 0 0.85rem;
+  padding-left: 1.25rem;
+}
+
+.example-steps li {
+  margin-bottom: 0.55rem;
+}
+
+.example-result {
+  background: var(--accent-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 6px 6px 0;
+  padding: 0.65rem 0.95rem;
+  font-size: 0.94rem;
+  margin: 0;
+}
+
+.calc-box {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin: 1.25rem 0 1.75rem;
+}
+
+.calc-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.calc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.calc-field label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.calc-field input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+}
+
+.calc-field input[aria-invalid="true"] {
+  border-color: var(--error);
+  background: var(--error-bg);
+}
+
+.calc-hint {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.calc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.calc-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  background: var(--error-bg);
+  border: 1.5px solid var(--error);
+  border-radius: 7px;
+  padding: 0.75rem 0.95rem;
+  margin-bottom: 1rem;
+  color: var(--error);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.calc-error[hidden] {
+  display: none;
+}
+
+.calc-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.8rem;
+}
+
+.calc-metric {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+}
+
+.calc-metric-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.25rem;
+}
+
+.calc-metric-val {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--accent);
+}
+
+.calc-metric-sub {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  margin-top: 0.25rem;
+}
+
+.pitfall-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin: 0.85rem 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.pitfall-list li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--var-i);
+  border-radius: 0 8px 8px 0;
+  padding: 0.8rem 1rem;
+  margin: 0;
+  font-size: 0.94rem;
+}
+
 @media (min-width: 1080px) {
   .btn-toc-mobile {
     display: none;
@@ -1000,9 +1279,21 @@ tbody tr:last-child td {
 
   section,
   .battery-entry,
+  .formula-group,
+  .formula-card,
+  .example-card,
   .diagram-card,
   .ref-list li {
     break-inside: avoid;
+  }
+
+  .calc-box {
+    display: none !important;
+  }
+
+  .formula-card,
+  .katex-display {
+    overflow: visible !important;
   }
 
   a {
