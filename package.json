@@ -1,0 +1,19 @@
+{
+  "name": "baterai-pertanian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Presentasi Slidev dan halaman materi kuliah tentang baterai dan sumber energi masa depan untuk bidang pertanian.",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@fontsource/bricolage-grotesque": "^5.2.5",
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "@fontsource/plus-jakarta-sans": "^5.2.5",
+    "@slidev/cli": "^52.0.0",
+    "@slidev/theme-default": "latest",
+    "vue": "^3.5.13"
+  }
+}

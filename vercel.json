@@ -1,0 +1,10 @@
+{
+  "buildCommand": "pnpm build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/materi", "destination": "/materi/index.html" },
+    { "source": "/materi/", "destination": "/materi/index.html" },
+    { "source": "/((?!materi(?:/.*)?$|images/|assets/|@|_slidev/|favicon\\.svg|og-card\\.svg|.*\\.[a-zA-Z0-9]+$).*)", "destination": "/index.html" }
+  ]
+}

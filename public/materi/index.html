@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Materi Lengkap: Baterai &amp; Energi untuk Pertanian</title>
+  <meta name="description" content="Bahan bacaan kuliah dan referensi terverifikasi tentang jenis baterai di bidang pertanian serta sumber energi pertanian masa depan." />
+  <meta property="og:title" content="Baterai &amp; Energi untuk Pertanian (Halaman Materi)" />
+  <meta property="og:description" content="Penjelasan lengkap jenis baterai pertanian, tabel perbandingan spesifikasi, sumber energi masa depan, data Indonesia, dan 20 daftar pustaka." />
+  <meta property="og:image" content="/og-card.svg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/materi/styles.css" />
+  <script defer src="/materi/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Loncat ke isi materi</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="/materi">
+        <span class="brand-cells" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-label-text"><span class="brand-short">Baterai Pertanian</span><span class="brand-full">Baterai &amp; Energi Pertanian</span></span>
+      </a>
+      <div class="header-actions">
+        <button
+          id="toc-open"
+          type="button"
+          class="btn btn-toc-mobile"
+          aria-expanded="false"
+          aria-controls="toc-drawer"
+        >
+          Daftar Isi
+        </button>
+        <button id="theme-toggle" type="button" class="btn" aria-pressed="false">
+          Gelap
+        </button>
+        <button id="print-btn" type="button" class="btn desktop-only-action">
+          Cetak / PDF
+        </button>
+        <a class="btn btn-primary desktop-only-action" href="/">
+          Buka Slide Presentasi
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div id="toc-drawer" class="toc-drawer" role="dialog" aria-modal="true" aria-label="Navigasi daftar isi" hidden>
+    <div class="toc-drawer-panel">
+      <div class="toc-drawer-head">
+        <strong>Daftar Isi Materi</strong>
+        <button id="toc-close" type="button" class="btn">Tutup</button>
+      </div>
+      <div class="drawer-actions">
+        <a class="btn btn-primary" href="/">Buka Slide Presentasi</a>
+        <button id="print-btn-mobile" type="button" class="btn">Cetak / Simpan PDF</button>
+      </div>
+      <nav aria-label="Daftar isi seluler">
+        <ul class="toc-list">
+          <li><a href="#pengantar">Pengantar &amp; Konteks</a></li>
+          <li><a href="#bagian-a">Bagian A: Jenis Baterai Pertanian</a></li>
+          <li class="toc-sub"><a href="#bat-timbal-asam">Timbal-Asam</a></li>
+          <li class="toc-sub"><a href="#bat-lithium">Lithium-Ion (LFP vs NMC)</a></li>
+          <li class="toc-sub"><a href="#bat-nikel">Nikel (NiMH &amp; NiCd)</a></li>
+          <li class="toc-sub"><a href="#bat-flow">Flow Battery (VRFB)</a></li>
+          <li class="toc-sub"><a href="#bat-baru">Sodium-Ion &amp; Solid-State</a></li>
+          <li class="toc-sub"><a href="#bat-superkapasitor">Superkapasitor (HESS)</a></li>
+          <li class="toc-sub"><a href="#perbandingan">Tabel Perbandingan &amp; Pilihan Alat</a></li>
+          <li><a href="#bagian-b">Bagian B: Energi Masa Depan</a></li>
+          <li class="toc-sub"><a href="#energi-surya">Surya, Agrivoltaik &amp; Pompa</a></li>
+          <li class="toc-sub"><a href="#energi-biogas">Biogas &amp; Biomassa</a></li>
+          <li class="toc-sub"><a href="#energi-angin-hidro">Angin Kecil &amp; Mikrohidro</a></li>
+          <li class="toc-sub"><a href="#energi-hidrogen">Hidrogen &amp; Amonia Hijau</a></li>
+          <li class="toc-sub"><a href="#energi-mikrogrid">Mikrogrid Hibrida &amp; Tren Alat</a></li>
+          <li class="toc-sub"><a href="#konteks-indonesia">Data Potensi EBT Indonesia</a></li>
+          <li><a href="#kesimpulan">Kesimpulan Realistis</a></li>
+          <li><a href="#inti-hafalan">Inti yang Harus Diingat</a></li>
+          <li><a href="#glosarium">Glosarium Istilah</a></li>
+          <li><a href="#daftar-pustaka">Daftar Pustaka (20 Sumber)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <aside class="toc-sidebar" aria-label="Daftar isi materi">
+      <p class="toc-title">Navigasi Materi</p>
+      <nav>
+        <ul class="toc-list">
+          <li><a href="#pengantar">Pengantar &amp; Konteks</a></li>
+          <li><a href="#bagian-a">Bagian A: Jenis Baterai</a></li>
+          <li class="toc-sub"><a href="#bat-timbal-asam">Timbal-Asam</a></li>
+          <li class="toc-sub"><a href="#bat-lithium">Lithium-Ion (LFP vs NMC)</a></li>
+          <li class="toc-sub"><a href="#bat-nikel">Nikel (NiMH &amp; NiCd)</a></li>
+          <li class="toc-sub"><a href="#bat-flow">Flow Battery (VRFB)</a></li>
+          <li class="toc-sub"><a href="#bat-baru">Sodium-Ion &amp; Solid-State</a></li>
+          <li class="toc-sub"><a href="#bat-superkapasitor">Superkapasitor (HESS)</a></li>
+          <li class="toc-sub"><a href="#perbandingan">Tabel &amp; Pemilih Alat</a></li>
+          <li><a href="#bagian-b">Bagian B: Energi Masa Depan</a></li>
+          <li class="toc-sub"><a href="#energi-surya">Surya &amp; Agrivoltaik</a></li>
+          <li class="toc-sub"><a href="#energi-biogas">Biogas &amp; Biomassa</a></li>
+          <li class="toc-sub"><a href="#energi-angin-hidro">Angin &amp; Mikrohidro</a></li>
+          <li class="toc-sub"><a href="#energi-hidrogen">Hidrogen &amp; Amonia</a></li>
+          <li class="toc-sub"><a href="#energi-mikrogrid">Mikrogrid &amp; Tren Alat</a></li>
+          <li class="toc-sub"><a href="#konteks-indonesia">Konteks Indonesia</a></li>
+          <li><a href="#kesimpulan">Kesimpulan Realistis</a></li>
+          <li><a href="#inti-hafalan">Inti yang Harus Diingat</a></li>
+          <li><a href="#glosarium">Glosarium</a></li>
+          <li><a href="#daftar-pustaka">Daftar Pustaka (20)</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="konten-utama" class="article-content">
+      <div class="hero-block">
+        <p class="meta-line">Bahan Bacaan Kuliah · Kelompok &lt;isi nanti&gt; · Versi Lengkap Pendamping Slide</p>
+        <h1>Baterai dan Sumber Energi untuk Pertanian</h1>
+        <p class="lead">
+          Catatan belajar lengkap untuk menjawab dua pokok tugas: jenis baterai apa saja yang dipakai pada peralatan pertanian, serta sumber energi terbarukan apa yang realistis menopang pertanian ke depan.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="stat-num">~30%</div>
+            <div class="stat-label">Konsumsi energi dunia terserap sistem pangan-pertanian <sup class="cite"><a href="#ref-12">[12]</a></sup></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">80%</div>
+            <div class="stat-label">Pangsa kimia LFP pada penyimpanan baterai baru global (2023) <sup class="cite"><a href="#ref-1">[1]</a></sup></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">3.687 GW</div>
+            <div class="stat-label">Potensi EBT Indonesia, baru terpasang 16,28 GW (&lt;0,5%) <sup class="cite"><a href="#ref-20">[20]</a></sup></div>
+          </div>
+        </div>
+      </div>
+
+      <section id="pengantar">
+        <h2><span class="section-num">00 · PENGANTAR</span>Kenapa baterai jadi kunci transisi energi pertanian?</h2>
+        <p>
+          Laporan gabungan FAO dan IRENA mencatat bahwa rantai pangan dan pertanian menyerap sekitar 30 persen konsumsi energi dunia serta menyumbang kurang lebih sepertiga emisi gas rumah kaca global <sup class="cite"><a href="#ref-12">[12]</a></sup>. Di lapangan, mayoritas pompa irigasi, traktor pengolahan tanah, alat penggilingan, dan gudang dingin pedesaan masih mengandalkan solar (diesel) karena jaringan listrik PLN belum tentu menjangkau petak lahan atau kapasitas dayanya terbatas.
+        </p>
+        <p>
+          Di sisi lain, pertanian sebenarnya dikelilingi energi lokal: sinar matahari yang melimpah, limbah panen, kotoran ternak, saluran air irigasi, dan angin. Masalah utamanya ada pada sifat energi terbarukan yang tidak selalu hadir saat beban dibutuhkan. Di sinilah baterai bekerja sebagai penyangga: menyimpan listrik ketika pasokan berlebih, lalu melepasnya secara terkendali saat pompa, traktor, sensor, atau pendingin beroperasi.
+        </p>
+        <div class="callout">
+          <p class="callout-title">Cara memakai halaman ini untuk persiapan presentasi</p>
+          <p>
+            Slide di halaman utama (<a href="/">/</a>) sengaja dibuat sangat ringkas supaya mudah dibawakan luar kepala di kelas. Gunakan halaman ini untuk memahami angka pembanding, menelusuri sumber asli pada daftar pustaka, dan melatih jawaban teknis sebelum sesi tanya jawab.
+          </p>
+        </div>
+      </section>
+
+      <section id="bagian-a">
+        <h2><span class="section-num">BAGIAN A</span>Jenis Baterai yang Digunakan di Bidang Pertanian</h2>
+        <p>
+          Alat pertanian memiliki pola beban yang sangat beragam. Pompa irigasi menyala berjam-jam dengan daya stabil, drone penyemprot membutuhkan arus buang amat tinggi dengan bobot seringan mungkin, sedangkan sensor kelembapan tanah harus bertahan bertahun-tahun tanpa diganti. Karena itu, tidak ada satu jenis baterai yang cocok untuk semua kebutuhan.
+        </p>
+
+        <article id="bat-timbal-asam" class="battery-entry">
+          <h3>1. Baterai Timbal-Asam (Flooded, AGM, dan Gel)</h3>
+          <figure class="photo-figure">
+            <img src="/images/batteries/lead-acid-agm.jpg" width="960" height="640" loading="lazy" alt="Contoh fisik baterai timbal-asam VRLA AGM 12 volt 100 Ah" />
+            <figcaption>Contoh fisik baterai timbal-asam tertutup tipe AGM 12 V 100 Ah (bobot sekitar 30 kg). Foto: Emilian Robert Vicol, CC BY 2.0 via Wikimedia Commons.</figcaption>
+          </figure>
+          <p>
+            Baterai timbal-asam bekerja lewat reaksi elektrokimia antara elektroda positif timbal dioksida (PbO<sub>2</sub>), elektroda negatif timbal murni (Pb), dan larutan elektrolit asam sulfat <sup class="cite"><a href="#ref-7">[7]</a></sup>. Di pertanian, ada tiga varian yang umum ditemui: <em>flooded</em> (aki basah yang butuh penambahan air aki secara rutin), <em>AGM (Absorbent Glass Mat)</em> yang elektrolitnya diserap serat kaca, serta <em>Gel</em> yang elektrolitnya dikentalkan agar lebih tahan guncangan dan minim perawatan <sup class="cite"><a href="#ref-7">[7]</a></sup>.
+          </p>
+          <div class="spec-strip">
+            <span>Densitas: <strong>30-50 Wh/kg</strong> <sup class="cite"><a href="#ref-2">[2]</a></sup></span>
+            <span>Siklus: <strong>500-1.000</strong> <sup class="cite"><a href="#ref-2">[2]</a></sup></span>
+            <span>Efisiensi RTE: <strong>75-80%</strong> <sup class="cite"><a href="#ref-4">[4]</a></sup></span>
+            <span>Daur ulang: <strong>&gt;95%</strong> <sup class="cite"><a href="#ref-4">[4]</a></sup></span>
+          </div>
+          <div class="pros-cons">
+            <div class="pc-box">
+              <h4>Kelebihan</h4>
+              <ul>
+                <li>Modal pembelian awal rendah dan suku cadangnya tersedia hingga tingkat kecamatan <sup class="cite"><a href="#ref-4">[4]</a></sup>.</li>
+                <li>Mampu memasok arus kejut (<em>cranking</em>) besar untuk menyalakan mesin diesel.</li>
+                <li>Rantai daur ulang timbal sudah mapan dengan tingkat pemulihan di atas 95% <sup class="cite"><a href="#ref-4">[4]</a></sup>.</li>
+              </ul>
+            </div>
+            <div class="pc-box">
+              <h4>Kekurangan</h4>
+              <ul>
+                <li>Bobot sangat berat dan ukuran besar (densitas hanya 30-50 Wh/kg) <sup class="cite"><a href="#ref-2">[2]</a></sup>.</li>
+                <li>Cepat rusak bila sering dikuras melebihi 50% <em>Depth of Discharge</em> (DoD).</li>
+                <li>Usia siklus pendek sehingga biaya total sepanjang umur pakai (LCOS) lebih boros untuk siklus harian <sup class="cite"><a href="#ref-4">[4]</a></sup>.</li>
+              </ul>
+            </div>
+          </div>
+          <p>
+            <strong>Contoh pemakaian nyata:</strong> aki starter traktor dan mesin <em>combine harvester</em>, penyimpan daya sistem pompa air tenaga surya skala kecil milik petani perorangan, serta cadangan lampu dan kipas kandang unggas.
+          </p>
+        </article>
+
+        <article id="bat-lithium" class="battery-entry">
+          <h3>2. Baterai Lithium-Ion: Perbedaan LFP (LiFePO<sub>4</sub>) dan NMC</h3>
+          <div class="photo-pair">
+            <figure class="photo-figure">
+              <img src="/images/batteries/lfp-prismatic.jpg" width="960" height="720" loading="lazy" alt="Deretan sel prismatik LiFePO4 warna kuning untuk sistem penyimpanan daya" />
+              <figcaption>Sel prismatik LiFePO<sub>4</sub> (LFP) berkapasitas besar untuk bank baterai stasioner. Foto: Yo-Co-Man, CC BY-SA 4.0 via Wikimedia Commons.</figcaption>
+            </figure>
+            <figure class="photo-figure">
+              <img src="/images/batteries/li-ion-18650.jpg" width="960" height="888" loading="lazy" alt="Bentuk sel silinder Lithium-ion 18650 sebelum disegel" />
+              <figcaption>Bentuk fisik sel silinder Lithium-ion 18650 (gulungan elektroda dan tabung baja) yang sering dirangkai menjadi paket berdensitas tinggi. Foto: RudolfSimon, CC BY-SA 3.0 via Wikimedia Commons.</figcaption>
+            </figure>
+          </div>
+          <p>
+            Baterai Lithium-ion memindahkan ion litium antara katoda oksida/fosfat logam dan anoda grafit saat pengisian maupun pemakaian <sup class="cite"><a href="#ref-7">[7]</a></sup>. IEA mencatat harga baterai Lithium-ion telah turun sekitar 90 persen sejak 2010, dengan efisiensi bolak-balik (<em>round-trip efficiency</em>) mencapai 90-95 persen dan biaya penyimpanan terlevelisasi (LCOS) terendah di kisaran 120-180 EUR/MWh untuk durasi pendek-menengah <sup class="cite"><a href="#ref-1">[1]</a><a href="#ref-4">[4]</a></sup>. Dalam aplikasi pertanian, dua kimia yang paling dominan adalah LFP dan NMC.
+          </p>
+          <div class="spec-strip">
+            <span>LFP: <strong>hingga 220 Wh/kg</strong> · <strong>2.000-7.000 siklus</strong> · <strong>$90-120/kWh</strong> <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></span>
+            <span>NMC: <strong>150-280 Wh/kg</strong> · <strong>1.500-3.000 siklus</strong> · <strong>$220-250/kWh</strong> <sup class="cite"><a href="#ref-2">[2]</a></sup></span>
+          </div>
+          <ul>
+            <li>
+              <strong>LFP (Lithium Iron Phosphate / LiFePO<sub>4</sub>):</strong> tidak memakai kobalt maupun nikel, sangat stabil secara termal (risiko kebakaran jauh lebih rendah di lingkungan lapangan yang panas), dan umur siklusnya panjang. Menurut IEA, LFP kini menguasai sekitar 80 persen pasar penyimpanan baterai stasioner baru dan 40 persen penjualan kendaraan listrik <sup class="cite"><a href="#ref-1">[1]</a></sup>. Cocok untuk penyimpanan surya lahan, pompa irigasi, <em>cold storage</em>, dan traktor listrik ukuran sedang.
+            </li>
+            <li>
+              <strong>NMC (Nickel Manganese Cobalt):</strong> memiliki densitas energi lebih tinggi (150-280 Wh/kg) sehingga paket baterai jauh lebih ringan dan ringkas <sup class="cite"><a href="#ref-2">[2]</a></sup>. Namun biaya per kWh lebih mahal, lebih sensitif terhadap panas ekstrem, dan mengandung mineral kritis (nikel, kobalt). Cocok untuk drone penyemprot, robot panen otonom, dan alat bergerak dengan batas berat ketat.
+            </li>
+          </ul>
+          <div class="callout">
+            <p class="callout-title">Dua spesifikasi mesin pertanian listrik yang sudah diproduksi</p>
+            <p>
+              <strong>Traktor listrik Fendt e100 Vario (e107 Vario):</strong> membawa paket baterai <strong>100 kWh</strong>, daya kontinu 55 kW (75 hp), daya puncak 66 kW (90 hp), torsi maksimum 347 Nm pada 1.400 rpm, serta mendukung pengisian AC hingga 22 kW dan pengisian cepat DC CCS hingga 80 kW <sup class="cite"><a href="#ref-10">[10]</a></sup>.<br />
+              <strong>Drone penyemprot DJI Agras T50:</strong> memakai baterai penerbangan pintar DB1560 (30.000 mAh, 52,22 V atau sekitar <strong>1,57 kWh</strong>) dengan bobot sekitar 12,1 kg (bobot drone tanpa baterai 39,9 kg; lepas landas maksimum semprot 92 kg). Dengan generator inverter D12000iE keluaran DC 9.000 W, satu baterai terisi penuh dalam <strong>9-12 menit</strong> <sup class="cite"><a href="#ref-11">[11]</a></sup>.
+            </p>
+          </div>
+        </article>
+
+        <article id="bat-nikel" class="battery-entry">
+          <h3>3. Baterai Berbasis Nikel (NiMH dan NiCd)</h3>
+          <figure class="photo-figure">
+            <img src="/images/batteries/nickel-nimh-nicd.jpg" width="960" height="960" loading="lazy" alt="Contoh fisik baterai isi ulang Ni-Cd berwarna merah dan Ni-MH berwarna hijau" style="object-fit: contain; max-height: 290px;" />
+            <figcaption>Contoh fisik baterai isi ulang Ni-Cd (kiri) dan Ni-MH (tengah) ukuran AA yang dulu umum pada alat portabel. Foto: Multicherry, CC BY-SA 4.0 via Wikimedia Commons.</figcaption>
+          </figure>
+          <p>
+            Baterai Nickel-Cadmium (NiCd) dan Nickel-Metal Hydride (NiMH) menggunakan elektroda nikel hidroksida dan elektrolit basa. Dulu keduanya sering dijumpai pada perkakas kebun nirkabel (gunting pangkas, bor bengkel tani), lampu darurat kandang, dan alat ukur lapangan portabel <sup class="cite"><a href="#ref-2">[2]</a></sup>.
+          </p>
+          <div class="spec-strip">
+            <span>Densitas: <strong>60-120 Wh/kg</strong> <sup class="cite"><a href="#ref-2">[2]</a></sup></span>
+            <span>Siklus: <strong>500-800 (NiMH)</strong> / <strong>1.000-3.000 (NiCd)</strong> <sup class="cite"><a href="#ref-2">[2]</a></sup></span>
+            <span>Efisiensi: <strong>70-91%</strong> <sup class="cite"><a href="#ref-2">[2]</a></sup></span>
+          </div>
+          <p>
+            <strong>Kenapa makin ditinggalkan?</strong> Pertama, densitas energinya kalah jauh dari Lithium-ion sementara harga paketnya justru tidak lagi kompetitif <sup class="cite"><a href="#ref-2">[2]</a></sup>. Kedua, tingkat pengosongan sendiri (<em>self-discharge</em>) relatif tinggi dan NiCd mengalami efek memori bila tidak dikosongkan sebelum diisi ulang <sup class="cite"><a href="#ref-2">[2]</a></sup>. Ketiga, kadmium merupakan logam berat beracun yang berbahaya bila meresap ke tanah dan air pertanian. Regulasi Baterai Uni Eropa 2023/1542 memperketat batas bahan berbahaya serta daur hidup baterai, sehingga industri alat tani modern praktis memensiunkan NiCd dan menggeser NiMH ke pasar ceruk <sup class="cite"><a href="#ref-8">[8]</a></sup>.
+          </p>
+        </article>
+
+        <article id="bat-flow" class="battery-entry">
+          <h3>4. Baterai Aliran / Flow Battery (Vanadium Redox / VRFB)</h3>
+          <figure class="photo-figure">
+            <img src="/images/batteries/vrfb-unsw.jpg" width="960" height="720" loading="lazy" alt="Instalasi nyata Vanadium Redox Flow Battery dengan jaringan pipa elektrolit di UNSW Australia" />
+            <figcaption>Instalasi fisik Vanadium Redox Flow Battery (VRFB) di UNSW Australia, memperlihatkan cell stack dan pipa sirkulasi elektrolit cair. Foto: Radiotrefoil, CC BY-SA 4.0 via Wikimedia Commons.</figcaption>
+          </figure>
+          <p>
+            Berbeda dari baterai konvensional yang menyimpan energi di elektroda padat, <em>Vanadium Redox Flow Battery</em> (VRFB) menyimpan energi kimia di dalam dua tangki cairan elektrolit terpisah (anolit V<sup>2+</sup>/V<sup>3+</sup> dan katolit V<sup>4+</sup>/V<sup>5+</sup>) yang dipompa melewati membran sel di bagian tengah <sup class="cite"><a href="#ref-7">[7]</a></sup>.
+          </p>
+          <div class="spec-strip">
+            <span>Densitas: <strong>20-70 Wh/kg</strong> <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></span>
+            <span>Siklus: <strong>10.000-20.000</strong> (elektrolit) <sup class="cite"><a href="#ref-3">[3]</a></sup></span>
+            <span>Efisiensi RTE: <strong>70-85%</strong> <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></span>
+            <span>Durasi optimal: <strong>4-12+ jam</strong> <sup class="cite"><a href="#ref-3">[3]</a></sup></span>
+          </div>
+          <p>
+            Keunggulan terbesarnya adalah <strong>pemisahan daya (kW) dan kapasitas energi (kWh)</strong>: untuk menambah lama waktu cadangan listrik, pengelola cukup memperbesar ukuran tangki elektrolit tanpa mengganti <em>cell stack</em> <sup class="cite"><a href="#ref-7">[7]</a></sup>. Elektrolit berbasis air juga tidak mudah terbakar. Namun, ukuran fisiknya besar, efisiensi lebih rendah karena ada daya pompa sirkulasi, dan biaya modal awal masih tinggi <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-7">[7]</a></sup>.
+          </p>
+          <p>
+            <strong>Contoh pemakaian nyata:</strong> penyimpanan listrik stasioner berdurasi panjang (4-12 jam) untuk mikrogrid kawasan pertanian terpadu, rumah kaca skala industri, dan gudang pendingin komoditas hortikultura.
+          </p>
+        </article>
+
+        <article id="bat-baru" class="battery-entry">
+          <h3>5. Sodium-Ion (Na-ion) dan Solid-State</h3>
+          <figure class="photo-figure">
+            <img src="/images/batteries/sodium-ion-cells.jpg" width="960" height="1057" loading="lazy" alt="Rangkaian empat sel baterai silinder Sodium-ion 2,5 Ah" style="max-height: 300px;" />
+            <figcaption>Rangkaian empat sel silinder Sodium-ion (Na-ion) 2,5 Ah bertegangan nominal sekitar 12 V. Foto: Brihaspati, CC BY-SA 4.0 via Wikimedia Commons.</figcaption>
+          </figure>
+          <p>
+            <strong>Sodium-Ion (Na-ion)</strong> bekerja dengan prinsip mirip Lithium-ion, tetapi mengganti ion litium dengan ion natrium yang jauh lebih melimpah dan tidak membutuhkan kobalt maupun nikel <sup class="cite"><a href="#ref-1">[1]</a><a href="#ref-5">[5]</a></sup>. Laporan IEA 2024 menyebutkan biaya produksi sel Sodium-ion berpotensi <strong>hingga 30 persen lebih rendah dibanding LFP</strong>, meski pangsa EV-nya hingga 2030 diperkirakan masih di bawah 10 persen karena densitas energinya lebih rendah dari LFP <sup class="cite"><a href="#ref-1">[1]</a></sup>. Bagi pertanian di negara berkembang, Sodium-ion sangat relevan untuk penyimpanan surya desa dan irigasi stasioner berbiaya ekonomis di mana bobot bukan kendala utama <sup class="cite"><a href="#ref-5">[5]</a></sup>.
+          </p>
+          <p>
+            <strong>Baterai Solid-State</strong> mengganti elektrolit cair organik yang mudah terbakar dengan elektrolit padat (oksida, sulfida, atau polimer) demi keamanan tinggi dan potensi densitas energi lebih besar <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-5">[5]</a></sup>. Namun statusnya harus disampaikan secara jujur: kajian Pinto et al. (2026) menekankan bahwa sel elektrolit padat masih menghadapi tantangan resistansi antarmuka elektroda dan biaya pemrosesan suhu tinggi <sup class="cite"><a href="#ref-5">[5]</a></sup>. IEA memperkirakan komersialisasi massalnya baru terjadi <strong>setelah 2030</strong> <sup class="cite"><a href="#ref-1">[1]</a></sup>, sehingga belum menjadi pilihan praktis bagi petani hari ini.
+          </p>
+        </article>
+
+        <article id="bat-superkapasitor" class="battery-entry">
+          <h3>6. Pelengkap: Superkapasitor dalam Sistem Hibrida (HESS)</h3>
+          <figure class="photo-figure">
+            <img src="/images/batteries/supercapacitor-modules.jpg" width="960" height="541" loading="lazy" alt="Berbagai ukuran sel dan modul superkapasitor industri Maxwell" style="object-fit: contain; max-height: 290px;" />
+            <figcaption>Berbagai ukuran fisik sel silinder hingga modul superkapasitor (ultracapacitor) untuk penopang daya puncak dan starter mesin berat. Foto: Maxwell Technologies, CC BY-SA 3.0 via Wikimedia Commons.</figcaption>
+          </figure>
+          <p>
+            Superkapasitor (<em>Electrochemical Double-Layer Capacitor / EDLC</em>) bukan baterai karena menyimpan muatan secara elektrostatis pada permukaan karbon aktif, bukan reaksi kimia curah <sup class="cite"><a href="#ref-2">[2]</a></sup>. Densitas energinya memang kecil (hanya 5-10 Wh/kg), tetapi sanggup menembus lebih dari 100.000 siklus dan melepas daya besar dalam hitungan detik <sup class="cite"><a href="#ref-2">[2]</a></sup>.
+          </p>
+          <p>
+            Dalam pertanian, superkapasitor tidak menggantikan baterai, melainkan <strong>dipasangkan</strong> dalam arsitektur <em>Hybrid Energy Storage System</em> (HESS). Saat motor pompa irigasi mulai berputar atau traktor listrik membajak tanah keras, terjadi lonjakan arus sesaat yang biasanya mempercepat degradasi sel Lithium-ion. Studi Srivastava et al. (2026) menunjukkan integrasi superkapasitor dengan manajemen energi cerdas meningkatkan umur siklus ekuivalen baterai sebesar 2,50-5,41% dan menaikkan <em>Mean Time to Failure</em> (MTTF) 4,04%, setara peningkatan 2,34 hingga 6,71 kali pengulangan siklus kerja nyata sebelum baterai mencapai akhir usia <sup class="cite"><a href="#ref-9">[9]</a></sup>.
+          </p>
+        </article>
+
+        <div id="perbandingan">
+          <h3>Tabel Perbandingan Spesifikasi Baterai</h3>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Tabel perbandingan jenis baterai pertanian">
+            <table>
+              <thead>
+                <tr>
+                  <th>Jenis</th>
+                  <th>Densitas (Wh/kg)</th>
+                  <th>Siklus Hidup</th>
+                  <th>Efisiensi (RTE)</th>
+                  <th>Biaya Relatif</th>
+                  <th>Cocok di Pertanian</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Timbal-Asam</strong> (Flooded/AGM/Gel)</td>
+                  <td class="mono">30-50 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">500-1.000 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">75-80% <sup class="cite"><a href="#ref-4">[4]</a></sup></td>
+                  <td>Rendah awal; LCOS tinggi</td>
+                  <td>Starter traktor, pompa surya kecil</td>
+                </tr>
+                <tr>
+                  <td><strong>Li-ion LFP</strong> (LiFePO<sub>4</sub>)</td>
+                  <td class="mono">140-220 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">2.000-7.000 <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></td>
+                  <td class="mono">90-95% <sup class="cite"><a href="#ref-4">[4]</a></sup></td>
+                  <td>$90-120/kWh; LCOS terendah <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-4">[4]</a></sup></td>
+                  <td>Pompa surya, traktor, cold storage, BESS</td>
+                </tr>
+                <tr>
+                  <td><strong>Li-ion NMC</strong></td>
+                  <td class="mono">150-280 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">1.500-3.000 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">90-95% <sup class="cite"><a href="#ref-4">[4]</a></sup></td>
+                  <td>$220-250/kWh (tinggi) <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td>Drone penyemprot, robot panen, traktor padat daya</td>
+                </tr>
+                <tr>
+                  <td><strong>NiMH / NiCd</strong></td>
+                  <td class="mono">60-120 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">500-3.000 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">70-91% <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td>Tinggi; makin ditinggalkan <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-8">[8]</a></sup></td>
+                  <td>Alat kebun portabel generasi lama</td>
+                </tr>
+                <tr>
+                  <td><strong>Flow Battery</strong> (VRFB)</td>
+                  <td class="mono">20-70 <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></td>
+                  <td class="mono">2.000-20.000* <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></td>
+                  <td class="mono">70-85% <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></td>
+                  <td>$200+/kWh; hemat durasi 4-12+ jam <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-3">[3]</a></sup></td>
+                  <td>Mikrogrid farm besar, rumah kaca industri</td>
+                </tr>
+                <tr>
+                  <td><strong>Sodium-Ion</strong></td>
+                  <td class="mono">100-160 (perkiraan literatur) <sup class="cite"><a href="#ref-5">[5]</a></sup></td>
+                  <td class="mono">3.000+</td>
+                  <td class="mono">85-90%</td>
+                  <td>Potensi -30% dari LFP <sup class="cite"><a href="#ref-1">[1]</a></sup></td>
+                  <td>Penyimpanan surya desa berbiaya rendah</td>
+                </tr>
+                <tr>
+                  <td><strong>Solid-State</strong></td>
+                  <td class="mono">Target &gt;Li-ion</td>
+                  <td class="mono">Tahap riset</td>
+                  <td class="mono">Tahap riset</td>
+                  <td>Belum komersial (&gt;2030) <sup class="cite"><a href="#ref-1">[1]</a></sup></td>
+                  <td>Masa depan alat berat listrik</td>
+                </tr>
+                <tr>
+                  <td><strong>Superkapasitor</strong> (Pelengkap)</td>
+                  <td class="mono">5-10 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">&gt;100.000 <sup class="cite"><a href="#ref-2">[2]</a></sup></td>
+                  <td class="mono">&gt;90%</td>
+                  <td>Tinggi per Wh, murah per kW</td>
+                  <td>Pasangan HESS peredam arus start motor <sup class="cite"><a href="#ref-9">[9]</a></sup></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">
+            *Catatan perbedaan angka antar sumber: Gharbia et al. (2026) melaporkan 2.000-2.500 siklus untuk beberapa konfigurasi stack flow battery <sup class="cite"><a href="#ref-2">[2]</a></sup>, sementara Pinoski et al. (2026) mencatat 10.000-20.000 siklus untuk umur elektrolit vanadium <sup class="cite"><a href="#ref-3">[3]</a></sup>. Perbedaan ini terjadi karena elektrolit cairan hampir tidak mengalami degradasi, sedangkan membran dan pompa sirkulasi tetap perlu peremajaan berkala. Rentang timbal-asam (70-90% vs 75-80%) juga bergantung pada arus pengisian dan suhu kerja.
+          </p>
+
+          <h3>Pemilih Cepat: Baterai Mana Cocok untuk Kebutuhan Apa?</h3>
+          <div class="matcher-box">
+            <div class="tab-row" role="tablist" aria-label="Pilih alat pertanian">
+              <button type="button" class="tab-btn" role="tab" id="tab-pompa" aria-selected="true" aria-controls="panel-pompa" tabindex="0">Pompa Surya</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-traktor" aria-selected="false" aria-controls="panel-traktor" tabindex="-1">Traktor Listrik</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-drone" aria-selected="false" aria-controls="panel-drone" tabindex="-1">Drone Semprot</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-iot" aria-selected="false" aria-controls="panel-iot" tabindex="-1">Sensor IoT Lahan</button>
+              <button type="button" class="tab-btn" role="tab" id="tab-cold" aria-selected="false" aria-controls="panel-cold" tabindex="-1">Cold Storage &amp; Mikrogrid</button>
+            </div>
+
+            <div id="panel-pompa" class="tab-panel" role="tabpanel" aria-labelledby="tab-pompa">
+              <p class="tab-rec">Rekomendasi: Li-ion LFP (atau Timbal-Asam AGM bila modal terbatas)</p>
+              <p>
+                Untuk pompa irigasi harian, LFP jauh lebih hemat dalam jangka 5-10 tahun karena tahan 2.000-7.000 siklus dan bisa dipakai hingga 80% DoD <sup class="cite"><a href="#ref-2">[2]</a><a href="#ref-4">[4]</a></sup>. Tip praktis di lapangan: bila medan memungkinkan, simpan sebagian energi sebagai air di tandon tinggi (<em>direct-coupled solar pump</em>) agar ukuran baterai bisa diperkecil.
+              </p>
+            </div>
+
+            <div id="panel-traktor" class="tab-panel" role="tabpanel" aria-labelledby="tab-traktor" hidden>
+              <p class="tab-rec">Rekomendasi: LFP atau NMC Berkapasitas Besar + Superkapasitor (HESS)</p>
+              <p>
+                Traktor kebun seperti Fendt e100 Vario memakai paket 100 kWh dengan dukungan <em>fast charging</em> DC 80 kW <sup class="cite"><a href="#ref-10">[10]</a></sup>. Menambahkan superkapasitor sebagai HESS membantu menyerap lonjakan torsi saat bajak mengenai tanah keras sehingga sel baterai utama lebih awet <sup class="cite"><a href="#ref-9">[9]</a></sup>.
+              </p>
+            </div>
+
+            <div id="panel-drone" class="tab-panel" role="tabpanel" aria-labelledby="tab-drone" hidden>
+              <p class="tab-rec">Rekomendasi: Li-ion NMC Ber-C-rate Tinggi</p>
+              <p>
+                Setiap kilogram tambahan langsung mengurangi daya angkut tangki semprot. Karena itu drone pertanian seperti DJI Agras T50 memilih sel kepadatan tinggi (~1,57 kWh, bobot 12,1 kg) yang sanggup diisi ulang 9-12 menit dengan sistem pendingin udara di lapangan <sup class="cite"><a href="#ref-11">[11]</a></sup>.
+              </p>
+            </div>
+
+            <div id="panel-iot" class="tab-panel" role="tabpanel" aria-labelledby="tab-iot" hidden>
+              <p class="tab-rec">Rekomendasi: Li-SOCl2 (node tanpa surya) atau LFP Mini + Panel Surya</p>
+              <p>
+                Sensor kelembapan tanah dan stasiun cuaca LoRaWAN tidur hampir sepanjang waktu dan hanya bangun beberapa detik per jam. Untuk titik terpencil tanpa perawatan, baterai primer Li-SOCl<sub>2</sub> bertahan bertahun-tahun berkat <em>self-discharge</em> sangat rendah; untuk node aktif dengan aktuator katup otomatis, LFP mini plus panel surya kecil lebih ekonomis.
+              </p>
+            </div>
+
+            <div id="panel-cold" class="tab-panel" role="tabpanel" aria-labelledby="tab-cold" hidden>
+              <p class="tab-rec">Rekomendasi: LFP (durasi 1-4 jam) atau VRFB / Sodium-Ion (durasi panjang)</p>
+              <p>
+                Gudang pendingin pascapanen butuh listrik stabil semalaman. LFP dominan untuk penyimpanan 1-4 jam dengan efisiensi 90-95% <sup class="cite"><a href="#ref-3">[3]</a><a href="#ref-4">[4]</a></sup>. Bila kawasan tani butuh cadangan 6-12 jam berturut-turut, VRFB mulai menarik karena penambahan kapasitas cukup memperbesar tangki elektrolit <sup class="cite"><a href="#ref-3">[3]</a><a href="#ref-7">[7]</a></sup>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="bagian-b">
+        <h2><span class="section-num">BAGIAN B</span>Sumber Energi yang Mungkin Digunakan Pertanian ke Depannya</h2>
+        <p>
+          Baterai tidak menciptakan energi; ia menyimpan energi dari pembangkit. Masa depan energi pertanian bergantung pada kombinasi sumber terbarukan lokal yang sesuai kondisi geografis tiap wilayah.
+        </p>
+
+        <article id="energi-surya" class="battery-entry">
+          <h3>1. Tenaga Surya (PV), Agrivoltaik, dan Pompa Irigasi Surya</h3>
+          <figure class="photo-figure">
+            <img src="/images/batteries/agrivoltaics-heggelbach.jpg" width="960" height="540" loading="lazy" alt="Foto udara lokasi pilot agrivoltaik Fraunhofer ISE di lahan pertanian Heggelbach Jerman" />
+            <figcaption>Lokasi nyata proyek pilot agrivoltaik Fraunhofer ISE di Heggelbach, Jerman: panel surya terangkat 5 meter di atas lahan tanaman pangan. Foto: Tobi Kellner, CC BY-SA 4.0 via Wikimedia Commons.</figcaption>
+          </figure>
+          <p>
+            Tenaga surya adalah opsi tercepat untuk lahan pertanian karena modular (bisa dimulai dari beberapa ratus watt hingga megawatt) dan tidak membutuhkan bahan bakar. FAO dan IRENA mencatat bahwa penggunaan pompa irigasi tenaga surya di India menaikkan pendapatan petani minimal 50 persen dibanding lahan tadah hujan, sedangkan di Rwanda hasil panen petani kecil meningkat sekitar sepertiga <sup class="cite"><a href="#ref-12">[12]</a></sup>. Tantangannya adalah intermitensi malam/mendung (memerlukan baterai LFP atau tandon air) serta risiko penyedotan air tanah berlebihan bila tidak diatur <sup class="cite"><a href="#ref-12">[12]</a></sup>.
+          </p>
+          <p>
+            Inovasi yang tumbuh cepat adalah <strong>agrivoltaik</strong> (<em>agrivoltaics</em>), yaitu memasang panel surya terangkat di atas lahan agar budidaya tanaman dan pembangkitan listrik berjalan bersamaan. Uji coba Fraunhofer ISE di Heggelbach (Jerman, 194 kW pada 1/3 ha dengan tinggi panel bifasial 5 meter) membuktikan <strong>efisiensi penggunaan lahan gabungan meningkat lebih dari 60 persen</strong> <sup class="cite"><a href="#ref-13">[13]</a></sup>. Secara jujur, naungan panel sempat menurunkan hasil panen <em>clover grass</em> sebesar 5,3% serta kentang, gandum, dan seledri sebesar 18-19%, namun pendapatan listrik menutupi selisih tersebut dan di iklim panas naungan justru menurunkan penguapan air tanah <sup class="cite"><a href="#ref-13">[13]</a></sup>. Di Amerika Serikat, NREL mencatat situs agrivoltaik melonjak lebih dari dua kali lipat dari 4,5 GW (2020) menjadi 10 GW di hampir 600 lokasi aktif <sup class="cite"><a href="#ref-14">[14]</a></sup>.
+          </p>
+        </article>
+
+        <article id="energi-biogas" class="battery-entry">
+          <h3>2. Biogas dan Biomassa dari Limbah Ternak serta Limbah Panen</h3>
+          <p>
+            Pertanian dan peternakan menghasilkan limbah organik dalam volume raksasa: kotoran sapi/ayam, jerami padi, sekam, tongkol jagung, hingga limbah cair pabrik kelapa sawit (POME). Melalui pencernaan anaerobik (<em>anaerobic digestion</em>), limbah basah diubah menjadi biogas (metana) untuk generator listrik atau pemanas pengering gabah, sambil menghasilkan lumpur sisa (<em>digestate</em>) yang kaya hara sebagai pupuk organik <sup class="cite"><a href="#ref-12">[12]</a><a href="#ref-15">[15]</a></sup>.
+          </p>
+          <p>
+            Berbeda dari surya dan angin, bioenergi bersifat <strong><em>dispatchable</em></strong> (bisa dinyalakan kapan saja, termasuk malam hari), sehingga mengurangi ketergantungan pada bank baterai yang terlalu besar. IEA (2025) memetakan potensi produksi berkelanjutan biogas dan biometana dunia mencapai hampir <strong>1.000 bcme</strong> (setara seperempat permintaan gas alam global) dan naik mendekati 1.400 bcme pada 2050 tanpa bersaing dengan lahan pangan <sup class="cite"><a href="#ref-15">[15]</a></sup>. Tantangan utamanya adalah logistik pengumpulan residu musiman dan biaya awal reaktor digester.
+          </p>
+        </article>
+
+        <article id="energi-angin-hidro" class="battery-entry">
+          <h3>3. Tenaga Angin Skala Kecil dan Mikrohidro Saluran Irigasi</h3>
+          <ul>
+            <li>
+              <strong>Tenaga angin skala kecil:</strong> turbin kecil (ratusan watt hingga puluhan kW) dapat berdiri di pematang atau lahan penggembalaan dengan jejak tanah minimal, memasok pompa air atau mengisi bank baterai pada malam hari ketika matahari tidak bersinar <sup class="cite"><a href="#ref-19">[19]</a></sup>. Syaratnya ketat: lokasi harus punya kecepatan angin memadai secara konsisten, misalnya wilayah pesisir dan perbukitan terbuka seperti NTT atau Sulawesi Selatan.
+            </li>
+            <li>
+              <strong>Mikrohidro (PLTMH):</strong> sangat menarik untuk pertanian beririgasi di perbukitan karena dapat memanfaatkan terjunan air pada saluran irigasi yang sudah ada. Penelitian Barbón et al. (2023) menunjukkan turbin mikrohidro pada jaringan irigasi mampu menghasilkan listrik lokal dengan tetap memprioritaskan air untuk tanaman; pemakaian kendali kecepatan variabel (<em>variable-speed control</em>) menjaga efisiensi turbin dan mencegah kavitasi saat debit air menurun di musim kemarau <sup class="cite"><a href="#ref-16">[16]</a></sup>. Karena mengalir 24 jam, mikrohidro menjadi beban dasar yang meringankan kerja baterai.
+            </li>
+          </ul>
+        </article>
+
+        <article id="energi-hidrogen" class="battery-entry">
+          <h3>4. Hidrogen Hijau dan Amonia Hijau: Penilaian Realistis</h3>
+          <p>
+            Hidrogen hijau (dihasilkan lewat elektrolisis air bertenaga listrik terbarukan) dan turunannya amonia hijau sering disebut sebagai bahan bakar alat berat masa depan. Namun data teknis menuntut pandangan realistis:
+          </p>
+          <div class="callout callout-warn">
+            <p class="callout-title">Baterai vs Hidrogen untuk energi listrik harian</p>
+            <p>
+              Stanchev &amp; Hinov (2025) mencatat efisiensi bolak-balik sistem hidrogen (elektroliser -> tangki -> <em>fuel cell</em>) hanya <strong>30-40%</strong> dengan biaya penyimpanan di atas <strong>250 EUR/MWh</strong>, jauh tertinggal dari baterai Lithium-ion (efisiensi 90-95%, LCOS 120-180 EUR/MWh) <sup class="cite"><a href="#ref-4">[4]</a></sup>.
+            </p>
+          </div>
+          <p>
+            Studi kelayakan Mirzania et al. (2025) terhadap lahan 123 hektare dan klaster 10 lahan juga menyimpulkan bahwa produksi hidrogen mandiri di satu lahan pertanian <strong>belum ekonomis</strong> karena biaya elektroliser tinggi sementara permintaan energi pertanian sangat musiman <sup class="cite"><a href="#ref-17">[17]</a></sup>. Sebaliknya, jalur yang paling masuk akal adalah <strong>hub koperasi hidrogen/amonia bersama</strong> lintas kelompok tani, terutama untuk menggantikan gas alam dalam sintesis <strong>pupuk nitrogen (amonia hijau)</strong> dan penyimpanan energi lintas musim <sup class="cite"><a href="#ref-4">[4]</a><a href="#ref-17">[17]</a></sup>.
+          </p>
+        </article>
+
+        <article id="energi-mikrogrid" class="battery-entry">
+          <h3>5. Mikrogrid Hibrida dan Tren Pendukung (Traktor, Drone, IoT, V2G)</h3>
+          <p>
+            Alih-alih bertumpu pada satu sumber, literatur energi pedesaan mengarah pada <strong>mikrogrid hibrida</strong>: menggabungkan panel surya, biogas/biomassa, mikrohidro atau angin, serta bank baterai BESS yang diatur algoritma pengontrol <em>State of Charge</em> (SOC) <sup class="cite"><a href="#ref-19">[19]</a></sup>. Mikrogrid semacam ini bisa beroperasi mandiri (<em>islanding</em>) di desa terpencil sekaligus menekan pemakaian genset solar secara drastis <sup class="cite"><a href="#ref-19">[19]</a></sup>.
+          </p>
+          <p>
+            Mikrogrid ini saling menguatkan dengan gelombang digitalisasi pertanian (<em>Agricultural Energy Internet</em>). Wu &amp; Fu (2026) merangkum bahwa teknologi pertanian presisi (irigasi pintar, IoT, drone, rumah kaca terkendali) menurut OECD dapat menaikkan efisiensi produksi biji-bijian 20-30% sekaligus menghemat air dan pupuk 15-25% <sup class="cite"><a href="#ref-18">[18]</a></sup>. Menariknya, traktor dan kendaraan listrik pertanian yang hanya dipakai intensif saat musim olah tanah dan panen mulai dikaji sebagai penyimpanan bergerak lewat konsep <strong><em>Vehicle-to-Grid</em> (V2G)</strong>: saat parkir, baterainya menyuplai beban puncak gudang dingin atau pompa mikrogrid <sup class="cite"><a href="#ref-18">[18]</a></sup>.
+          </p>
+        </article>
+
+        <article id="konteks-indonesia" class="battery-entry">
+          <h3>6. Konteks Indonesia: Potensi EBT Sangat Besar, Pemanfaatan Masih Rendah</h3>
+          <p>
+            Data resmi Kementerian Energi dan Sumber Daya Mineral (ESDM) per Agustus 2026 mencatat total potensi Energi Baru dan Terbarukan (EBT) Indonesia mencapai <strong>3.687 GW</strong>, namun kapasitas terpasangnya baru menyentuh <strong>16,278 GW atau kurang dari 0,5 persen</strong> <sup class="cite"><a href="#ref-20">[20]</a></sup>. Tiga sumber yang paling dekat dengan sektor pertanian Indonesia adalah energi surya (3.294 GW), energi air termasuk mikrohidro (95 GW), dan bioenergi dari limbah perkebunan/pertanian (57 GW) <sup class="cite"><a href="#ref-20">[20]</a></sup>.
+          </p>
+
+          <div class="diagram-card">
+            <svg viewBox="0 0 640 250" role="img" aria-label="Grafik batang potensi energi baru terbarukan Indonesia menurut Kementerian ESDM 2026">
+              <text x="0" y="18" font-size="13" font-family="Bricolage Grotesque, sans-serif" font-weight="700" fill="currentColor">Potensi EBT Indonesia menurut Kementerian ESDM (2026) dalam GW</text>
+              <g font-family="IBM Plex Mono, monospace" font-size="11.5" fill="currentColor">
+                <text x="0" y="54">Surya (PV)</text>
+                <rect x="135" y="40" width="420" height="20" rx="3" style="fill: var(--accent)" />
+                <text x="565" y="54" font-weight="600">3.294 GW</text>
+
+                <text x="0" y="88">Angin (Bayu)</text>
+                <rect x="135" y="74" width="66" height="20" rx="3" style="fill: var(--leaf)" />
+                <text x="210" y="88" font-weight="600">155 GW</text>
+
+                <text x="0" y="122">Air / Hidro</text>
+                <rect x="135" y="108" width="46" height="20" rx="3" style="fill: var(--leaf)" />
+                <text x="190" y="122" font-weight="600">95 GW</text>
+
+                <text x="0" y="156">Energi Laut</text>
+                <rect x="135" y="142" width="34" height="20" rx="3" style="fill: var(--soil)" />
+                <text x="178" y="156" font-weight="600">63 GW</text>
+
+                <text x="0" y="190">Bioenergi</text>
+                <rect x="135" y="176" width="31" height="20" rx="3" style="fill: var(--leaf)" />
+                <text x="175" y="190" font-weight="600">57 GW</text>
+
+                <text x="0" y="224">Panas Bumi</text>
+                <rect x="135" y="210" width="18" height="20" rx="3" style="fill: var(--soil)" />
+                <text x="162" y="224" font-weight="600">24 GW</text>
+              </g>
+            </svg>
+            <p class="diagram-caption">
+              Catatan skala: batang energi surya ditampilkan proporsional penuh, sedangkan kategori lain diberi lebar minimum agar tetap mudah dibaca. Total potensi tercatat 3.687 GW dengan realisasi 16,278 GW (&lt;0,5%) <sup class="cite"><a href="#ref-20">[20]</a></sup>.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section id="kesimpulan">
+        <h2><span class="section-num">KESIMPULAN</span>Apa yang paling realistis untuk pertanian?</h2>
+        <p>
+          Tidak ada satu teknologi ajaib yang menggantikan solar dalam semalam. Berdasarkan biaya, efisiensi, dan kesiapan alat saat ini, jalur transisi yang paling masuk akal berlangsung bertahap:
+        </p>
+        <ol>
+          <li>
+            <strong>Jangka pendek (0-3 tahun):</strong> pompa irigasi tenaga surya + baterai LFP (atau tandon air), <em>cold storage</em> surya pedesaan untuk menekan susut panen, drone semprot NMC, dan digester biogas di sentra ternak atau perkebunan. Semua teknologinya sudah matang dan tersedia.
+          </li>
+          <li>
+            <strong>Jangka menengah (3-8 tahun):</strong> mikrogrid hibrida pedesaan yang menggabungkan surya, bioenergi, dan mikrohidro irigasi; adopsi baterai Sodium-ion untuk menurunkan biaya penyimpanan desa; serta elektrifikasi traktor ukuran kecil-menengah di kebun intensif.
+          </li>
+          <li>
+            <strong>Jangka panjang (pasca-2030):</strong> komersialisasi baterai solid-state untuk mesin berat berdaya besar, pemanfaatan armada traktor sebagai cadangan listrik V2G, serta pembangunan hub koperasi amonia hijau untuk pupuk rendah karbon.
+          </li>
+        </ol>
+      </section>
+
+      <section id="inti-hafalan">
+        <h2><span class="section-num">RINGKASAN BELAJAR</span>Inti yang harus diingat di luar kepala</h2>
+        <div class="summary-grid">
+          <div class="summary-card">
+            <strong>1. Rumus memilih baterai</strong>
+            Butuh murah di awal = Timbal-asam. Butuh awet harian &amp; aman panas = LFP. Butuh sangat ringan = NMC. Butuh simpan 6-12 jam stasioner = Flow VRFB. Butuh redam lonjakan start = tambah Superkapasitor.
+          </div>
+          <div class="summary-card">
+            <strong>2. Jujur soal teknologi baru</strong>
+            Sodium-ion menjanjikan (-30% biaya dari LFP) untuk desa. Solid-state baru realistis setelah 2030. NiCd/NiMH ditinggalkan karena kalah efisien dan kadmium beracun.
+          </div>
+          <div class="summary-card">
+            <strong>3. Kunci energi masa depan</strong>
+            Surya (pompa &amp; agrivoltaik) kuat siang hari; biogas dan mikrohidro menopang malam hari. Digabungkan dalam mikrogrid hibrida + baterai.
+          </div>
+          <div class="summary-card">
+            <strong>4. Angka pegangan tanya jawab</strong>
+            30% energi dunia di pangan (FAO), LFP 80% BESS baru (IEA), Fendt e100 = 100 kWh, DJI T50 = 1,57 kWh isi 9-12 menit, potensi EBT Indonesia = 3.687 GW (&lt;0,5% terpakai).
+          </div>
+        </div>
+      </section>
+
+      <section id="glosarium">
+        <h2><span class="section-num">GLOSARIUM</span>Istilah Teknis Penting</h2>
+        <div class="glossary-search">
+          <label for="glossary-filter">Cari istilah teknis (mis. DoD, LER, V2G, LCOS)</label>
+          <input id="glossary-filter" type="search" placeholder="Ketik istilah untuk menyaring..." autocomplete="off" />
+          <small id="glossary-count" class="table-note" aria-live="polite">12 istilah teknis.</small>
+        </div>
+
+        <dl class="glossary-list">
+          <div class="glossary-item">
+            <dt>State of Charge (SoC)</dt>
+            <dd>Persentase sisa energi yang tersimpan di dalam baterai dibanding kapasitas penuhnya (0% kosong hingga 100% penuh).</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Depth of Discharge (DoD)</dt>
+            <dd>Persentase kapasitas baterai yang telah dipakai. Timbal-asam sebaiknya dibatasi 50% DoD, sedangkan LFP aman hingga 80-90% DoD.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Cycle Life (Umur Siklus)</dt>
+            <dd>Jumlah siklus isi-pakai penuh yang dapat ditempuh baterai sebelum kapasitasnya menyusut ke batas standar (umumnya 80% kapasitas awal).</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Round-Trip Efficiency (RTE)</dt>
+            <dd>Rasio energi listrik yang berhasil dikeluarkan kembali dibanding energi yang dimasukkan saat pengisian. Semakin tinggi, semakin sedikit energi terbuang jadi panas.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>LCOS (Levelized Cost of Storage)</dt>
+            <dd>Biaya rata-rata per kWh atau MWh listrik yang dikeluarkan dari sistem penyimpanan sepanjang umur pakainya, termasuk modal beli, perawatan, dan efisiensi.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>C-rate</dt>
+            <dd>Kecepatan arus pengisian atau pengosongan relatif terhadap kapasitas baterai. 1C berarti penuh/kosong dalam 1 jam; baterai drone 6C bisa diisi sangat cepat.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>HESS (Hybrid Energy Storage System)</dt>
+            <dd>Gabungan dua media penyimpan yang saling melengkapi, misalnya baterai Li-ion (energi besar) dengan superkapasitor (daya puncak cepat).</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Agrivoltaics (Agri-PV)</dt>
+            <dd>Pemanfaatan ganda satu bidang lahan pertanian untuk budidaya tanaman sekaligus panel surya pembangkit listrik di atasnya.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Land Equivalent Ratio (LER)</dt>
+            <dd>Ukuran efisiensi pemakaian lahan ganda. LER 160% berarti hasil gabungan pangan dan listrik pada 1 hektare agrivoltaik setara 1,6 hektare lahan terpisah.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Digestate</dt>
+            <dd>Lumpur organik sisa proses fermentasi biogas yang tetap kaya nitrogen, fosfor, dan kalium sehingga bisa dipakai langsung sebagai pupuk pertanian.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Mikrogrid Hibrida</dt>
+            <dd>Jaringan listrik lokal skala desa atau lahan yang memadukan beberapa pembangkit terbarukan dan baterai, dapat tersambung ke grid utama maupun beroperasi mandiri.</dd>
+          </div>
+          <div class="glossary-item">
+            <dt>Vehicle-to-Grid (V2G)</dt>
+            <dd>Kemampuan kendaraan atau traktor listrik menyalurkan kembali listrik dari baterainya ke jaringan lokal saat sedang tidak beroperasi di lahan.</dd>
+          </div>
+        </dl>
+
+        <div id="glossary-empty" class="empty-state" hidden>
+          <p><strong>Istilah tidak ditemukan.</strong> Tidak ada istilah yang cocok dengan kata kunci tersebut.</p>
+          <button id="glossary-reset" type="button" class="btn">Tampilkan semua istilah</button>
+        </div>
+      </section>
+
+      <section id="daftar-pustaka">
+        <h2><span class="section-num">REFERENSI TERVERIFIKASI</span>Daftar Pustaka (20 Sumber)</h2>
+        <p class="table-note">
+          Seluruh tautan di bawah telah dibuka dan diperiksa kesesuaian isinya pada 7 Desember 2026. Klik nomor sitasi pada teks di atas untuk langsung melompat ke sumber terkait.
+        </p>
+        <ol class="ref-list">
+          <li id="ref-1">
+            <span class="ref-num">[1]</span>
+            <div>International Energy Agency (IEA) (2024). <em>Batteries and Secure Energy Transitions: Executive Summary</em>. IEA, Paris. <a href="https://www.iea.org/reports/batteries-and-secure-energy-transitions/executive-summary" target="_blank" rel="noopener">https://www.iea.org/reports/batteries-and-secure-energy-transitions/executive-summary</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-2">
+            <span class="ref-num">[2]</span>
+            <div>Gharbia, Y., Derakhshandeh, J. F., Abouelela, M. S., Elbadawy, I., &amp; Doust, M. (2026). <em>Energy Storage Technologies and Applications: A Comprehensive Review</em>. Energies, 19(17), 4029. DOI: 10.3390/en19174029. <a href="https://www.mdpi.com/1996-1073/19/17/4029" target="_blank" rel="noopener">https://www.mdpi.com/1996-1073/19/17/4029</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-3">
+            <span class="ref-num">[3]</span>
+            <div>Pinoski, L., Latos, B., Marigny, D., &amp; Jensen, T. (2026). <em>Rechargeable Batteries for Grid-Scale Energy Storage: Technologies, Performance, and Emerging Directions</em>. Batteries, 12(7), 264. DOI: 10.3390/batteries12070264. <a href="https://www.mdpi.com/2313-0105/12/7/264" target="_blank" rel="noopener">https://www.mdpi.com/2313-0105/12/7/264</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-4">
+            <span class="ref-num">[4]</span>
+            <div>Stanchev, P., &amp; Hinov, N. (2025). <em>Comparative Techno-Economic and Life Cycle Assessment of Stationary Energy Storage Systems: Lithium-Ion, Lead-Acid, and Hydrogen</em>. Batteries, 11(10), 382. DOI: 10.3390/batteries11100382. <a href="https://www.mdpi.com/2313-0105/11/10/382" target="_blank" rel="noopener">https://www.mdpi.com/2313-0105/11/10/382</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-5">
+            <span class="ref-num">[5]</span>
+            <div>Pinto, M. L., Gomes, B. M., &amp; Braga, M. H. (2026). <em>Sodium-Ion Batteries: Linking Liquid and Solid-State Electrolytes, Electrode Compatibility, and Commercial Viability</em>. Batteries, 12(8), 303. DOI: 10.3390/batteries12080303. <a href="https://www.mdpi.com/2313-0105/12/8/303" target="_blank" rel="noopener">https://www.mdpi.com/2313-0105/12/8/303</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-6">
+            <span class="ref-num">[6]</span>
+            <div>Cole, W., Ramasamy, V., &amp; Turan, M. (2025). <em>Cost Projections for Utility-Scale Battery Storage: 2025 Update</em>. Technical Report, National Renewable Energy Laboratory (NREL) / OSTI. DOI: 10.2172/2583471. <a href="https://www.osti.gov/biblio/2583471" target="_blank" rel="noopener">https://www.osti.gov/biblio/2583471</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-7">
+            <span class="ref-num">[7]</span>
+            <div>Pacific Northwest National Laboratory (PNNL) (2024). <em>Energy Storage Cost and Performance Database (DOE Energy Storage Grand Challenge)</em>. U.S. Department of Energy. <a href="https://www.pnnl.gov/projects/esgc-cost-performance" target="_blank" rel="noopener">https://www.pnnl.gov/projects/esgc-cost-performance</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-8">
+            <span class="ref-num">[8]</span>
+            <div>European Commission (2023). <em>Batteries: EU Framework on Batteries (Regulation (EU) 2023/1542)</em>. Directorate-General for Environment. <a href="https://environment.ec.europa.eu/topics/waste-and-recycling/batteries_en" target="_blank" rel="noopener">https://environment.ec.europa.eu/topics/waste-and-recycling/batteries_en</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-9">
+            <span class="ref-num">[9]</span>
+            <div>Srivastava, A. K., Govindarajan, A., Hirani, H., Deo, A., &amp; Ramesh, B. M. K. (2026). <em>Intelligent Energy Management System and Reliability Analysis of Battery-Supercapacitor Hybrid Energy Storage System for Electric Vehicle Applications</em>. Energies, 19(22), 5544. DOI: 10.3390/en19225544. <a href="https://www.mdpi.com/1996-1073/19/22/5544" target="_blank" rel="noopener">https://www.mdpi.com/1996-1073/19/22/5544</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-10">
+            <span class="ref-num">[10]</span>
+            <div>AGCO / Fendt (2026). <em>Fendt e100 Vario (e107 Vario): Technical Data</em>. Fendt Official Technical Specifications. <a href="https://api.fendt.com/techdata/GB/en/1325096/Fendt%20e100%20Vario" target="_blank" rel="noopener">https://api.fendt.com/techdata/GB/en/1325096/Fendt%20e100%20Vario</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-11">
+            <span class="ref-num">[11]</span>
+            <div>DJI Agriculture (2025). <em>DJI AGRAS T50: Technical Specifications (DB1560 Intelligent Flight Battery)</em>. DJI. <a href="https://ag.dji.com/t50/specs" target="_blank" rel="noopener">https://ag.dji.com/t50/specs</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-12">
+            <span class="ref-num">[12]</span>
+            <div>FAO &amp; IRENA (2021). <em>Joint FAO-IRENA Report on Renewable Energy for Agri-Food Systems Launched at COP26</em>. Food and Agriculture Organization of the United Nations. <a href="https://www.fao.org/newsroom/detail/fao-irena-report-renewable-energy-agriculture-cop26/en" target="_blank" rel="noopener">https://www.fao.org/newsroom/detail/fao-irena-report-renewable-energy-agriculture-cop26/en</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-13">
+            <span class="ref-num">[13]</span>
+            <div>Fraunhofer Institute for Solar Energy Systems ISE (2017). <em>Harvesting the Sun for Power and Produce: Agrophotovoltaics Increases the Land Use Efficiency by over 60 Percent</em>. Press Release #20. <a href="https://www.ise.fraunhofer.de/en/press-media/press-releases/2017/harvesting-the-sun-for-power-and-produce-agrophotovoltaics-increases-the-land-use-efficiency-by-over-60-percent.html" target="_blank" rel="noopener">https://www.ise.fraunhofer.de/en/press-media/press-releases/2017/harvesting-the-sun-for-power-and-produce-agrophotovoltaics-increases-the-land-use-efficiency-by-over-60-percent.html</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-14">
+            <span class="ref-num">[14]</span>
+            <div>National Renewable Energy Laboratory (NREL) (2024). <em>Lighting the Way for Agrivoltaics: How NREL Empowers Communities To Capture the Benefits of Solar Energy, Agriculture, and Ecosystems</em>. NREL InSPIRE. <a href="https://www.nlr.gov/news/feature/2024/lighting-the-way-for-agrivoltaics" target="_blank" rel="noopener">https://www.nlr.gov/news/feature/2024/lighting-the-way-for-agrivoltaics</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-15">
+            <span class="ref-num">[15]</span>
+            <div>International Energy Agency (IEA) (2025). <em>Outlook for Biogas and Biomethane: A Global Geospatial Assessment (Key Findings)</em>. IEA, Paris. <a href="https://www.iea.org/reports/outlook-for-biogas-and-biomethane/key-findings" target="_blank" rel="noopener">https://www.iea.org/reports/outlook-for-biogas-and-biomethane/key-findings</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-16">
+            <span class="ref-num">[16]</span>
+            <div>Barbón, A., González-González, F., Bayón, L., &amp; Georgious, R. (2023). <em>Variable-Speed Operation of Micro-Hydropower Plants in Irrigation Infrastructure: An Energy and Cost Analysis</em>. Applied Sciences, 13(24), 13096. DOI: 10.3390/app132413096. <a href="https://www.mdpi.com/2076-3417/13/24/13096" target="_blank" rel="noopener">https://www.mdpi.com/2076-3417/13/24/13096</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-17">
+            <span class="ref-num">[17]</span>
+            <div>Mirzania, P., Huo, D., Balta-Ozkan, N., Panigrahi, N., &amp; Knox, J. W. (2025). <em>Decarbonising Agriculture with Green Hydrogen: A Stakeholder-Guided Feasibility Study</em>. Sustainability, 17(20), 9298. DOI: 10.3390/su17209298. <a href="https://www.mdpi.com/2071-1050/17/20/9298" target="_blank" rel="noopener">https://www.mdpi.com/2071-1050/17/20/9298</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-18">
+            <span class="ref-num">[18]</span>
+            <div>Wu, Y., &amp; Fu, X. (2026). <em>Clean and Smart Energy Technologies for Agricultural Energy Internet Systems: A Comprehensive Review and Future Perspectives</em>. Applied Sciences, 16(10), 4859. DOI: 10.3390/app16104859. <a href="https://www.mdpi.com/2076-3417/16/10/4859" target="_blank" rel="noopener">https://www.mdpi.com/2076-3417/16/10/4859</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-19">
+            <span class="ref-num">[19]</span>
+            <div>Ruhaya, M. D., &amp; Krishnamurthy, S. (2026). <em>Renewable Energy as a Driver for Sustainable Rural Electrification and Energy Management</em>. Engineering Proceedings, 140(1), 16. DOI: 10.3390/engproc2026140016. <a href="https://www.mdpi.com/2673-4591/140/1/16" target="_blank" rel="noopener">https://www.mdpi.com/2673-4591/140/1/16</a> (Diakses 7 Desember 2026).</div>
+          </li>
+          <li id="ref-20">
+            <span class="ref-num">[20]</span>
+            <div>Kementerian Energi dan Sumber Daya Mineral RI (ESDM) (2026). <em>Perkuat Ketahanan Energi, Indonesia-Jerman Percepat Investasi EBT dan Jaringan Listrik</em>. Siaran Berita Kementerian ESDM, 19 Agustus 2026. <a href="https://www.esdm.go.id/en/media-center/news-archives/perkuat-ketahanan-energi-indonesia-jerman-percepat-investasi-ebt-dan-jaringan-listrik" target="_blank" rel="noopener">https://www.esdm.go.id/en/media-center/news-archives/perkuat-ketahanan-energi-indonesia-jerman-percepat-investasi-ebt-dan-jaringan-listrik</a> (Diakses 7 Desember 2026).</div>
+          </li>
+        </ol>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <span>Disusun oleh <strong>Kelompok &lt;isi nanti&gt;</strong> · Mata Kuliah Teknologi Pertanian</span>
+    <span><a href="/">Kembali ke Presentasi Slidev</a> · <a href="#pengantar">Ke atas</a></span>
+  </footer>
+</body>
+</html>
